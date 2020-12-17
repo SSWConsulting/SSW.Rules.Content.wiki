@@ -4,8 +4,7 @@
 - **[Using Markdown](Using-Markdown)**
 
 #### Categories
-- **[Creating top categories](Creating-top-categories)**
-- **[Editing top categories](Editing-top-categories)**
+- **[Creating/Editing top categories](Creating-Editing-top-categories)**
 - **[Creating categories](Creating-categories)**
 - **[Editing categories](Editing-categories)**
 
