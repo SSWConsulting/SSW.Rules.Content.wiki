@@ -2,7 +2,7 @@ Editing on GitHub is sooo much better than sending an email in the format of cha
 It's fast, fun, and gives you credits on your GitHub stats.
 
 1. Select "Edit" on the rule, which will take you to the GitHub markdown.
-![Edit Rule](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/EditRule.png?
+![Edit Rule](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/EditRule.png?raw=true)
 **Figure: Click "Edit" on the Rule**
 
 2. Click the Edit icon to change the rule text.
