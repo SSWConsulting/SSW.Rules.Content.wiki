@@ -1,24 +1,20 @@
 ### Index
-**1. [Quick Edits](1.-Quick-Edits)**
+#### Getting started 
+- **[Quick Edits](Quick-Edits)**
+- **[Using Markdown](Using-Markdown)**
 
-**2. [Using Markdown](2.-Using-Markdown)**
+#### Categories
+- **[Creating top categories](Creating-top-categories)**
+- **[Editing top categories](Editing-top-categories)**
+- **[Creating categories](Creating-categories)**
+- **[Editing categories](Editing-categories)**
 
-**3. [Creating rules](3.-Creating-rules)**
+#### Rules
+- **[Creating rules](Creating-rules)**
+- **[Editing Rules](Editing-rules)**
 
-**4. [Editing Rules](4.-Editing-rules)**
+#### Saving changes
+- **[Saving Rules](Saving-Rules)**
+- **[Updating your fork](Updating-your-fork)**
 
-**5. [Extras - Editing rules](5.-Extras---Editing-rules)**
-
-**6. [Creating categories](6.-Creating-categories)**
-
-**7. [Editing categories](7.-Editing-categories)**
-
-**8. [Creating top categories](8.-Creating-top-categories)**
-
-**9. [Editing top categories](9.-Editing-top-categories)**
-
-**10. [Saving Rules](10.-Saving-Rules)**
-
-**11. [Updating your fork](11.-Updating-your-fork)**
-
-**12. [Appendix](12.-Appendix)**
+#### [Appendix](Appendix)
