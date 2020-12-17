@@ -2,7 +2,7 @@
 
 ## Welcome to the SSW.Rules.Content wiki!
 
-Creating and changing profiles is easy, follow the steps on the right -->
+Creating and changing rules is easy, follow the steps on the right -->
 
 ---
 <img align="left" width="32" height="22" src="https://raw.githubusercontent.com/SSWConsulting/SSW.Rules.Content/main/_docs/images/youtube_social_icon_red.png">
