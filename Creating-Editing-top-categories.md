@@ -9,8 +9,6 @@ You think rules could have a new top-category, then follow these steps:
     - title: the title of the top-category, this will be display on the home page
     - index: list of categories URI composing the top-category
 
-```
-
 ## Edit a top-category
 1. Open GitHub
 2. Open the folder 'categories', then the folder with the top-category name
@@ -19,6 +17,7 @@ You think rules could have a new top-category, then follow these steps:
 5. Make the changes you want
 6. Save your change see [Saving rules](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Saving-Rules)
 
+```
 ---
 type: top-category 
 title: Communication
