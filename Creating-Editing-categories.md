@@ -33,3 +33,5 @@ index:
 This is a summary for the category
 ```
 **Figure: Frontmatter example for a top-categorie**
+
+For the SSW.Rules markdown syntax, read the [sample page](https://www.ssw.com.au/rules/sample)
