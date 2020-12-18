@@ -1,1 +1,83 @@
-**TODO: Updating fork**
+## Why do I need to Update my fork?
+Your fork is a copy of the original repository and it doesn't automatically receive updates when changes are made.  
+To get the latest changes from SSWConsulting/SSW.Rules.Content into your fork, you will need to sync them manually.  
+Below are two ways of updating your fork with the original repository.
+
+## Method 1: Update your fork using Git  
+1. Clone the fork to your local machine with git by running the below command, replacing `YOUR-USERNAME` with your GitHub account name.
+```
+git clone https://github.com/YOUR-USERNAME/SSW.Rules.Content
+```
+
+2. Add the main branch of SSWConsulting/SSW.Rules.Content as a remote
+```
+cd SSW.Rules.Content  
+git remote add --track main upstream git://github.com/SSWConsulting/SSW.Rules.Content.git
+```  
+
+3. Pull the latest changes from SSWConsulting/SSW.Rules.Content and merge them into your fork
+```
+git fetch upstream  
+git checkout main  
+git merge upstream/main
+```  
+
+4. Push your updated fork to GitHub
+```
+git pull  
+git push
+```  
+
+5. Done! Your fork is now up to date
+
+## Method 2: Update your fork using GitHub  
+
+1. Navigate to your fork of SSW.Rules.Content
+![Pull requests](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/_docs/images/Saving/SyncFork01.png)  
+**Figure: Check that it has YourAccountName/SSW.Rules.Content on the left and click the "Pull requests" tab on the right**  
+
+3. Click "New pull request"  
+> This screen may look familiar as this is how we normally make a Pull Request from our fork back to the base Repository.  
+> We want to reverse this so that any changes that have been made on SSWConsulting/SSW.Rules.Content are synced with our fork.  
+To do this we will create a Pull Request back into our fork.    
+
+![New pull request](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/_docs/images/Saving/SyncFork02.png)  
+**Figure: Click "New pull request"**  
+
+4. Change the base repository to your fork
+![New pull request](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/_docs/images/Saving/SyncFork03.png)    
+**Figure: Change the base repository**  
+
+5. Compare the changes across forks  
+You'll receive a message saying "There isn't anything to compare". This is because our source and destination are the same.  
+Click "compare across forks"   
+![New pull request](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/_docs/images/Saving/SyncFork04.png)  
+**Figure: Click "compare across forks"**  
+
+6. Change the head repository to SSWConsulting/SSW.Rules.Content (Where we are pulling from)  
+![New pull request](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/_docs/images/Saving/SyncFork05.png)  
+**Figure: Change the head repository**  
+
+7. Click "Create pull request"  
+![New pull request](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/_docs/images/Saving/SyncFork06.png)  
+**Figure: Click "Create pull request"**  
+
+8. Add a name for the pull request and click "Create pull request"  
+![New pull request](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/_docs/images/Saving/SyncFork07.png)   
+**Figure: Add a name for the pull request and click "Create pull request"**  
+
+9. Click "Merge Pull Request"  
+![New pull request](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/_docs/images/Saving/SyncFork08.png)   
+**Figure: Click "Merge Pull Request"**  
+
+10. Click "Confirm merge"  
+![New pull request](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/_docs/images/Saving/SyncFork09.png)   
+**Figure: Click "Confirm merge"**  
+
+![New pull request](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/_docs/images/Saving/SyncFork10.png)     
+**Figure: Pull request is merged**  
+
+11. Congratulations!! Your fork is up to date!  
+![New pull request](https://github.com/SSWConsulting/SSW.People.Profiles/blob/main/_docs/images/Saving/SyncFork11.png)    
+**Figure: The fork is up to date**  
+
