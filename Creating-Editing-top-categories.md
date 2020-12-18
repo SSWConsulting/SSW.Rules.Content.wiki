@@ -15,7 +15,7 @@ You think rules could have a new top-category, then follow these steps:
 3. Open the 'index.md' file
 4. Click on the pencil
 5. Make the changes you want
-6. Save your change see [Saving rules](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Saving-Rules)
+6. Save your change, see [Saving rules](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Saving-Rules)
 
 ```
 ---
