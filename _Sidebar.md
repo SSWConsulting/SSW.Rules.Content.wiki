@@ -5,8 +5,7 @@
 
 #### Categories
 - **[Creating/Editing top categories](Creating-Editing-top-categories)**
-- **[Creating categories](Creating-categories)**
-- **[Editing categories](Editing-categories)**
+- **[Creating/Editing categories](Creating-Editing-categories)**
 
 #### Rules
 - **[Creating rules](Creating-rules)**
