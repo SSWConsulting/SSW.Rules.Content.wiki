@@ -4,7 +4,7 @@ You think rules could have a new category, then follow these steps:
 1. Open the GitHub repo and open the 'categories/{top-category name}' (e.g. 'categories/Communication) folder
 2. Click Add a new file
 3. Name your file '{category name}.md' (e.g. 'rules-to-better-communication.md')
-4. Edit the index.md file, you need to add the following fields in the frontmater
+4. Edit the index.md file, you need to add the following fields in the frontmatter
     - type: value must be set to 'category'
     - title: the title of the category, this will be display on the home page and the category page
     - index: list of categories URI composing the top-category
