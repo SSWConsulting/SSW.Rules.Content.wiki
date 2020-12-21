@@ -15,14 +15,17 @@ It's fast, fun, and gives you credits on your GitHub stats.
 ![Select Edit in GitHub](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/CommitChange.png?raw=true)
 **Figure: Tell them what you did, then click "Commit changes"**
 
-5. Open Pull Request and assign reviewers  
+5. Open Pull Request and assign reviewers
+
 **TODO add screenshot** 
 
-6. Create Pull Request Once you've done as many changes as you want, then pass it over to the reviewers by clicking "Create pull request" 
+6. Create Pull Request Once you've done as many changes as you want, then pass it over to the reviewers by clicking "Create pull request"
+ 
 **TODO add screenshot** 
 
 7. Done! Once you see a green "Open" you just need to be patient.  
 The red crosses are normal, you are just waiting for the reviewers.
+
 **TODO add screenshot** 
 
 [Next Step: Using Markdown >](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown)
