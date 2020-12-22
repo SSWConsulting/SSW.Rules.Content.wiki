@@ -34,17 +34,14 @@ related:
 
 ---
 ```
-**Figure: Example or Rule frontmatter **
+**Figure: Example or Rule frontmatter**
 7. Add the text of your rule in markdown. You can use the tag <!--endintro--> to write a summary of your rule. What is written before this tag will be diplayed on the category page when 'Show Blurb' is selected.
 8. Save your changes, see [Saving rules](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Saving-Rules)
 
 
 ```
 
-
-
-
-
 <!--endintro-->
+
 ```
-**Figure: Rule template**
+**Figure: Rule template content**
