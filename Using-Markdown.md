@@ -45,6 +45,11 @@ Colons can be used to align columns.
 ![Image Alt Text](https://server.com/path/to/picture.jpg)
 ```
 
+### SSW fenced blocks
+SSW has created some fenced blocks that you can use to make your rules even better.
+
+Check them out on [this](https://github.com/SSWConsulting/SSW.Rules.Content/blob/content-migration-19/rules/rule/rule.md) sample page. 
+
 ***
 
 [Next Step: Updating CRM >](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/3.-Updating-CRM)
