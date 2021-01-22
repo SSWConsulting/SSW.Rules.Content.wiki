@@ -34,47 +34,43 @@ git push
 
 1. Navigate to your fork of SSW.Rules.Content
 
-**TODO Add screenshot**
+2. Click "New pull request"
 
-3. Click "New pull request"  
 > This screen may look familiar as this is how we normally make a Pull Request from our fork back to the base Repository.  
 > We want to reverse this so that any changes that have been made on SSWConsulting/SSW.Rules.Content are synced with our fork.  
 To do this we will create a Pull Request back into our fork.    
 
-**TODO Add screenshot**
+3. Change the base repository to your fork
 
-4. Change the base repository to your fork
+![Change base repository](https://github.com/SSWConsulting/SSW.Rules.Content/blob/add-screenshots/_docs/images/ChangeBaseRepo.png?raw=true)
 
-**TODO Add screenshot**
-
-5. Compare the changes across forks  
+4. Compare the changes across forks  
 You'll receive a message saying "There isn't anything to compare". This is because our source and destination are the same.  
 Click "compare across forks"   
 
-**TODO Add screenshot**
+![Compare across forks](https://github.com/SSWConsulting/SSW.Rules.Content/blob/add-screenshots/_docs/images/CompareAcrossForks.png?raw=true)
 
-6. Change the head repository to SSWConsulting/SSW.Rules.Content (Where we are pulling from)  
+5. Change the head repository to SSWConsulting/SSW.Rules.Content (Where we are pulling from)  
 
-**TODO Add screenshot**
+![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/add-screenshots/_docs/images/ChangeHeadRepo2.png?raw=true)
 
-7. Click "Create pull request"  
+6. Click "Create pull request"  
 
-**TODO Add screenshot**
+![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/add-screenshots/_docs/images/CreatePR-UpdateFork.png?raw=true)
 
-8. Add a name for the pull request and click "Create pull request"  
+7. Add a name for the pull request and click "Create pull request"  
 
-**TODO Add screenshot**
+![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/add-screenshots/_docs/images/CreateNew-UpdateFork.png?raw=true)
 
-9. Click "Merge Pull Request"  
+8. Click "Merge Pull Request"  
 
-**TODO Add screenshot** 
+![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/add-screenshots/_docs/images/MergeFromForkPR.png?raw=true)
 
-10. Click "Confirm merge"  
+9. Click "Confirm merge"  
 
-**TODO Add screenshot**
+![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/add-screenshots/_docs/images/Confirm.png?raw=true)
 
 
-11. Congratulations!! Your fork is up to date!  
+10. Congratulations!! Your fork is up to date!  
 
-**TODO Add screenshot**
 
