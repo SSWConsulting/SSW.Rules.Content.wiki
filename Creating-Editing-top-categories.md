@@ -30,4 +30,4 @@ index:
 
 ---
 ```
-**Figure: Frontmatter example for a top-categorie**
+**Figure: Frontmatter example for a top-category**
