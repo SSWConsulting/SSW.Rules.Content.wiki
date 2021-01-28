@@ -42,33 +42,33 @@ To do this we will create a Pull Request back into our fork.
 
 3. Change the base repository to your fork
 
-![Change base repository](https://github.com/SSWConsulting/SSW.Rules.Content/blob/add-screenshots/_docs/images/ChangeBaseRepo.png?raw=true)
+![Change base repository](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/ChangeBaseRepo.png?raw=true)
 
 4. Compare the changes across forks  
 You'll receive a message saying "There isn't anything to compare". This is because our source and destination are the same.  
 Click "compare across forks"   
 
-![Compare across forks](https://github.com/SSWConsulting/SSW.Rules.Content/blob/add-screenshots/_docs/images/CompareAcrossForks.png?raw=true)
+![Compare across forks](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/CompareAcrossForks.png?raw=true)
 
 5. Change the head repository to SSWConsulting/SSW.Rules.Content (Where we are pulling from)  
 
-![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/add-screenshots/_docs/images/ChangeHeadRepo2.png?raw=true)
+![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/ChangeHeadRepo2.png?raw=true)
 
 6. Click "Create pull request"  
 
-![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/add-screenshots/_docs/images/CreatePR-UpdateFork.png?raw=true)
+![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/CreatePR-UpdateFork.png?raw=true)
 
 7. Add a name for the pull request and click "Create pull request"  
 
-![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/add-screenshots/_docs/images/CreateNew-UpdateFork.png?raw=true)
+![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/CreateNew-UpdateFork.png?raw=true)
 
 8. Click "Merge Pull Request"  
 
-![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/add-screenshots/_docs/images/MergeFromForkPR.png?raw=true)
+![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/MergeFromForkPR.png?raw=true)
 
 9. Click "Confirm merge"  
 
-![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/add-screenshots/_docs/images/Confirm.png?raw=true)
+![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/Confirm.png?raw=true)
 
 
 10. Congratulations!! Your fork is up to date!  
