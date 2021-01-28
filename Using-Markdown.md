@@ -51,5 +51,3 @@ SSW has created some fenced blocks that you can use to make your rules even bett
 Check them out on [this](https://github.com/SSWConsulting/SSW.Rules.Content/blob/content-migration-19/rules/rule/rule.md) sample page. 
 
 ***
-
-[Next Step: Updating CRM >](https://github.com/SSWConsulting/SSW.People.Profiles/wiki/3.-Updating-CRM)
