@@ -2,8 +2,7 @@
 
 ## Welcome to the SSW.Rules.Content wiki!
 
-Creating and changing rules is easy, use the index on the right to navigate to the relevant page -->
-Otherwise, follow the tutorial, starting with Step 1 below!
+Creating and changing rules is easy, use the index on the right to navigate to the relevant page
 ---
 
 [Next Step: 1. Quick Edits >](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Quick-Edits)
