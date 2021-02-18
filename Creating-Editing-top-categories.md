@@ -1,7 +1,7 @@
 ## Add a top-category
-You think rules could have a new top-category, then follow these steps:
+If you think rules could have a new top-category, follow these steps:
 
-1. Open the GitHub repo and open the 'categories' folder
+1. Open the GitHub SSW.Rules.Content repo and open the 'categories' folder
 2. Click Add a new file
 3. Name your file '{top-category name}/index.md' (e.g, 'Communication/index.md')
 4. Edit the index.md file, you need to add the following fields in the frontmatter
@@ -10,7 +10,8 @@ You think rules could have a new top-category, then follow these steps:
     - index: list of categories URI composing the top-category
 
 ## Edit a top-category
-1. Open GitHub
+To edit a top-category, follow these steps:
+1. Open the GitHub SSW.Rules.Content repo
 2. Open the folder 'categories', then the folder with the top-category name
 3. Open the 'index.md' file
 4. Click on the pencil
