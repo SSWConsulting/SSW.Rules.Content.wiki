@@ -1,7 +1,7 @@
 ## Add a category
-You think rules could have a new category, then follow these steps:
+If you think rules could have a new category, follow these steps:
 
-1. Open the GitHub repo and open the 'categories/{top-category name}' (e.g. 'categories/Communication) folder
+1. Open the GitHub SSW.Rules.Content repo and open the 'categories/{top-category name}' (e.g. 'categories/Communication) folder
 2. Click Add a new file
 3. Name your file '{category name}.md' (e.g. 'rules-to-better-communication.md')
 4. Edit the index.md file, you need to add the following fields in the frontmatter
@@ -13,8 +13,9 @@ You think rules could have a new category, then follow these steps:
 5. You can add a summary for the category using SSW.Rules Markdown syntax, it is recommended to keep it simple.
 
 ## Edit a category 
-1. Click on the edit link on the category page
-2. Once on GitHub, click on the pencil
+If you need to edit a category, follow these steps:
+1. Click on the edit button on the SSW Rules category page
+2. Once on GitHub, click on the pencil button
 3. Make the changes you want
 4. Save your change see [Saving rules](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Saving-Rules)
 
@@ -32,6 +33,8 @@ index:
 ---
 This is a summary for the category
 ```
-**Figure: Frontmatter example for a top-categorie**
+**Figure: Frontmatter example for a top-category**
 
 For the SSW.Rules markdown syntax, read the [sample page](https://www.ssw.com.au/rules/rule)
+
+[Next Step: 5. Creating rules](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Creating-rules)
