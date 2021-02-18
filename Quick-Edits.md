@@ -21,7 +21,6 @@ It's fast, fun, and gives you credits on your GitHub stats.
 
 6. Done! Once you see a green "Open" you just need to be patient.  
 The red crosses are normal, you are just waiting for the reviewers.
-
 ![Open Pull request](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/OpenPr.png?raw=true)
 **Figure: Pull request is open and waiting for review**
 
