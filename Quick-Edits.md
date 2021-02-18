@@ -20,7 +20,7 @@ It's fast, fun, and gives you credits on your GitHub stats.
 ![Open Pull Request](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/CreatePR.png?raw=true)
 **Figure: Add reviewers then open the pull request**
 
-7. Done! Once you see a green "Open" you just need to be patient.  
+6. Done! Once you see a green "Open" you just need to be patient.  
 The red crosses are normal, you are just waiting for the reviewers.
 
 ![Open Pull request](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/OpenPr.png?raw=true)
