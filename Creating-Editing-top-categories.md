@@ -32,3 +32,7 @@ index:
 ---
 ```
 **Figure: Frontmatter example for a top-category**
+
+***
+
+[Next Step: 4. Creating/Editing categories](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Creating-Editing-categories)
