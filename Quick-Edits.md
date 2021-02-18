@@ -16,7 +16,6 @@ It's fast, fun, and gives you credits on your GitHub stats.
 **Figure: Tell them what you did, then click "Commit changes"**
 
 5. Once you've added reviewers, press Create Pull Request
-
 ![Open Pull Request](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/CreatePR.png?raw=true)
 **Figure: Add reviewers then open the pull request**
 
@@ -24,7 +23,6 @@ It's fast, fun, and gives you credits on your GitHub stats.
 The red crosses are normal, you are just waiting for the reviewers.
 
 ![Open Pull request](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/OpenPr.png?raw=true)
-
 **Figure: Pull request is open and waiting for review**
 
 [Next Step: Using Markdown >](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown)
