@@ -24,4 +24,4 @@ The red crosses are normal, you are just waiting for the reviewers.
 ![Open Pull request](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/OpenPr.png?raw=true)
 **Figure: Pull request is open and waiting for review**
 
-[Next Step: Using Markdown >](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown)
+[Next Step: 2. Using Markdown >](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown)
