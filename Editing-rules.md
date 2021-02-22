@@ -8,7 +8,7 @@ For the SSW.Rules markdown syntax, check out this sample markdown [rule.](https:
 
 
 ### How to add Acknowledgements
-
+```
 ---
 type: rule
 archivedreason: 
@@ -28,4 +28,4 @@ authors:
 related: []
 
 ---
-
+```
