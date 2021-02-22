@@ -9,5 +9,23 @@ For the SSW.Rules markdown syntax, check out this sample markdown [rule.](https:
 
 ### How to add Acknowledgements
 
-TODO - Christian
+---
+type: rule
+archivedreason: 
+title: Accommodation - Do you know the best online accommodation websites?
+guid: 8d59feea-03b4-4cfc-b26e-77b2655293d9
+uri: accommodation---do-you-know-the-best-online-accommodation-websites
+created: 2015-04-28T05:06:33.0000000Z
+authors:
+- title: Adam Cogan
+  url: https://ssw.com.au/people/adam-cogan
+- title: Adam Cogan
+  url: https://ssw.com.au/people/adam-cogan
+  img: https://github.com/SSWConsulting/SSW.People.Profiles/raw/main/Adam-Cogan/Images/Adam-Cogan-Sketch.jpg
+- title: Adam Cogan
+  url: https://github.com/adamcogan
+- title: Adam Cogan
+related: []
+
+---
 
