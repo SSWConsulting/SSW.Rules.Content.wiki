@@ -1,5 +1,6 @@
 ### Index
 #### Getting started 
+- **[Fork the repository](Fork-the-repository)**
 - **[Quick Edits](Quick-Edits)**
 - **[Using Markdown](Using-Markdown)**
 
