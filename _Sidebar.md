@@ -4,13 +4,13 @@
 - **[Quick Edits](Quick-Edits)**
 - **[Using Markdown](Using-Markdown)**
 
-#### Categories
-- **[Creating/Editing top categories](Creating-Editing-top-categories)**
-- **[Creating/Editing categories](Creating-Editing-categories)**
-
 #### Rules
 - **[Creating rules](Creating-rules)**
 - **[Editing Rules](Editing-rules)**
+
+#### Categories
+- **[Creating/Editing top categories](Creating-Editing-top-categories)**
+- **[Creating/Editing categories](Creating-Editing-categories)**
 
 #### Saving changes
 - **[Saving Rules](Saving-Rules)**
