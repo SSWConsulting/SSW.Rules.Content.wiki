@@ -37,4 +37,6 @@ This is a summary for the category
 
 For the SSW.Rules markdown syntax, read the [sample page](https://www.ssw.com.au/rules/rule)
 
+**WARNING: Do not leave categories empty.**
+
 [Next Step: 5. Creating rules](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Creating-rules)
