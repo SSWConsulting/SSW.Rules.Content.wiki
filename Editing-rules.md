@@ -6,6 +6,9 @@
 
 For the SSW.Rules markdown syntax, check out this sample markdown [rule.](https://github.com/SSWConsulting/SSW.Rules.Content/blob/content-migration-19/rules/rule/rule.md) Click [here](https://www.ssw.com.au/rules/rule) to see how it looks.
 
+## How to add an image
+
+To add an image add it as a separate file in the same folder as a rule. You can then reference that file directly in the markdown (e.g. !\[Figure: The Outlook calendar\](outlook-calendar-example.png))
 
 ## How to add Acknowledgements
 
