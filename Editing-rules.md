@@ -8,7 +8,7 @@ For the SSW.Rules markdown syntax, check out this sample markdown [rule.](https:
 
 ## How to add an image
 
-To add an image add it as a separate file in the same folder as a rule. You can then reference that file directly in the markdown (e.g. !\[Figure: The Outlook calendar\](outlook-calendar-example.png))
+To add an image, add it as a separate file in the same folder as the rule. You can then reference that file directly in the markdown (e.g. !\[Figure: The Outlook calendar\](outlook-calendar-example.png))
 
 ## How to add Acknowledgements
 
