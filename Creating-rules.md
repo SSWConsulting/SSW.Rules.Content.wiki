@@ -12,9 +12,10 @@
     - archivedreason: must be deleted or be left empty, used only for an archived rule
     - title: the title of the rule as it will appear on the rule page
     - guid : unique identifier of the rule in CosmosDb
+      - https://www.guidgen.com/
     - uri: uri of the rule
     - created: creation date of the rule
-    - authors: used in the acknowledgement section
+    - authors: used in the acknowledgment section
     - related: list of related rules
 ```
 ---
