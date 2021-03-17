@@ -1,11 +1,11 @@
 ### Index
 
-- **[Home](Home)**
+**[Home](Home)**
 
 #### Getting Started (Tutorial)
-- **How to Edit Rules**
-- **How to Create Rules**
-- **How to Add and Edit Categories and Top Categories**
+- **[How to Edit Rules](How-to-Edit-Rules)**
+- **[How to Create Rules](How-to-Create-Rules)**
+- **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories)**
 
 ### Editing Rules
 - **[Quick Edits](Quick-Edits)**
@@ -14,7 +14,7 @@
 - **[Using Markdown](Using-Markdown)**
 
 ### Creating Rules
-- **How to Add an Image**
-- **How to Add an Acknowledgment**
+- **[How to Add an Image](How-to-Add-an-Image)**
+- **[How to Add an Acknowledgment](How-to-Add-an-Acknowledgment)**
 
 #### [Appendix](Appendix)
