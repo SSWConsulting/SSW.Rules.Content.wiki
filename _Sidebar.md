@@ -2,21 +2,19 @@
 
 - **[Home](Home)**
 
-#### Getting started 
-- **[Fork the repository (One time setup)](Fork-the-repository)**
+#### Getting Started (Tutorial)
+- **How to Edit Rules**
+- **How to Create Rules**
+- **How to Add and Edit Categories and Top Categories**
+
+### Editing Rules
 - **[Quick Edits](Quick-Edits)**
+- **[Fork the repository (One time setup)](Fork-the-repository)**
+- **[Updating your fork](Updating-your-fork)**
 - **[Using Markdown](Using-Markdown)**
 
-#### Rules
-- **[Creating rules](Creating-rules)**
-- **[Editing Rules](Editing-rules)**
-
-#### Categories
-- **[Creating/Editing top categories](Creating-Editing-top-categories)**
-- **[Creating/Editing categories](Creating-Editing-categories)**
-
-#### Saving changes
-- **[Saving Rules](Saving-Rules)**
-- **[Updating your fork](Updating-your-fork)**
+### Creating Rules
+- **How to Add an Image**
+- **How to Add an Acknowledgment**
 
 #### [Appendix](Appendix)
