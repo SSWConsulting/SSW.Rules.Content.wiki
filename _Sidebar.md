@@ -1,6 +1,6 @@
 ### Index
 
-**[Homepage](Home)**
+- **[Homepage](Home)**
 
 #### Getting started 
 - **[Fork the repository (One time setup)](Fork-the-repository)**
