@@ -1,4 +1,7 @@
 ### Index
+
+**[Homepage](Home)**
+
 #### Getting started 
 - **[Fork the repository (One time setup)](Fork-the-repository)**
 - **[Quick Edits](Quick-Edits)**
