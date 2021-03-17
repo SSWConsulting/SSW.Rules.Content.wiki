@@ -11,8 +11,8 @@
     - type: value must be set to 'rule'
     - archivedreason: must be deleted or be left empty, used only for an archived rule
     - title: the title of the rule as it will appear on the rule page
-    - guid : unique identifier of the rule in CosmosDb
-      - https://www.guidgen.com/
+    - guid: unique identifier of the rule in CosmosDb
+      - You can use [guidgen.com/](https://www.guidgen.com/) to get a guid
     - uri: uri of the rule
     - created: creation date of the rule
     - authors: used in the acknowledgment section
@@ -40,7 +40,6 @@ related:
 
 7. Add the text of your rule in [markdown](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown). You can use the tag <!--endintro--> to write a summary of your rule. What is written before this tag will be diplayed on the category page when 'Show Blurb' is selected.
 8. Save your changes, see [Saving rules](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Saving-Rules)
-
 
 ```
 
