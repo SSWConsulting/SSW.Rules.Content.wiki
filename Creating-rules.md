@@ -16,6 +16,7 @@
     - uri: uri of the rule
     - created: creation date of the rule
     - authors: used in the acknowledgment section
+      - See [How to add Acknowledgements](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Editing-rules)
     - related: list of related rules
 ```
 ---
