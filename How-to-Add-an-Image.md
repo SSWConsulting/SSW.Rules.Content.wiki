@@ -1,0 +1,1 @@
+### TODO: Add the information on how to add an image from Adding Rules into here.
