@@ -15,11 +15,15 @@ It's fast, fun, and gives you credits on your GitHub stats.
 ![Select Edit in GitHub](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/CommitChange.png?raw=true)
 **Figure: Tell them what you did, then click "Commit changes"**
 
-5. Once you've added reviewers, press Create Pull Request
-![Open Pull Request](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/CreatePR.png?raw=true)
-**Figure: Add reviewers then open the pull request**
+5. Add reviewers
+![Add reviewers](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/AddReviewers.png)
+**Figure: Add reviewers**
 
-6. Done! Once you see a green "Open" you just need to be patient.  
+6. Press Create Pull Request, and make sure the base repository is SSW.Rules.Content and base is main.
+![Open Pull Request](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/CreatePR.png?raw=true)
+**Figure: Open the pull request**
+
+7. Done! Once you see a green "Open" you just need to be patient.  
 The red crosses are normal, you are just waiting for the reviewers.
 ![Open Pull request](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/OpenPr.png?raw=true)
 **Figure: Pull request is open and waiting for review**
