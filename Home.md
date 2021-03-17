@@ -3,13 +3,15 @@
 ## Welcome to the SSW.Rules.Content wiki!
 
 - Creating and changing rules is easy! Use the index on the right to navigate to the relevant page.
-- You can also complete the entire tutorial, see Step 1 below!
+- You can also complete the entire tutorial, see Getting Started (Tutorial) in the Index, or the links below!
 
 ---
 
 ### Tutorial
 
-[Step 1: Quick Edits >](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Quick-Edits)
+- [Step 1: How to Edit Rules](How-to-Edit-Rules)
+- [Step 2: How to Create Rules](How-to-Create-Rules)
+- [Step 3: How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories)
 
 ---
 
