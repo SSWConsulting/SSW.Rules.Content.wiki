@@ -1,0 +1,1 @@
+### TODO: Add how to add and edit categories and top categories, putting both current page information in here, as very related.
