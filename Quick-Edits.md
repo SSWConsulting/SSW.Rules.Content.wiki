@@ -15,7 +15,7 @@ It's fast, fun, and gives you credits on your GitHub stats.
 ![Select Edit in GitHub](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/CommitChange.png?raw=true)
 **Figure: Tell them what you did, then click "Commit changes"**
 
-5. Add reviewers
+5. Add reviewers. First click the settings cog, and then search for your desired reviewer.
 ![Add reviewers](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/AddReviewers.png)
 **Figure: Add reviewers**
 
