@@ -14,7 +14,10 @@
     - guid: unique identifier of the rule in CosmosDb
       - You can use [guidgen.com/](https://www.guidgen.com/) to get a guid
     - uri: uri of the rule
+      - [Use dashes in your URLs](https://www.ssw.com.au/rules/use-dashes-in-urls)
+      - [Make short and readable URLs](https://www.ssw.com.au/rules/create-friendly-short-urls)
     - created: creation date of the rule
+      - TODO: Add formatting for dates
     - authors: used in the acknowledgment section
       - See [How to add Acknowledgements](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Editing-rules)
     - related: list of related rules
