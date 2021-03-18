@@ -3,7 +3,7 @@
 
 ## Manual creation
 
-To create a rule manually, you will make the changes on your forked repository, and merge them back into the base SSW.Rules.Content repository. Follow these steps:
+To create a rule manually, you need to make the changes on your forked repository, and merge them back into the base SSW.Rules.Content repository. Follow these steps:
 
 1. Go to your forked repository: {User}/SSW.Rules.Content. If you don't have a fork of the content repo, see **[Fork the repository (One time setup)](Fork-the-repository)**
 2. Go to the 'rules' folder, and click Add a new file
