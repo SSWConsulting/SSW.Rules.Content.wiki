@@ -17,6 +17,6 @@
 ![Forking...](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/Fork-NewForkCreated.png?raw=true)  
 **Figure: Check that it has _YourAccountName_/SSW.Rules.Content on the left**
 
-6. Enable Workflows in your GitHub Fork  
+6. **IMPORTANT:** Enable Workflows in your GitHub Fork  
 ![Forking...](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/Fork-EnableWorkflows.png?raw=true)  
 **Figure: Enable Workflows on your GitHub Fork**
