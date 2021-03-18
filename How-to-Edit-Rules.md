@@ -2,6 +2,7 @@ Editing on GitHub is sooo much better than sending an email in the format of cha
 
 TODO: Add GoodGitHubStats.png
 
+---
 
 ### Using Markdown
 
