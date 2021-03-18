@@ -3,7 +3,7 @@
 ## Welcome to the SSW.Rules.Content wiki!
 
 - Creating and changing rules is easy! Use the index on the right to navigate to the relevant page.
-- You can also complete the entire tutorial, see Getting Started (Tutorial) in the Index, or the links below!
+- You can also complete the entire tutorial, see the links below, or the Getting Started (Tutorial) section of the Index!
 
 ---
 
