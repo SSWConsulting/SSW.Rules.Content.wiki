@@ -1,5 +1,4 @@
-Editing on GitHub is sooo much better than sending an email in the format of change x to y.
-It's fast, fun, and gives you credits on your GitHub stats.
+When you are only making a small change, this is the best way to do it! It's much faster than using forks, and can be done directly from the rule (for changes on the fly :muscle:).
 
 1. Select "Edit" on the rule, which will take you to the GitHub markdown.
 ![Edit Rule](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/EditRule.png?raw=true)
