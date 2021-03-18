@@ -1,5 +1,7 @@
 We use forks because they give some benefits when making big changes to a GitHub repository.
 
+---
+
 ## Editing with a fork
 
 **Note:** If you want to add a rule or category/top category, this is the wrong page for you! See **[How to Create Rules](How-to-Create-Rules)** and **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories)**. 
@@ -7,24 +9,29 @@ We use forks because they give some benefits when making big changes to a GitHub
 To edit a rule with your forked repository, follow these steps:
 
 1. Go to your forked repository: {User}/SSW.Rules.Content. If you don't have a fork of the SSW.Rules.Content repository, see **Fork the repository (One-time setup)** section below.
-2. Navigate to a file you want to change. You can use the 'Go to file' button to search for a rule.
-**TODO: Add GoToFile.png**
+2. Navigate to a file you want to change. You can use the `Go to file` button to search for a rule.
+
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/GoToFile.png)
+**Figure: Search for your file by clicking Go to file**
 
 3. Click on the pencil button to edit the file.
-**TODO: Add EditRule.png**
+
+
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/EditRule.png)
+**Figure: Click edit a rule**
 
 4. Once you are happy with your changes, scroll to the bottom of the page to the commit box. Add a useful commit message and description, and make sure you are committing directly to the main branch of your forked repository.
-**TODO: Add CommitChanges.png**
+
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/CommitChanges.png)
+**Figure: Commit your changes**
 
 3. Merge your changes, by following **[Merging Your Fork](Merging-Your-Fork)**
 
+---
+
 ## Fork the repository (One-time setup)
 
----
-
 **Warning: Remember to Enable Workflows in step 6. Skipping this step will generate an error and you won't get credit for the content change!**
-
----
 
 1. [Log in](https://github.com/login) to GitHub, or [create an account](https://github.com/join) if you haven't already.
 
