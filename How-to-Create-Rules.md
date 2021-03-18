@@ -60,3 +60,6 @@ Markdown not shown in the blurb
 
 ## Automated creation
 **TODO: Describe the process**
+
+### Next Step
+See **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories)**
