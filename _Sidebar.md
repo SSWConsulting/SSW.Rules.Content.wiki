@@ -9,7 +9,7 @@
 
 #### Editing Rules
 - **[Quick Edits](Quick-Edits)**
-- **[Fork the repository (One time setup)](Fork-the-repository)**
+- **[Editing with Forks](Editing-with-Forks)**
 - **[Merging Your Fork](Merging-Your-Fork)**
 - **[Updating your fork](Updating-your-fork)**
 - **[Using Markdown](Using-Markdown)**
