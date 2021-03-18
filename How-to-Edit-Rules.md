@@ -1,6 +1,8 @@
 Editing on GitHub is sooo much better than sending an email in the format of change x to y. It's fast, fun, and gives you credits on your GitHub stats.
 
-TODO: Add GoodGitHubStats.png
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/GoodGitHubStats.png)
+
+**Figure: Some good GitHub stats :smile:**
 
 ---
 
@@ -8,7 +10,9 @@ TODO: Add GoodGitHubStats.png
 
 All rules are written in Markdown, and so you're going to need to know it if you want to edit one! If you want to brush up on your skills, see **[Using Markdown](Using-Markdown)**.
 
-TODO: Add RuleUsingMarkdown.png
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/RuleUsingMarkdown.png)
+
+**Figure: A rule using markdown**
 
 ---
 
