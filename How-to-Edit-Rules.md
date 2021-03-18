@@ -16,7 +16,7 @@ TODO: Add RuleUsingMarkdown.png
 Here at SSW Rules, we like to use different methods for editing rules depending on the size of the change.
 
 - If the edit is quick, such as fixing a typo or a poorly formatted section of a rule, use the method on **[Quick Edits](Quick-Edits)**
-- If the edit is larger, such as (TODO: Give example), use the method on **[Fork the repository (One time setup)](Fork-the-repository)**
+- If the edit is larger, such as major content changes or additions, use the method on **[Fork the repository (One time setup)](Fork-the-repository)**
 
 **Note:** If you haven't worked on your fork for a while, you might need to update it to the current version. See **[Updating your fork](Updating-your-fork)**
 
