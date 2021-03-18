@@ -3,10 +3,10 @@
 
 ## Manual creation
 
-To create a rule manually, follow these steps:
+To create a rule manually, you will make the changes on your forked repository, and merge them back into the base SSW.Rules.Content repository. Follow these steps:
 
-1. Open the GitHub [SSW.Rules.Content](https://github.com/SSWConsulting/SSW.Rules.Content) repository and go to the 'rules' folder.
-2. Click Add a new file
+1. Go to your forked repository: {User}/SSW.Rules.Content. If you don't have a fork of the content repo, see **[Fork the repository (One time setup)](Fork-the-repository)**
+2. Go to the 'rules' folder, and click Add a new file
 3. Name your file '{rule uri}/index.md' (e.g, 'do-you-encourage-experimentation/index.md')
 4. Edit the file by clicking the pencil symbol.
 5. Copy the content of the [rule template](https://raw.githubusercontent.com/SSWConsulting/SSW.Rules.Content/main/template/rule.md) to this file.
