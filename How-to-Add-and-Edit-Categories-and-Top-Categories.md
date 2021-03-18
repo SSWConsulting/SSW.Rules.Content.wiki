@@ -16,7 +16,7 @@ If you think rules could have a new category, follow these steps:
 6. In the your `{category name}.md` file, you need to add the following fields in the frontmatter
     - `type:` value must be set to 'category'
     - `title:` the title of the category, this will be display on the home page and the category page
-    - `index:` list of URIs of the rules composing the category
+    - `index:` A markdown list of URIs of the rules composing the category
     - `uri:` same as the name of the file without the .md extension
       - [Use dashes in your URLs](https://www.ssw.com.au/rules/use-dashes-in-urls)
       - [Make short and readable URLs](https://www.ssw.com.au/rules/create-friendly-short-urls)
