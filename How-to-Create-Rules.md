@@ -58,4 +58,4 @@ Markdown not shown in the blurb
 ```
 **Figure: The use of editintro**
 
-8. Save your changes, see [Saving rules](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Saving-Rules)
+8. Merge your changes, see **[Merging Your Fork](Merging-Your-Fork)**
