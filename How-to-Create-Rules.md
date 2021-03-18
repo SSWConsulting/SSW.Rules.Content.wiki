@@ -22,7 +22,7 @@ To create a rule manually, you will make the changes on your forked repository, 
     - created: creation date of the rule
       - **TODO: Add formatting for dates**
     - authors: used in the acknowledgment section
-      - [How to add Acknowledgements](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Editing-rules)
+      - See [How to Add an Acknowledgment](How-to-Add-an-Acknowledgment)
     - related: list of related rules
 
 See this frontmatter example:
