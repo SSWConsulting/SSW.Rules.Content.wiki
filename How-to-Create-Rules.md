@@ -1,6 +1,3 @@
-## Automated creation
-**TODO: Describe the process**
-
 ## Manual creation
 
 Creating a new rule is a big change, and so you need to make the changes on a forked repository, and merge them back into the base SSW.Rules.Content repository. Follow these steps:
@@ -59,3 +56,7 @@ Markdown not shown in the blurb
 **Figure: The use of editintro**
 
 8. Merge your changes, see **[Merging Your Fork](Merging-Your-Fork)**
+
+
+## Automated creation
+**TODO: Describe the process**
