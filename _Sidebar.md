@@ -8,8 +8,7 @@
 - **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories)**
 
 #### Editing Rules
-- **[Quick Edits](Quick-Edits)**
-- **[Editing with Forks](Editing-with-Forks)**
+- **[Creating your Fork (One time setup)](Creating-your-Fork-(One-time-setup))**
 - **[Merging Your Fork](Merging-Your-Fork)**
 - **[Updating your fork](Updating-your-fork)**
 - **[Using Markdown](Using-Markdown)**
