@@ -1,5 +1,3 @@
-## Fork the repository (One-time setup)
-
 **WARNING: Remember to Enable Workflows in step 6. Skipping this step will generate an error and you won't get credit for the content change!**
 
 1. [Log in](https://github.com/login) to GitHub, or [create an account](https://github.com/join) if you haven't already.
