@@ -4,12 +4,11 @@ Editing on GitHub is sooo much better than sending an email in the format of cha
 
 **Figure: Some good GitHub stats :smile:**
 
-### How to Edit Rules: Using Forks
+## How to Edit Rules: Using Forks
 
 We use forks to edit rules because they don't require write permissions to the SSW.Rules.Content repository, which many people don't have!
 
 To get started, do you have a fork of the SSW.Rules.Content repository? If not, follow the steps in this wiki page: **[Creating your Fork (One time setup)](Creating-your-Fork-(One-time-setup))**
-
 
 Now you have your forked repository, follow these steps:
 
@@ -21,7 +20,6 @@ Now you have your forked repository, follow these steps:
 
 3. Click on the pencil button to edit the file.
 
-
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/EditRule.png)
 **Figure: Click edit a rule**
 
@@ -32,7 +30,15 @@ Now you have your forked repository, follow these steps:
 
 3. Merge your changes, by following **[Merging Your Fork](Merging-Your-Fork)**
 
-### Using Markdown
+## Updating your Fork
+
+If you haven't touched your Fork in a while, it might be quite far behind the SSW.Rules.Content repository. You can tell if it is behind by looking at the message on your fork, as shown below. Follow the steps here to update your fork: **[Updating your fork](Updating-your-fork)**
+
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/OutOfDateFork.png)
+**Figure: Message indicating out of date fork.**
+
+
+## Using Markdown
 
 All rules are written in Markdown, and so you're going to need to know it if you want to edit one! If you want to brush up on your skills, see **[Using Markdown](Using-Markdown)**.
 
