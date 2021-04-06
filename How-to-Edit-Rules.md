@@ -4,15 +4,7 @@ Editing on GitHub is sooo much better than sending an email in the format of cha
 
 **Figure: Some good GitHub stats :smile:**
 
-### Using Markdown
-
-All rules are written in Markdown, and so you're going to need to know it if you want to edit one! If you want to brush up on your skills, see **[Using Markdown](Using-Markdown)**.
-
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/RuleUsingMarkdown.png)
-
-**Figure: A rule using markdown**
-
-### How to Edit a Rule: Using Forks
+### How to Edit Rules: Using Forks
 
 We use forks to edit rules because they don't require write permissions to the SSW.Rules.Content repository, which many people don't have!
 
@@ -40,6 +32,14 @@ Now you have your forked repository, follow these steps:
 **Figure: Commit your changes**
 
 3. Merge your changes, by following **[Merging Your Fork](Merging-Your-Fork)**
+
+### Using Markdown
+
+All rules are written in Markdown, and so you're going to need to know it if you want to edit one! If you want to brush up on your skills, see **[Using Markdown](Using-Markdown)**.
+
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/RuleUsingMarkdown.png)
+
+**Figure: A rule using markdown**
 
 ### Next Step
 See **[How to Create Rules](How-to-Create-Rules)**
