@@ -15,10 +15,10 @@
 
 ---
 
-### SSW Rules YouTube Channel
+### SSW Rules YouTube Playlist
 
 <img align="left" width="32" height="22" src="https://raw.githubusercontent.com/SSWConsulting/SSW.Rules.Content/main/_docs/images/youtube_social_icon_red.png">
 
-[SSW.Rules YouTube Channel](https://www.youtube.com/channel/UCrr5pDDM5Fnvgk4fCXfsX-A)
+[SSW.Rules YouTube Playlist](https://www.youtube.com/playlist?list=PL2D76671C48B85420)
 
 ---
