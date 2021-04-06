@@ -5,6 +5,8 @@ Adding and Editing Categories and Top Categories should be done via merging a **
 
 # Categories
 
+It is useful to group rules into categories, for better perusal!
+
 ## Add a category
 If you think rules could have a new category, follow these steps:
 
@@ -58,6 +60,8 @@ For the SSW.Rules markdown syntax, read the [sample page](https://www.ssw.com.au
 ---
 
 # Top Categories
+
+A top category is a group of categories that are related!
 
 ## Add a top-category
 
