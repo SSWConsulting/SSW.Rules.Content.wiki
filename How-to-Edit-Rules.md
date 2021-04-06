@@ -8,8 +8,7 @@ Editing on GitHub is sooo much better than sending an email in the format of cha
 
 We use forks to edit rules because they don't require write permissions to the SSW.Rules.Content repository, which many people don't have!
 
-To get started, do you have a fork of the SSW.Rules.Content repository? If not, follow the steps in this wiki page: **[Creating your Fork (One time setup)
-](Creating-your-Fork-(One-time-setup))**
+To get started, do you have a fork of the SSW.Rules.Content repository? If not, follow the steps in this wiki page: **[Creating your Fork (One time setup)](Creating-your-Fork-(One-time-setup))**
 
 
 Now you have your forked repository, follow these steps:
