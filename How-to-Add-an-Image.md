@@ -2,7 +2,7 @@ To add an image to a rule, follow these steps:
 
 1. Navigate to your forked repository
 2. Add the image as a separate file in the same folder as the `rule.md` file. You can do this by clicking `Add file` | `Upload files` 
-2. In the rule.md file, you can then reference the image directly in the markdown (e.g. !\[Figure: The Outlook calendar\](outlook-calendar-example.png)). See **[Using Markdown](Using-Markdown)** if you don't know how to do this.
+2. In the rule.md file, you can then reference the image directly in the markdown (e.g. `![Figure: The Outlook calendar](outlook-calendar-example.png)`). See **[Using Markdown](Using-Markdown)** if you don't know how to do this.
 
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/ImageInFile.png)
 **Figure: Image in the rule folder**
