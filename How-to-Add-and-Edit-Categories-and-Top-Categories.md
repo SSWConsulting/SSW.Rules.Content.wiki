@@ -40,7 +40,6 @@ index:
 - communication---do-you-know-the-options-for-remote-meetings
 - do-you-always-call-first-before-emailing
 ---
-
 This is a summary for the category
 ```
 **Figure: Frontmatter example for a category**
