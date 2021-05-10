@@ -44,6 +44,8 @@ This is a summary for the category
 ```
 **Figure: Frontmatter example for a category**
 
+**Tip: Don't add a new line after the front matter as this has caused issues in the past.**
+
 ## Edit a category 
 If you need to edit a category, follow these steps:
 1. Go to your forked repository.
