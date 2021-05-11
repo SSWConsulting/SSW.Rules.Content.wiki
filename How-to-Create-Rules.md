@@ -4,7 +4,7 @@ Creating a new rule is a big change on multiple files, and so you need to make t
 
 1. Go to your forked repository: {User}/SSW.Rules.Content. If you don't have a fork of the SSW.Rules.Content repository, see the instructions in **[Editing with Forks](Editing-with-Forks)**
 2. Go to the `rules` folder, and click `Add file | Create new file`
-3. Name your file `{rule uri}/rule.md` (e.g, 'do-you-encourage-experimentation/index.md')
+3. Name your file `{rule uri}/rule.md` (e.g, 'do-you-encourage-experimentation/rule.md')
 4. Edit the file by clicking the pencil symbol.
 5. Copy the content of the [rule template](https://raw.githubusercontent.com/SSWConsulting/SSW.Rules.Content/main/template/rule.md) to this file.
 6. Edit the frontmatter:
