@@ -11,9 +11,11 @@ authors:
 This allows the following formats:
 
 1. Linking to your SSW.People Profile (This will also grab your profile image)  
-    - **Note:** when adding an SSW.People link, make sure there is no 'www.' in the URL, or the image will not render.
-        - Good: https://ssw.com.au/people/adam-cogan
-        - Bad: https://www.ssw.com.au/people/adam-cogan
+    Good: https://ssw.com.au/people/adam-cogan  
+**Note: If you are linking to a people profile, make sure your `title` is spelt the same as your folder in SSW.People.Profiles**  
+    E.g. My SSW People profile URL is [github.com/SSWConsulting/SSW.People.Profiles/tree/main/Brady-Stroud](https://github.com/SSWConsulting/SSW.People.Profiles/tree/main/Brady-Stroud)    
+         So my title needs to be 
+         `- title: Brady Stroud`
 ```
 - title: Adam Cogan
   url: https://ssw.com.au/people/adam-cogan
