@@ -23,7 +23,7 @@
 
 ---
 
-### Builds
+### Pull Requests, Builds and Releases
 
 Builds are done in AzureDevOps, after a rule is edited a Pull Request is created you must wait for a Rule Master to accept it. There are about 15 of them and they all work at SSW. 
 * To see the Pull Requests that are outstanding see here:  https://github.com/SSWConsulting/SSW.Rules.Content/pulls
