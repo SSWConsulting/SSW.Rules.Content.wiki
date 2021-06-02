@@ -37,6 +37,8 @@ If you haven't touched your Fork in a while, it might be quite far behind the SS
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/OutOfDateFork.png)
 **Figure: Message indicating out of date fork.**
 
+## Renaming Rules
+When you change a rule's URI, it is important that you find the URI in the category and update it also.
 
 ## Using Markdown
 
