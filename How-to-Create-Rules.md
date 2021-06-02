@@ -21,6 +21,7 @@ Creating a new rule is a big change on multiple files, and so you need to make t
     - `authors:` used in the acknowledgment section
       - See [How to Add an Acknowledgment](How-to-Add-an-Acknowledgment)
     - `related:` list of related rules
+    - `redirects:` you can add old URI's here so if someone navigates to the old URL, it will redirect them to the new one 
 
 See this frontmatter example:
 
