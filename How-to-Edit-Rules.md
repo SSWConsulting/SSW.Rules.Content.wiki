@@ -38,7 +38,57 @@ If you haven't touched your Fork in a while, it might be quite far behind the SS
 **Figure: Message indicating out of date fork.**
 
 ## Renaming Rules
-When you change a rule's URI, it is important that you find the URI in the category and update it also.
+When you change a rule's URI, there are 4 important steps: 
+1. Change the `uri:` field in the frontmatter
+2. Add the old URI to the redirects list in the rule
+3. Rename the rule's folder to be the same as the new URI 
+4. Find the URI in the rule's category and update it.
+
+For example, this rule was changed from 
+
+Path: `rules/accommodation---do-you-know-the-best-online-accommodation-websites/rule.md`
+```yml
+---
+type: rule
+archivedreason: 
+title: Accommodation - Do you know the best online accommodation websites?
+guid: 8d59feea-03b4-4cfc-b26e-77b2655293d9
+uri: accommodation---do-you-know-the-best-online-accommodation-websites
+created: 2015-04-28T05:06:33.0000000Z
+authors: []
+related: []
+redirects: []
+---
+```
+
+
+To:
+
+Path: `rules/do-you-know-the-best-accommodation-websites/rule.md`
+```yml
+---
+type: rule
+archivedreason: 
+title: Accommodation - Do you know the best online accommodation websites?
+guid: 8d59feea-03b4-4cfc-b26e-77b2655293d9
+uri: do-you-know-the-best-accommodation-websites
+created: 2015-04-28T05:06:33.0000000Z
+authors: []
+related: []
+redirects: 
+ - accommodation---do-you-know-the-best-online-accommodation-websites
+---
+```
+
+#### To find all the categories that this rule is in, follow these steps
+1. Navigate to the rule on ssw.com.au/rules
+2. Click on the category in the breadcrumb
+![](https://i.ibb.co/zG7qStb/screenshot-10.png)
+
+3. In the category, click the edit button in the top right. You will be navigated to the category file in GitHub
+4. Click the edit pencil
+5. Find the old URI in the `index` and change it to the new one
+6. If there is more than one category in the breadcrumb in step 2, repeat steps 2 - 5 for each category.
 
 ## Using Markdown
 
