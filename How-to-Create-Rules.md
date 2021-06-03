@@ -8,20 +8,20 @@ Creating a new rule is a big change on multiple files, and so you need to make t
 4. Edit the file by clicking the pencil symbol.
 5. Copy the content of the [rule template](https://raw.githubusercontent.com/SSWConsulting/SSW.Rules.Content/main/template/rule.md) to this file.
 6. Edit the frontmatter:
-    - `type:` value must be set to 'rule'
-    - `archivedreason:` must be deleted or be left empty, used only for an archived rule
-    - `title:` the title of the rule as it will appear on the rule page
-    - `guid:` unique identifier of the rule in CosmosDb
+    - `type:` Value must be set to 'rule'
+    - `archivedreason:` Must be deleted or be left empty, used only for an archived rule
+    - `title:` The title of the rule as it will appear on the rule page. You should use a question here. E.g. "Do you know how to do this?"
+    - `guid:` Unique identifier of the rule in CosmosDb
       - You can use [guidgen.com/](https://www.guidgen.com/) to get a guid
-    - `uri:` uri of the rule
+    - `uri:` URI of the rule
       - [Use dashes in your URLs](https://www.ssw.com.au/rules/use-dashes-in-urls)
       - [Make short and readable URLs](https://www.ssw.com.au/rules/create-friendly-short-urls)
-    - `created:` creation date of the rule
+    - `created:` Creation date of the rule
       - **TODO: Add formatting for dates**
-    - `authors:` used in the acknowledgment section
+    - `authors:` Used in the acknowledgment section
       - See [How to Add an Acknowledgment](How-to-Add-an-Acknowledgment)
-    - `related:` list of related rules
-    - `redirects:` you can add old URI's here so if someone navigates to the old URL, it will redirect them to the new one 
+    - `related:` List of related rules
+    - `redirects:` You can add old URI's here so if someone navigates to the old URL, it will redirect them to the new one 
 
 See this frontmatter example:
 
@@ -50,16 +50,15 @@ redirects:
 7. Add the text of your rule in [markdown](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown). You can use the tag `<!--endintro-->` to write a summary of your rule. What is written before this tag will be displayed on the category page when 'Show Blurb' is selected. For example:
 
 ```
-Markdown shown in the blurb.
+Markdown for the introduction (shown in the blurb).
 
 <!--endintro-->
 
-Markdown not shown in the blurb
+Markdown with the rest of the content (not shown in the blurb).
 ```
 **Figure: The use of editintro**
 
 8. Merge your changes, see **[Merging Your Fork](Merging-Your-Fork)**
-
 
 ## Automated creation
 **TODO: Describe the process**
