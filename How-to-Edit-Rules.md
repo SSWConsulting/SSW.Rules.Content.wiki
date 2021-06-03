@@ -86,9 +86,10 @@ redirects:
 ![](https://i.ibb.co/zG7qStb/screenshot-10.png)
 
 3. In the category, click the edit button in the top right. You will be navigated to the category file in GitHub
-4. Click the edit pencil
-5. Find the old URI in the `index` and change it to the new one
-6. If there is more than one category in the breadcrumb in step 2, repeat steps 2 - 5 for each category.
+4. Open the same file in your fork of the repository
+5. Click the edit pencil
+6. Find the old URI in the `index` and change it to the new one
+7. If there is more than one category in the breadcrumb in step 2, repeat steps 2 - 6 for each category.
 
 ## Using Markdown
 
