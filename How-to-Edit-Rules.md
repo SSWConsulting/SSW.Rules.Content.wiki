@@ -18,14 +18,14 @@ Using the Netlify CMS interface to edit rules is easy! Simply follow these steps
 
 3. Use the editor in the left column to edit the details of the rule You can preview your changes in the right column as you make them.
 
-Note: The actual content of the rule is in the Body field.
+**Note:** The actual content of the rule is in the Body field.
 
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSEditor.png)
 **Figure: Netlify CMS interface for a rule**
 
 4. Click 'Save' to save your changes to the rule as a draft.
 
-Note: To delete these changes use the 'Delete unpublished changes' button next to 'Save'.
+**Note:** To delete these changes use the 'Delete unpublished changes' button next to 'Save'.
 
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSDraftChanges.png)
 **Figure: Changes saved as a draft.**
@@ -50,6 +50,8 @@ Now you have your forked repository, follow these steps:
 
 1. Go to your forked repository: {User}/SSW.Rules.Content.
 2. Navigate to a file you want to change. You can use the `Go to file` button to search for a rule.
+
+**Note:** Alternatively, use the 'Edit in GitHub' button on a rule or category in the SSW Rules website to open it in GitHub.
 
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/GoToFile.png)
 **Figure: Search for your file by clicking Go to file**
