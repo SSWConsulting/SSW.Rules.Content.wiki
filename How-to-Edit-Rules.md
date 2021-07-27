@@ -1,8 +1,44 @@
 Editing on GitHub is sooo much better than sending an email in the format of change x to y. It's fast, allows us to look at previous changes and gives you credits on your GitHub stats!
 
+Better again is using the newly added Netlify CMS interface to edit rules without the hassle of worrying about branches, forks and pull requests. All of this is done automatically behind the scenes, and you still get all the benefits to your stats!
+
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/GoodGitHubStats.png)
 
 **Figure: Some good GitHub stats :smile:**
+
+## How to Edit Rules: Using Netlify CMS
+
+Using the Netlify CMS interface to edit rules is easy! Simply follow these steps:
+
+1. Navigate to the rule you want to edit on [SSW Rules](https://www.ssw.com.au/rules/).
+2. Click the pencil icon to open the Netlify CMS editor.
+
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSEditButton.png)
+**Figure: Click to edit**
+
+3. Use the editor in the left column to edit the details of the rule You can preview your changes in the right column as you make them.
+
+Note: The actual content of the rule is in the Body field.
+
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSEditor.png)
+**Figure: Netlify CMS interface for a rule**
+
+4. Click 'Save' to save your changes to the rule as a draft.
+
+Note: To delete these changes use the 'Delete unpublished changes' button next to 'Save'.
+
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSDraftChanges.png)
+**Figure: Changes saved as a draft.**
+
+5. When you are ready to publish your changes, set the status to 'In review'. This submits your changes to be added to SSW Rules.
+
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSInReview.png)
+**Figure: Netlify CMS interface for a rule**
+
+6. Check the status of your changes in the Workflow tab of Netlify CMS.
+
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSWorkflow.png)
+**Figure: See all your edited rules**
 
 ## How to Edit Rules: Using Forks
 
