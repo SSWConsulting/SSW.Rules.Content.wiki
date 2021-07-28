@@ -30,7 +30,7 @@ Using the Netlify CMS interface to edit rules is easy! Simply follow these steps
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSDraftChanges.png)
 **Figure: Changes saved as a draft.**
 
-5. When you are ready to publish your changes, set the status to 'In review'. This submits your changes to be added to SSW Rules.
+5. When you are ready to publish your changes, setting the status to 'In review' submits your changes for approval before they are added to SSW Rules.
 
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSInReview.png)
 **Figure: Netlify CMS interface for a rule**
