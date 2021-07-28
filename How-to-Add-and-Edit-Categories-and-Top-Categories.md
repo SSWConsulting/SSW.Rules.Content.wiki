@@ -1,6 +1,8 @@
 ## Important
 Adding and Editing Categories and Top Categories should be done via merging a **forked repository**. If you have not set one up, follow the instructions under "Fork the repository (One-time setup)" in **[Editing with Forks](Editing-with-Forks)**
 
+Netlify CMS does not currently have functionality to add and edit categories.
+
 ---
 
 # Categories
