@@ -32,10 +32,12 @@ Using the Netlify CMS interface to edit rules is easy! Simply follow these steps
 
 5. When you are ready to publish your changes, setting the status to 'In review' submits your changes for approval before they are added to SSW Rules.
 
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSInReview.png)
-**Figure: Netlify CMS interface for a rule**
+**Note:** If you don't want to publish just yet, your changes will be waiting for you as a draft. Simply open the editor again when you're ready to continue editing.
 
-6. Check the status of your changes in the Workflow tab of Netlify CMS.
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSInReview.png)
+**Figure: Set the status to 'In review'**
+
+6. Check the status of your changes in the Workflow tab of Netlify CMS. You can see all changes that are drafted and in review.
 
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSWorkflow.png)
 **Figure: See all your edited rules**
@@ -66,7 +68,7 @@ Now you have your forked repository, follow these steps:
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/CommitChanges.png)
 **Figure: Commit your changes**
 
-3. Merge your changes, by following **[Merging Your Fork](Merging-Your-Fork)**
+5. Merge your changes, by following **[Merging Your Fork](Merging-Your-Fork)**
 
 ## Updating your Fork
 
