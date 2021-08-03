@@ -1,4 +1,48 @@
-## Manual creation
+## Using Netlify CMS
+
+Creating a new rule is possible with Netlify CMS. However, it is important to categorise the rule once this is completed. See **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories)** for more details.
+
+Follow these steps to create a new rule:
+
+1. Go to [SSW Rules](https://www.ssw.com.au/rules/)
+2. Click on the 'New Rule' button.
+
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NewRuleButton.jpg)
+**Figure: New Rule button.**
+
+3. Fill in the fields in Netlify CMS.
+    - `Title` The title of the rule as it will appear on the rule page. You should use a question here. E.g. "Do you know how to do this?"
+    - `URI` URI of the rule
+      - [Use dashes in your URLs](https://www.ssw.com.au/rules/use-dashes-in-urls)
+      - [Make short and readable URLs](https://www.ssw.com.au/rules/create-friendly-short-urls)
+    - `Body` The content of the rule
+    - `Authors` Used in the acknowledgment section
+    - `Related` (Optional) List of related rules
+    - `Redirects` (Optional) You can add old URI's here so if someone navigates to the old URL, it will redirect them to the new one 
+    - `Date Created` Creation date of the rule
+      - **TODO: Add formatting for dates**
+    - `Archived Reason` (Optional) Used only for an archived rule
+
+4. Click 'Save' to save your changes to the rule as a draft.
+Note: To delete these changes use the 'Delete unpublished changes' button next to 'Save'.
+
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSDraftChanges.png)
+**Figure: Changes saved as a draft.**
+
+5. When you are ready to publish your changes, setting the status to 'In review' submits your changes for approval before they are added to SSW Rules.
+Note: If you don't want to publish just yet, your changes will be waiting for you as a draft. Simply open the editor again when you're ready to continue editing.
+
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSInReview.png)
+**Figure: Set the status to 'In review'**
+
+6. Check the status of your changes in the Workflow tab of Netlify CMS. You can see all changes that are drafted and in review.
+
+![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSWorkflow.png)
+**Figure: See all your edited rules**
+
+7. Categorise your rule. See **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories)**
+
+## Manual creation in GitHub
 
 Creating a new rule is a big change on multiple files, and so you need to make the changes on a forked repository, and merge them back into the base SSW.Rules.Content repository. Follow these steps:
 
