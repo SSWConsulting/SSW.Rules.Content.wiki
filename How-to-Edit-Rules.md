@@ -131,6 +131,35 @@ redirects:
 6. Find the old URI in the `index` and change it to the new one
 7. If there is more than one category in the breadcrumb in step 2, repeat steps 2 - 6 for each category.
 
+## How to Rename a Folder in GitHub
+
+1. Open the rule in GitHub
+2. Click the 'Edit' button
+
+![Edit button in GitHub](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/renameFolder1.jpg)
+**Figure: Open the Editor in GitHub**
+
+3. Click the file name at the top of the editor
+4. Move the cursor to the start of this field
+
+![File name editor](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/renameFolder2.jpg)
+**Figure: Place your cursor in the file editor**
+
+
+5. Press 'backspace' on your keyboard to open the editor field for the folder name
+6. Change the folder name
+
+![Folder name editor](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/renameFolder3.jpg)
+**Figure: Pressing 'backspace' will move the editor field to the folder**
+
+7. Press '/' on your keyboard to navigate back to the file name
+8. Ensure the file name is the same as before (usually 'rule.md'
+
+![Changed folder name](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/renameFolder4.jpg)
+**Figure: Press '/' and make sure the file name is correct**
+
+9. Save your changes at the bottom of the page as you would with any other change
+
 ## Using Markdown
 
 All rules are written in Markdown, and so you're going to need to know it if you want to edit one! If you want to brush up on your skills, see **[Using Markdown](Using-Markdown)**.
