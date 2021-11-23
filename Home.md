@@ -17,7 +17,7 @@ It is very important that a site is editable to make sure any bugs are squashed 
 
 ---
 
-### SSW Rules YouTube Playlist
+### SSW Rules YouTube Channel
 
 <img align="left" width="32" height="22" src="https://raw.githubusercontent.com/SSWConsulting/SSW.Rules.Content/main/_docs/images/youtube_social_icon_red.png">
 
