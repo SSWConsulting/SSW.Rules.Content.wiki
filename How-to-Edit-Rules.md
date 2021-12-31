@@ -129,7 +129,7 @@ redirects:
 4. Open the same file in your fork of the repository
 5. Click the edit pencil
 6. Find the old URI in the `index` and change it to the new one
-7. If there is more than one category in the breadcrumb in step 2, repeat steps 2 - 6 for each category.
+7. If there is more than one category in the breadcrumb like [this](https://www.ssw.com.au/rules/8-steps-to-scrum) in step 2, repeat steps 2 - 6 for each category.
 
 ## How to Rename a Folder in GitHub
 
