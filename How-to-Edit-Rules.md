@@ -80,7 +80,8 @@ If you haven't touched your Fork in a while, it might be quite far behind the SS
 ## Renaming Rules
 
 <img width="1172" alt="Video: How to rename a rule" src="https://user-images.githubusercontent.com/12601228/162842658-f31d604c-5bb9-4f80-a5a1-d431a9ba41c8.png">
-**Video:** https://youtu.be/EuV8EVeR9OU 
+
+**[Video: How to rename an SSW Rule?](https://youtu.be/EuV8EVeR9OU )** 
 
 When you change a rule's URI, there are 4 important steps: 
 1. Change the `title:` field in the frontmatter
