@@ -78,6 +78,9 @@ If you haven't touched your Fork in a while, it might be quite far behind the SS
 **Figure: Message indicating out of date fork.**
 
 ## Renaming Rules
+
+**Video:** https://youtu.be/EuV8EVeR9OU 
+
 When you change a rule's URI, there are 4 important steps: 
 1. Change the `uri:` field in the frontmatter
 2. Add the old URI to the redirects list in the rule
