@@ -124,7 +124,7 @@ redirects:
 ---
 ```
 
-#### How to Rename a Folder in GitHub
+### How to Rename a Folder in GitHub
 
 1. Open the rule in GitHub
 2. Click the 'Edit' button
@@ -152,7 +152,10 @@ redirects:
 
 9. Save your changes at the bottom of the page as you would with any other change
 
-#### To find all the categories that this rule is in, follow these steps
+### How to find and update rules' categories
+
+To find all the categories that this rule is in, follow these steps
+
 1. Navigate to the rule on ssw.com.au/rules
 2. Click on the category in the breadcrumb
 ![](https://i.ibb.co/zG7qStb/screenshot-10.png)
@@ -161,7 +164,7 @@ redirects:
 4. Open the same file in your fork of the repository
 5. Click the edit pencil
 6. Find the old URI in the `index` and change it to the new one
-7. If there is more than one category in the breadcrumb like [this](https://www.ssw.com.au/rules/8-steps-to-scrum) in step 2, repeat steps 2 - 6 for each category.
+7. If there is more than one category in the breadcrumb like [this](https://www.ssw.com.au/rules/8-steps-to-scrum) in step 2, repeat steps 2 - 6 for each category
 
 ## Using Markdown
 
