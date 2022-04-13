@@ -14,7 +14,7 @@ Follow these steps to create a new rule:
     - `Title` The title of the rule as it will appear on the rule page. You should use a question here. E.g. "Do you know how to do this?"
     - `URI` URI of the rule
       - [Use dashes in your URLs](https://www.ssw.com.au/rules/use-dashes-in-urls)
-      - [Make short and readable URLs](https://www.ssw.com.au/rules/create-friendly-short-urls)
+      - [Make them short and readable](https://www.ssw.com.au/rules/create-friendly-short-urls) (ditch the "do-you" and keep only the important keywords)
     - `Body` The content of the rule
     - `Authors` Used in the acknowledgment section
     - `Related` (Optional) List of related rules
@@ -59,7 +59,7 @@ Creating a new rule is a big change on multiple files, and so you need to make t
       - You can use [guidgen.com/](https://www.guidgen.com/) to get a guid
     - `uri:` URI of the rule
       - [Use dashes in your URLs](https://www.ssw.com.au/rules/use-dashes-in-urls)
-      - [Make short and readable URLs](https://www.ssw.com.au/rules/create-friendly-short-urls)
+      - [Make them short and readable](https://www.ssw.com.au/rules/create-friendly-short-urls) (ditch the "do-you" and keep only the important keywords)
     - `created:` Creation date of the rule
       - **TODO: Add formatting for dates**
     - `authors:` Used in the acknowledgment section
