@@ -73,4 +73,9 @@ Click "compare across forks"
 
 10. Congratulations!! Your fork is up to date!  
 
+## Who will accept my Pull Request? 
+When a pull request is made, the email is been sent to the Author (aka Acknowledgement) to approve.
 
+1. There is a Power Automate flow which triggers when a Pull Request is created.
+2. All the Acknowledgements of the rule will receive an email with subject: "Attention: Pending GitHub pull request approval"
+3. You can directly check with the Author(s) of the rule about the pull request as there will an email already sent to approve the same.
