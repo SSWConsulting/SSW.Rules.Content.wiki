@@ -55,7 +55,7 @@ Check them out on [this sample page](https://www.ssw.com.au/rules/rule#boxes).
 ***
 
 ## ***Warning:***
-Use consecutive greyboxes containing bolded text with caution... Make sure there are two empty lines between consecutive greyboxes (with bolded text), otherwise the build will break and throw an out-of-memory error. 
+Use consecutive greyboxes containing bolded text with caution... Make sure there are 2 empty lines between consecutive greyboxes (with bolded text), otherwise the build will break and throw an out-of-memory error. 
 
 ```
 ::: greybox
@@ -72,7 +72,7 @@ Bad example – it is a word that other people know
 Bad example – It’s the opening to one of Shakespeare’s sonnets so is known to other people (and painful to type in)
 :::
 ```
-**❌ Figure: Bad example**
+**❌ Figure: Bad example - Consecutive greyboxes with 1 empty line between them**
 
 ```
 ::: greybox
@@ -98,6 +98,6 @@ Bad example – It’s the opening to one of Shakespeare’s sonnets so is known
 Good example – it is 16 characters, composed of 5 words, is not a phrase that is known by anyone else, and is easy (for you) to remember
 :::
 ```
-**✅Figure: Good example**
+**✅ Figure: Good example - Consecutive greyboxes with 2 empty lines between them**
 
 [Next Step: 3. Creating/Editing top categories](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Creating-Editing-top-categories)
