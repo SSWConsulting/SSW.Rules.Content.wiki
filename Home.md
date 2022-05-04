@@ -5,6 +5,7 @@
 It is very important that a site is editable to make sure any bugs are squashed quickly. Hosting SSW Rules on GitHub gives our users the power to contribute to making the SSW Rules great. See our rule [Do you make your site easy to maintain?](https://www.ssw.com.au/rules/make-your-site-easy-to-maintain)
 
 - Creating and changing rules is easy! Use the index on the right to navigate to the relevant page.
+- Have a look at our [Example Rule + Markdown Cheatsheet](https://www.ssw.com.au/rules/rule) before proceeding. You may want to bookmark this link for future reference.
 - You can also complete the entire tutorial, see the links below, or the Getting Started (Tutorial) section of the Index!
 
 ---
