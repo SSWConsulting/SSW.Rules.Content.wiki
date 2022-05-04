@@ -1,8 +1,10 @@
-> Hint: To understand why Markdown is awesome, read [Do you use Markdown to store your content?](https://rules.ssw.com.au/using-markdown-to-store-your-content)   
-You can use [https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a complete guide to Markdown
+**Hint:** To understand why Markdown is awesome, read [Do you use Markdown to store your content?](https://rules.ssw.com.au/using-markdown-to-store-your-content)   
 
+You can use [https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a complete guide to generic Markdown.
 
-Once you've edited your profile data, write a few paragraphs about yourself. You can add images, tables, and video, according to markdown formatting. Below are some of the basics to give you a head start.
+Have a look at our [Example Rule + Markdown Cheatsheet](https://www.ssw.com.au/rules/rule) for specific elements on SSW Rules.
+
+You can add images, tables, and video, according to Markdown formatting. Below are some of the basics to give you a head start.
 
 ### Headings:
 ```
@@ -48,12 +50,12 @@ Colons can be used to align columns.
 ### SSW fenced blocks
 SSW has created some fenced blocks that you can use to make your rules even better.
 
-Check them out on [this](https://github.com/SSWConsulting/SSW.Rules.Content/blob/content-migration-19/rules/rule/rule.md) sample page. 
+Check them out on [this sample page](https://www.ssw.com.au/rules/rule#boxes). 
 
 ***
 
 ## ***Warning:***
-Use consecutive greyboxes containing bolded text with caution... Make sure there are two empty lines between consecutive greyboxes(with bolded text), otherwise the build will break and throw an out-of-memory error. 
+Use consecutive greyboxes containing bolded text with caution... Make sure there are two empty lines between consecutive greyboxes (with bolded text), otherwise the build will break and throw an out-of-memory error. 
 
 ```
 ::: greybox
@@ -70,7 +72,7 @@ Bad example – it is a word that other people know
 Bad example – It’s the opening to one of Shakespeare’s sonnets so is known to other people (and painful to type in)
 :::
 ```
-**❌Figure: Bad example**
+**❌ Figure: Bad example**
 
 ```
 ::: greybox
