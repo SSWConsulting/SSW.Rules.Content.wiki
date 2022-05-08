@@ -54,7 +54,13 @@ Check them out on [this sample page](https://www.ssw.com.au/rules/rule#boxes).
 
 ***
 
-## ***Warning:***
+## ***Warnings***
+### Spaces in blank/new line after tags:
+Please ensure to check carefully that there's no extra spaces in a blank/new line after tags, otherwise the build will break and throw an out-of-memory error.
+<img width="1356" alt="No extra spaces in a blank/new line after tags" src="https://user-images.githubusercontent.com/48517277/167292173-9a91a7df-7f4c-4e7b-a23b-314ca0373d59.png">
+__Figure: Remove extra spaces in a blank/new line after tags__
+
+### Consecutive greyboxes:
 Use consecutive greyboxes containing bolded text with caution... Make sure there are 2 empty lines between consecutive greyboxes (with bolded text), otherwise the build will break and throw an out-of-memory error. 
 
 ```
