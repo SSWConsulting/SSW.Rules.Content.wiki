@@ -18,6 +18,6 @@
 - **[How to Add an Acknowledgment](How-to-Add-an-Acknowledgment)**
 
 #### Netlify CMS
-- **[How to fix API error on save](How-to-Add-an-Image)**
+- **[How to fix API error on save](Netlify-CMS-🐛----Failed-to-save)**
 
 #### [Appendix](Appendix)
