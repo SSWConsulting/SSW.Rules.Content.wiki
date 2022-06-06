@@ -50,7 +50,15 @@ Colons can be used to align columns.
 ### SSW fenced blocks
 SSW has created some fenced blocks that you can use to make your rules even better.
 
-Check them out on [this sample page](https://www.ssw.com.au/rules/rule#boxes). 
+Check them out on [this sample page](https://www.ssw.com.au/rules/rule#boxes).
+
+All images have borders on SSW.Rules, but in some cases it might look better without a border.
+To add image with no border, use the `no-border` fenced block
+```markdown
+::: no-border
+![Figure: Image with no border](https://server.com/path/to/picture.jpg)
+:::
+```
 
 ***
 
@@ -105,5 +113,6 @@ Good example – it is 16 characters, composed of 5 words, is not a phrase that 
 :::
 ```
 **✅ Figure: Good example - Consecutive greyboxes with 2 empty lines between them**
+
 
 [Next Step: 3. Creating/Editing top categories](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Creating-Editing-top-categories)
