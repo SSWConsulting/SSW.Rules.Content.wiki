@@ -17,4 +17,7 @@
 - **[How to Add an Image](How-to-Add-an-Image)**
 - **[How to Add an Acknowledgment](How-to-Add-an-Acknowledgment)**
 
+#### Netlify CMS
+- **[How to fix API error on save](How-to-Add-an-Image)**
+
 #### [Appendix](Appendix)
