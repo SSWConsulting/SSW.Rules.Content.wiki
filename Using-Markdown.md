@@ -47,10 +47,7 @@ Colons can be used to align columns.
 ![Image Alt Text](https://server.com/path/to/picture.jpg)
 ```
 
-### SSW fenced blocks
-SSW has created some fenced blocks that you can use to make your rules even better.
-
-Check them out on [this sample page](https://www.ssw.com.au/rules/rule#boxes).
+See the examples on the [sample rule](https://www.ssw.com.au/rules/rule#images)
 
 All images have borders on SSW.Rules, but in some cases it might look better without a border.
 To add image with no border, use the `no-border` fenced block
@@ -59,6 +56,13 @@ To add image with no border, use the `no-border` fenced block
 ![Figure: Image with no border](https://server.com/path/to/picture.jpg)
 :::
 ```
+
+
+
+### SSW fenced blocks
+SSW has created some fenced blocks that you can use to make your rules even better.
+
+Check them out on [this sample page](https://www.ssw.com.au/rules/rule#boxes).
 
 ***
 
