@@ -14,7 +14,7 @@ Follow these steps to create a new rule:
     - `Title` The title of the rule as it will appear on the rule page. You should use a question here. E.g. "Do you know how to do this?"
     - `URI` URI of the rule
       - [Use dashes in your URLs](https://www.ssw.com.au/rules/use-dashes-in-urls)
-      - [Make them short and readable](https://www.ssw.com.au/rules/create-friendly-short-urls) (ditch the "do-you" and keep only the important keywords)
+      - [Make them short and readable](https://www.ssw.com.au/rules/use-juicy-words-in-your-urls) (ditch the "do-you" and keep only the important keywords)
     - `Body` The content of the rule
     - `Authors` Used in the acknowledgment section
     - `Related` (Optional) List of related rules
