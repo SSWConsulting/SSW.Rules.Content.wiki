@@ -16,7 +16,7 @@ Using the Netlify CMS interface to edit rules is easy! Simply follow these steps
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSEditButton.png)
 **Figure: Click to edit**
 
-3. Use the editor in the left column to edit the details of the rule. You can preview your changes in the right column as you make them.
+3. Use the editor in the left column to edit the details of the rule (ideally in Markdown, rather than rich text, as this minimises unwanted artifacts from the CMS). You can preview your changes in the right column as you make them.
 
 **Note:** The actual content of the rule is in the Body field.
 
