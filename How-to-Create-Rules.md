@@ -1,3 +1,5 @@
+**Tip:** use the [Rules to Better Technical Documentation](https://www.ssw.com.au/rules/rules-to-better-technical-documentation) to help you create consistent and high quality rule content
+
 ## Using Netlify CMS
 
 Creating a new rule is possible with Netlify CMS. However, it is important to categorise the rule once this is completed. See **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories)** for more details.
