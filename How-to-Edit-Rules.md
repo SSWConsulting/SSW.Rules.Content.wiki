@@ -25,6 +25,8 @@ Using the Netlify CMS interface to edit rules is easy! Simply follow these steps
 
 4. **Tip**: If you have substantially improved a rule, feel free to add yourself to the acknowledgements section.
 
+See https://github.com/SSWConsulting/SSW.Rules.Content/wiki/How-to-Add-an-Acknowledgment
+
 5. Click 'Save' to save your changes to the rule as a draft.
 
 **Note:** To delete these changes use the 'Delete unpublished changes' button next to 'Save'.
