@@ -23,21 +23,23 @@ Using the Netlify CMS interface to edit rules is easy! Simply follow these steps
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSEditor.png)
 **Figure: Netlify CMS interface for a rule**
 
-4. Click 'Save' to save your changes to the rule as a draft.
+4. **Tip**: If you have substantially improved a rule, feel free to add yourself to the acknowledgements section.
+
+5. Click 'Save' to save your changes to the rule as a draft.
 
 **Note:** To delete these changes use the 'Delete unpublished changes' button next to 'Save'.
 
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSDraftChanges.png)
 **Figure: Changes saved as a draft.**
 
-5. When you are ready to publish your changes, setting the status to 'In review' submits your changes for approval before they are added to SSW Rules.
+6. When you are ready to publish your changes, setting the status to 'In review' submits your changes for approval before they are added to SSW Rules.
 
 **Note:** If you don't want to publish just yet, your changes will be waiting for you as a draft. Simply open the editor again when you're ready to continue editing.
 
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSInReview.png)
 **Figure: Set the status to 'In review'**
 
-6. Check the status of your changes in the Workflow tab of Netlify CMS. You can see all changes that are drafted and in review.
+7. Check the status of your changes in the Workflow tab of Netlify CMS. You can see all changes that are drafted and in review.
 
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSWorkflow.png)
 **Figure: See all your edited rules**
