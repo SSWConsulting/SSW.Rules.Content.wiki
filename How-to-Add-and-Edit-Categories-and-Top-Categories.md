@@ -38,9 +38,9 @@ title: Rules to Better Communication
 guid: 471816bf-f0df-4835-bf4d-66a90f6f1adc
 uri: rules-to-better-communication
 index:
-- communication---do-you-know-the-best-chat-tools-for-your-employees
-- communication---do-you-know-the-options-for-remote-meetings
-- do-you-always-call-first-before-emailing
+- the-best-chat-tools-for-your-employees
+- options-for-remote-meetings
+- always-call-first-before-emailing
 ---
 This is a summary for the category
 ```
