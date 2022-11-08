@@ -12,9 +12,10 @@ It is useful to group rules into categories, for better perusal!
 ## Add a rule to an existing category
 To add a rule to a category, follow these steps:
 
-1. Go to the category index (E.g. https://ssw.com.au/rules/rules-to-better-communication)
+1. Go to the category index public page (E.g. https://ssw.com.au/rules/rules-to-better-communication)
 2. Click on 'edit in GitHub'
-2. Add the rule URI to the list, in the desired position
+3. Click on the little pencil to edit the Markdown file
+4. Add the rule URI as a new item to the "index" list, in the desired position
 
 ```markdown
 ---
