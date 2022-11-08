@@ -9,6 +9,28 @@ Netlify CMS does not currently have functionality to add and edit categories.
 
 It is useful to group rules into categories, for better perusal!
 
+## Add a rule to an existing category
+To add a rule to a category, follow these steps:
+
+1. Go to the category index (E.g. https://ssw.com.au/rules/rules-to-better-communication)
+2. Click on 'edit in GitHub'
+2. Add the rule URI to the list, in the desired position
+
+```markdown
+---
+type: category
+title: Rules to Better Communication
+guid: 471816bf-f0df-4835-bf4d-66a90f6f1adc
+uri: rules-to-better-communication
+index:
+- some-rule
+- another-rule
+- some-other-rule
+- a-fourth-rule
+---
+This is a summary for the category
+```
+
 ## Add a category
 If you think rules could have a new category, follow these steps:
 
