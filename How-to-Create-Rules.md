@@ -78,7 +78,7 @@ type: rule
 archivedreason: 
 title: Accommodation - Do you know the best online accommodation websites?
 guid: 8d59feea-03b4-4cfc-b26e-77b2655293d9
-uri: accommodation---do-you-know-the-best-online-accommodation-websites
+uri: the-best-online-accommodation-websites
 created: 2015-04-28T05:06:33.0000000Z
 authors: []
 related:
@@ -88,7 +88,7 @@ related:
 - do-you-check-your-boarding-pass
 - do-you-take-advantage-of-business-rewards-programs
 redirects:
-- accommodation---do-you-know-the-best-accommodation-websites
+- accommodation-do-you-know-the-best-accommodation-websites
 
 ---
 ```
