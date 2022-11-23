@@ -19,7 +19,7 @@ Follow these steps to create a new rule:
       - [Make them short and readable](https://www.ssw.com.au/rules/use-juicy-words-in-your-urls) (ditch the "do-you" and keep only the important keywords)
     - `Body` The content of the rule
     - `Authors` Used in the acknowledgment section
-    - `Related` (Optional) List of related rules
+    - `Related` (Optional) List of related rules (note: individual rules only, not rule categories)
     - `Redirects` (Optional) You can add old URI's here so if someone navigates to the old URL, it will redirect them to the new one 
     - `Date Created` Creation date of the rule
       - **TODO: Add formatting for dates**
@@ -67,7 +67,7 @@ Creating a new rule is a big change on multiple files, and so you need to make t
       - **TODO: Add formatting for dates**
     - `authors:` Used in the acknowledgment section
       - See [How to Add an Acknowledgment](How-to-Add-an-Acknowledgment)
-    - `related:` List of related rules
+    - `related:` List of related rules (note: individual rules only, not rule categories)
     - `redirects:` You can add old URI's here so if someone navigates to the old URL, it will redirect them to the new one 
 
 See this frontmatter example:
