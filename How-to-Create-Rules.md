@@ -53,7 +53,8 @@ Creating a new rule is a big change on multiple files, and so you need to make t
 3. Name your file `{rule-uri}/rule.md` (e.g, 'do-you-encourage-experimentation/rule.md')  
    **Important:** The folder name **must** be the exactly same as the uri
 4. Edit the file by clicking the pencil symbol.
-5. Copy the content of the [rule template](https://raw.githubusercontent.com/SSWConsulting/SSW.Rules.Content/main/template/rule.md) to this file.
+5. Copy the content of the [rule template](https://raw.githubusercontent.com/SSWConsulting/SSW.Rules.Content/main/template/rule.md) to this file
+  - Tip: Read [Do you use {{ }} for replaceable text?](https://ssw.com.au/rules/how-to-indicate-replaceable-text)
 6. Edit the frontmatter:
     - `type:` Value must be set to 'rule'
     - `archivedreason:` Must be deleted or be left empty, used only for an archived rule
