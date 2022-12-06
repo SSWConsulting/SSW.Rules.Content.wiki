@@ -13,7 +13,8 @@ Follow these steps to create a new rule:
 **Figure: New Rule button.**
 
 3. Fill in the fields in Netlify CMS.
-    - `Title` The title of the rule as it will appear on the rule page. You should use a question here. E.g. "Do you know how to do this?"
+    - `Title` The title of the rule as it will appear on the rule page. You should use a question here. E.g. "Do you know how to do this?"   
+**Note:** Make your rule title generic enough. Keep in mind we don’t want to change the rule name if we change our mind about the content. For example, if we were to change [the placeholder rule](https://ssw.com.au/rules/how-to-indicate-replaceable-text) from using [ ] to {{ }}, then I would not want the rule name to change.
     - `URI` URI of the rule
       - [Use dashes in your URLs](https://www.ssw.com.au/rules/use-dashes-in-urls)
       - [Make them short and readable](https://www.ssw.com.au/rules/use-juicy-words-in-your-urls) (ditch the "do-you" and keep only the important keywords)
