@@ -105,7 +105,7 @@ Markdown for the introduction (shown in the blurb).
 
 Markdown with the rest of the content (not shown in the blurb).
 ```
-**Figure: The use of editintro**
+**Figure: The use of endintro**
 
 8. Merge your changes, see **[Merging Your Fork](Merging-Your-Fork)**
 
