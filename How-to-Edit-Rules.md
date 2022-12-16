@@ -3,7 +3,6 @@ Editing on GitHub is sooo much better than sending an email in the format of cha
 Better again is using the newly added Netlify CMS interface to edit rules without the hassle of worrying about branches, forks and pull requests. All of this is done automatically behind the scenes, and you still get all the benefits to your stats!
 
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/GoodGitHubStats.png)
-
 **Figure: Some good GitHub stats :smile:**
 
 ## How to Edit Rules: Using Netlify CMS
@@ -19,6 +18,7 @@ Using the Netlify CMS interface to edit rules is easy! Simply follow these steps
 3. You might need to log in to netlifycms with your GitHub account at this point
 
 ![](https://user-images.githubusercontent.com/5680199/208130179-43404196-31c7-4db9-91fe-d736deeed3ba.png)
+
 **Figure: Netlify Login with GitHub page**
 
 4. Use the editor in the left column to edit the details of the rule (ideally in Markdown, rather than rich text, as this minimises unwanted artifacts from the CMS). You can preview your changes in the right column as you make them.
