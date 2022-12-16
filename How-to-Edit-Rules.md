@@ -3,6 +3,7 @@ Editing on GitHub is sooo much better than sending an email in the format of cha
 Better again is using the newly added Netlify CMS interface to edit rules without the hassle of worrying about branches, forks and pull requests. All of this is done automatically behind the scenes, and you still get all the benefits to your stats!
 
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/GoodGitHubStats.png)
+
 **Figure: Some good GitHub stats :smile:**
 
 ## How to Edit Rules: Using Netlify CMS
