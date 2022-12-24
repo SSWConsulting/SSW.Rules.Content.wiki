@@ -96,7 +96,9 @@ redirects:
 ```
 **Figure: Example or Rule frontmatter**
 
-7. Add the text of your rule in [markdown](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown). You can use the tag `<!--endintro-->` to write a summary of your rule. What is written before this tag will be displayed on the category page when 'Show Blurb' is selected. For example:
+7. Add the text of your rule in [markdown](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown). You should use the tag `<!--endintro-->` to set a summary of your rule. What is written before this tag will be displayed on the category page when 'Show Blurb' is selected. 
+
+For example:
 
 ```
 Markdown for the introduction (shown in the blurb).
@@ -106,6 +108,8 @@ Markdown for the introduction (shown in the blurb).
 Markdown with the rest of the content (not shown in the blurb).
 ```
 **Figure: The use of endintro**
+
+**Note:** We usually have text only in this summaries, avoiding videos and images.
 
 8. Merge your changes, see **[Merging Your Fork](Merging-Your-Fork)**
 
