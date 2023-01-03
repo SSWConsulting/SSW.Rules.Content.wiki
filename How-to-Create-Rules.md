@@ -109,7 +109,7 @@ Markdown with the rest of the content (not shown in the blurb).
 ```
 **Figure: The use of endintro**
 
-**Note:** We usually have text only in this summaries, avoiding videos and images.
+**Note:** We usually have text only in these summaries, so avoid including videos and images within the intro.
 
 8. Merge your changes, see **[Merging Your Fork](Merging-Your-Fork)**
 
