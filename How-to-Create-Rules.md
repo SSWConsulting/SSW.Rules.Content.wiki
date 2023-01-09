@@ -2,7 +2,7 @@
 
 ## Using Netlify CMS
 
-Creating a new rule is possible with Netlify CMS. However, it is important to categorise the rule once this is completed. See **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories)** for more details.
+Creating a new rule is easy with Netlify CMS. However, it is important to categorize the rule once this is completed, and this is done ** solely** via GitHub editing. See [How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories) for more details.
 
 Follow these steps to create a new rule:
 
