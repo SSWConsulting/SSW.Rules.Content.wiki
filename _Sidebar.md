@@ -19,6 +19,7 @@
 
 #### Archiving
 - **[How to Archive Rules](How-to-Archive-Rules)**
+- **[How to Archive Categories](How-to-Archive-Categories)**
 
 #### Netlify CMS
 - **[How to fix API error on save](Netlify-CMS-🐛----Failed-to-save)**
