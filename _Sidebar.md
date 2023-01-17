@@ -17,7 +17,7 @@
 - **[How to Add an Image](How-to-Add-an-Image)**
 - **[How to Add an Acknowledgment](How-to-Add-an-Acknowledgment)**
 
-#### Archiving Rules
+#### Archiving
 - **[How to Archive Rules](How-to-Archive-Rules)**
 
 #### Netlify CMS
