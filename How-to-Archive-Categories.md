@@ -24,3 +24,11 @@ index:
 - a-fourth-rule
 ---
 ```
+
+## Seeing live rules for an archived category
+When we archive a category, it no longer shows on the homepage. To see all live rules within an archived category:
+
+1. Navigate to [https://www.ssw.com.au/rules/archived/](https://www.ssw.com.au/rules/archived/)
+2. Find the desired archived category
+3. Click on the title
+4. You will then be redirected to the categories home page where all live rules under that category are displayed
