@@ -21,6 +21,9 @@
 - **[How to Archive Rules](How-to-Archive-Rules)**
 - **[How to Archive Categories](How-to-Archive-Categories)**
 
+#### Orphaned
+- **[How to fix an orphaned rule](How-to-fix-an-orphaned-rule)**
+
 #### Netlify CMS
 - **[How to fix API error on save](Netlify-CMS-🐛----Failed-to-save)**
 
