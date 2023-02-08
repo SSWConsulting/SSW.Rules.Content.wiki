@@ -1,3 +1,5 @@
+Video showcasing how to do these steps: https://youtu.be/DTYCbYYSs_E
+
 Categories that are no longer relevant or are outdated, are archived, rather than being deleted. 
 
 When archiving a category, all rules within it will remain visible unless archived themselves. This allows any existing links to these categories or rules to continue to work.
