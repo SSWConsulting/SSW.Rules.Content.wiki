@@ -11,6 +11,6 @@ By archiving them, any existing links to these rules still work.
 
    **Note:** [YAML does support multiline strings, but you need to use a special syntax](https://github.com/SSWConsulting/SSW.Rules.Content/pull/5070#issue-1600259566)
 
-3. Save the updated rule.
+3. Save the updated rule
   ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/archived.jpg)  
   **Figure: An example of an archived rule**
