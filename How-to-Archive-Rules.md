@@ -4,13 +4,13 @@ By archiving them, any existing links to these rules still work.
 
 ## To archive a rule
 
-1. Edit the rule.
+1. Edit the rule
 2. Explain why the rule is being archived, using the field is at the very bottom of the rule editor:
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/how-to-archive.jpg)
+  ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/how-to-archive.jpg)  
+  **Figure: Entering a reason for the rule being archived in the rule editor**
 
-**Figure: Entering a reason for the rule being archived in the rule editor**
+  **Note:** [YAML does support multiline strings, but you need to use a special syntax](https://github.com/SSWConsulting/SSW.Rules.Content/pull/5070#issue-1600259566)
 
 3. Save the updated rule.
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/archived.jpg)
-
-**Figure: An example of an archived rule**
+  ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/archived.jpg)  
+  **Figure: An example of an archived rule**
