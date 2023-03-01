@@ -97,4 +97,4 @@ All rules are written in Markdown, and so you're going to need to know it if you
 **Figure: A rule using markdown**
 
 ### Next Step
-See **[How to Create Rules](How-to-Create-Rules)**
+See **[How to Rename Rules](How-to-Rename-Rules)**
