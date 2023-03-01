@@ -37,14 +37,14 @@ redirects: []
 
 To:
 
-Path: `rules/do-you-know-the-best-accommodation-websites/rule.md`
+Path: `rules/the-best-accommodation-websites/rule.md`
 ```yml
 ---
 type: rule
 archivedreason: 
 title: Accommodation - Do you know the best online accommodation websites?
 guid: 8d59feea-03b4-4cfc-b26e-77b2655293d9
-uri: do-you-know-the-best-accommodation-websites
+uri: the-best-accommodation-websites
 created: 2015-04-28T05:06:33.0000000Z
 authors: []
 related: []
