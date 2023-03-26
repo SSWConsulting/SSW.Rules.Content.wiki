@@ -1,4 +1,4 @@
-## Renaming Rules and their URLs
+## Renaming SSW Rules and their URLs
 
 
 <img width="1172" alt="Video: How to rename a rule" src="https://user-images.githubusercontent.com/12601228/162842658-f31d604c-5bb9-4f80-a5a1-d431a9ba41c8.png">
