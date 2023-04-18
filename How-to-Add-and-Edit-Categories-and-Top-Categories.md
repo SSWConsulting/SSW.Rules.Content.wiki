@@ -32,8 +32,8 @@ index:
 This is a summary for the category
 ```
 
-## Add a category
-If you think rules could have a new category, follow these steps:
+## Add a new category
+If you think SSW.Rules need a whole new category for one or more rule, follow these steps to create it:
 
 1. Go to your forked repository.
 2. Decide on which Top Category your Category should belong to.
