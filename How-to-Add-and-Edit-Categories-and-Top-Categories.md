@@ -28,6 +28,8 @@ type: category
 title: Rules to Better Communication
 guid: 471816bf-f0df-4835-bf4d-66a90f6f1adc
 uri: rules-to-better-communication
+experts: https://www.ssw.com.au/people/?skill=Scrum
+consulting: https://www.ssw.com.au/consulting/scrum
 index:
 - some-rule
 - another-rule
@@ -54,6 +56,8 @@ If you think SSW.Rules need a whole new category for one or more rule, follow th
       - [Make short and readable URLs](https://www.ssw.com.au/rules/create-friendly-short-urls)
     - `guid:` a unique guid used to identify the category in the Cosmos DB
       - You can use [guidgen.com/](https://www.guidgen.com/) to get a guid
+    - `experts:` An optional redirect to the SSW People page with a certain tag, e.g. https://www.ssw.com.au/people/?skill={{skill}}
+    - `consulting:` An optional redirect to a consulting page, e.g. https://www.ssw.com.au/consulting/{{consulting-page}}
 7. You can also add a summary for the category after the frontmatter.
 8. **Important:** In the index.md file of the top category, add your category URI to the list of categories under `index:`
 
@@ -65,6 +69,8 @@ type: category
 title: Rules to Better Communication
 guid: 471816bf-f0df-4835-bf4d-66a90f6f1adc
 uri: rules-to-better-communication
+experts: https://www.ssw.com.au/people/?skill=Scrum
+consulting: https://www.ssw.com.au/consulting/scrum
 index:
 - the-best-chat-tools-for-your-employees
 - options-for-remote-meetings
