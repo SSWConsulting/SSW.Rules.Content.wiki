@@ -1,7 +1,7 @@
 ## Why do I need to Update my fork?
 Your fork is a copy of the original repository and it doesn't automatically receive updates when changes are made.  
 To get the latest changes from SSWConsulting/SSW.Rules.Content into your fork, you will need to sync them manually.  
-Below are two ways of updating your fork with the original repository.
+Below are some ways of updating your fork with the original repository.
 
 ## Method 1: Update your fork using Git  
 1. Clone the fork to your local machine with git by running the below command, replacing `YOUR-USERNAME` with your GitHub account name.
@@ -29,6 +29,8 @@ git push
 ```  
 
 5. Done! Your fork is now up to date
+
+---
 
 ## Method 2: Update your fork using GitHub  
 
@@ -70,8 +72,17 @@ Click "compare across forks"
 
 ![Change head repo](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/Confirm.png?raw=true)
 
+10. Done 🙂
 
-10. Congratulations!! Your fork is up to date!  
+---
+
+## Method 3: Deleting and re-creating fork ⚠️
+
+WARNING - This method will delete any changes that are on your fork, and not merged in yet
+
+1. follow the GitHub docs to delete your fork https://docs.github.com/en/repositories/creating-and-managing-repositories/deleting-a-repository
+2. Create it again
+
 
 ## Who will accept my Pull Request? 
 When a pull request is made, the email is been sent to the Author (aka Acknowledgement) to approve.
