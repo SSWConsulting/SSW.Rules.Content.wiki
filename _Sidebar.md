@@ -28,4 +28,7 @@
 #### Netlify CMS
 - **[How to fix API error on save](Netlify-CMS-🐛----Failed-to-save)**
 
+#### GitHub Actions
+- **[Check Images](GitHub-Action---Check-Images)**
+
 #### [Appendix](Appendix)
