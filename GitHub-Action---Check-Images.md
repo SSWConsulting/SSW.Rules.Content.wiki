@@ -8,7 +8,7 @@ To scan all rules
     ![Screenshot 2023-07-04 at 14 12 52](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/1f771cf5-6601-4160-843a-d5316d6e5f7b)
 3. Wait for scan to finish
     ![Screenshot 2023-07-04 at 14 14 48](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/b3cba668-b1d5-4f88-9c5f-3cf8200c31db)
-4. Once finished, view the GitHub Action ouput
+4. Once finished, view the GitHub Action output
 
 ## Scanning rules in PRs
 The action is automatically run on all PRs. To view the outcome:
