@@ -96,12 +96,12 @@ redirects:
 ```
 **Figure: Example or Rule frontmatter**
 
-7. Add the text of your rule in [markdown](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown). You should use the tag `<!--endintro-->` to set a summary of your rule. What is written before this tag will be displayed on the category page when 'Show Blurb' is selected. 
+7. Add the text of your rule in [markdown](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown). Use the tag `<!--endintro-->` to mark where the short blurb ends and the body begins. What is written before this tag will be displayed on the category page when 'Show Blurb' is selected. The blurb should summarize the problem that the rule is solving and entice the reader to read more.
 
 For example:
 
 ```
-Markdown for the introduction (shown in the blurb).
+Markdown for the blurb. Outline the problem that the rule is solving.
 
 <!--endintro-->
 
