@@ -40,16 +40,17 @@ index:
 ![Folder name editor](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/34189871-3d29-49c7-a2fe-665bbd889f8f)
 **Figure: Pressing 'backspace' will move the editor field to the folder**  
 
-    for example, change from:  
-    Path: `categories/artificial-intelligence/rules-to-better-chatgpt-prompt-engineering.md`  
-    to:  
-    Path: `categories/artificial-intelligence/rules-to-better-chatgpt-prompting.md`
+    For example, change from path:  
+    `categories/artificial-intelligence/rules-to-better-chatgpt-prompt-engineering.md`  
+    
+    To:  
+    `categories/artificial-intelligence/rules-to-better-chatgpt-prompting.md`
 
-2. Once done, commit your changes
+2. Once done, commit your changes as a normal PR
 ![Pressing 'Commit changes...' to save the changes](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/7807e25e-85fa-49ba-84ae-b1b7401711e3)
 **Figure: Pressing 'Commit changes...' to save the changes**
 
-### Step 3: Find and update the top categories file
+### Step 3: Find and update category path in the top category file
 
 To find the top category (E.g. Artificial Intelligence) the rule is in, then follow these steps:
 
