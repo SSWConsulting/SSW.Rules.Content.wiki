@@ -3,21 +3,17 @@
 Let's say we want to rename the category "Rules to Better ChatGPT Prompt Engineering" to "Rules to Better ChatGPT Prompting". This is how you would do so:
 
 ### Step 1: Update the title text
+1. Click and change the file name at the top of the editor
+    ![Edit button in GitHub](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/0723ccff-90ff-40ad-997a-3af08761aedb)
+    **Figure: Open the Editor in GitHub**
 
-1. Change the `title:` field in the frontmatter
+3. Change the `title:` field in the frontmatter
 
 ### Step 2: Update the URI
-
-1. Open the category in GitHub
-2. Click the 'Edit' button
-![Edit button in GitHub](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/0723ccff-90ff-40ad-997a-3af08761aedb)
-**Figure: Open the Editor in GitHub**
-3. Change the `uri:` field in the frontmatter
-4. Add the old URI to the redirects list in the category
+1. Change the `uri:` field in the frontmatter
+2. Add the old URI to the redirects list in the category
 
 For example, change from:
-
-Path: `categories/artificial-intelligence/rules-to-better-chatgpt-prompt-engineering.md`
 ```yml
 ---
 type: category
@@ -29,8 +25,6 @@ index:
 ```
 
 To:
-
-Path: `categories/artificial-intelligence/rules-to-better-chatgpt-prompting.md`
 ```yml
 ---
 type: category
@@ -47,7 +41,13 @@ index:
 1. Click the file name at the top of the editor
 2. Change the file name
 ![Folder name editor](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/34189871-3d29-49c7-a2fe-665bbd889f8f)
-**Figure: Pressing 'backspace' will move the editor field to the folder**
+**Figure: Pressing 'backspace' will move the editor field to the folder**  
+
+    for example, change from:  
+    Path: `categories/artificial-intelligence/rules-to-better-chatgpt-prompt-engineering.md`  
+    to:  
+    Path: `categories/artificial-intelligence/rules-to-better-chatgpt-prompting.md`
+
 3. Once done, commit your changes
 ![Pressing 'Commit changes...' to save the changes](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/7807e25e-85fa-49ba-84ae-b1b7401711e3)
 **Figure: Pressing 'Commit changes...' to save the changes**
