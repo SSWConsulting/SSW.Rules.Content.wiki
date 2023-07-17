@@ -6,12 +6,13 @@
 
 ### Step 2: Update the URI
 
-When you change a categories URI, there are 4 important steps: 
+
+When you change a category URI, there are 4 important steps: 
 
 1. Change the `uri:` field in the frontmatter
 2. Add the old URI to the redirects list in the category
-3. Rename the categories file to be the same as the new URI 
-4. Find the URI in the categories top category filed and update it
+3. Rename the category file name to be the same as the new URI 
+4. Find the URI in the categories top category file and update it
 
 For example, this category was changed from 
 
@@ -43,10 +44,7 @@ index:
 
 ### Step 3: Rename the file in GitHub
 
-1. Open the category in GitHub
-2. Click the 'Edit' button
-![Edit button in GitHub](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/0723ccff-90ff-40ad-997a-3af08761aedb)
-**Figure: Open the Editor in GitHub**
+
 
 3. Click the file name at the top of the editor
 4. Change the file name
