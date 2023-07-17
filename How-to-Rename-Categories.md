@@ -45,13 +45,11 @@ index:
 
 1. Open the category in GitHub
 2. Click the 'Edit' button
-
 ![Edit button in GitHub](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/0723ccff-90ff-40ad-997a-3af08761aedb)
 **Figure: Open the Editor in GitHub**
 
 3. Click the file name at the top of the editor
 4. Change the file name
-
 ![Folder name editor](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/34189871-3d29-49c7-a2fe-665bbd889f8f)
 **Figure: Pressing 'backspace' will move the editor field to the folder**
 
