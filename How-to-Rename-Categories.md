@@ -46,16 +46,18 @@ index:
 1. Open the category in GitHub
 2. Click the 'Edit' button
 
-![Edit button in GitHub](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/renameFolder1.jpg)
+![Edit button in GitHub](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/0723ccff-90ff-40ad-997a-3af08761aedb)
 **Figure: Open the Editor in GitHub**
 
 3. Click the file name at the top of the editor
 4. Change the file name
 
-![Folder name editor](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/renameFolder3.jpg)
+![Folder name editor](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/34189871-3d29-49c7-a2fe-665bbd889f8f)
 **Figure: Pressing 'backspace' will move the editor field to the folder**
 
-5. Save your changes at the bottom of the page as you would with any other change
+5. Once done, commit your changes
+![Pressing 'Commit changes...' to save the changes](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/7807e25e-85fa-49ba-84ae-b1b7401711e3)
+**Figure: Pressing 'Commit changes...' to save the changes**
 
 ### Step 4: Find and update the top categories file
 
