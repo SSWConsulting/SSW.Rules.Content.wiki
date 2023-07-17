@@ -15,7 +15,7 @@ Let's say we want to rename the category "Rules to Better ChatGPT Prompt Enginee
 3. Change the `uri:` field in the frontmatter
 4. Add the old URI to the redirects list in the category
 
-For example, this category was changed from 
+For example, change from:
 
 Path: `categories/artificial-intelligence/rules-to-better-chatgpt-prompt-engineering.md`
 ```yml
