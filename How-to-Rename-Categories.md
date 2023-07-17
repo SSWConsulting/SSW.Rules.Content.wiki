@@ -9,7 +9,7 @@ Let's say we want to rename the category "Rules to Better ChatGPT Prompt Enginee
 
 2. Change the `title:` field in the frontmatter
 3. Change the `uri:` field in the frontmatter
-4. Add the old URI to the `redirects:` list in the category
+4. Add the old URI to the `redirects:` list
 
 For example, change from:
 ```yml
