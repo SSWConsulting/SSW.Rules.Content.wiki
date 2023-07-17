@@ -51,7 +51,7 @@ index:
 
 ### Step 4: Find and update the top categories file
 
-To find the top category that this rule is in, follow these steps:
+To find the top category (E.g. Artificial Intelligence) that this rule is in, follow these steps:
 
 1. Navigate to the `index.md` file within the categories folder
 2. Click the edit pencil
