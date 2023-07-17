@@ -5,6 +5,7 @@
 #### Getting Started (Tutorial)
 - **[How to Edit Rules](How-to-Edit-Rules)**
 - **[How to Rename Rules](How-to-Rename-Rules)**
+- **[How to Rename Categories](How-to-Rename-Categories)**
 - **[How to Create Rules](How-to-Create-Rules)**
 - **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories)**
 
