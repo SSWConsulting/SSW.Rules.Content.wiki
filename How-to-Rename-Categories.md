@@ -35,7 +35,7 @@ index:
 ---
 ```
 
-### Step 3: Rename the file in GitHub
+### Step 2: Rename the file in GitHub
 1. Click and change the file name at the top of the editor
 ![Folder name editor](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/34189871-3d29-49c7-a2fe-665bbd889f8f)
 **Figure: Pressing 'backspace' will move the editor field to the folder**  
@@ -49,7 +49,7 @@ index:
 ![Pressing 'Commit changes...' to save the changes](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/7807e25e-85fa-49ba-84ae-b1b7401711e3)
 **Figure: Pressing 'Commit changes...' to save the changes**
 
-### Step 4: Find and update the top categories file
+### Step 3: Find and update the top categories file
 
 To find the top category (E.g. Artificial Intelligence) the rule is in, then follow these steps:
 
