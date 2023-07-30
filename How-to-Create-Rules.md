@@ -38,7 +38,7 @@ Note: If you don't want to publish just yet, your changes will be waiting for yo
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSInReview.png)
 **Figure: Set the status to 'In review'**
 
-6. Check the status of your changes in the Workflow tab of Netlify CMS. You can see all changes that are drafted and in review.
+6. Check the status of your changes in the [Workflow tab](https://www.ssw.com.au/rules/admin/#/workflow) of Netlify CMS. You can see all changes that are drafted and in review.
 
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSWorkflow.png)
 **Figure: See all your edited rules**
