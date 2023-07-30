@@ -3,11 +3,11 @@
 **[Home](Home)**
 
 #### Getting Started (Tutorial)
+- **[How to Create Rules](How-to-Create-Rules)**
 - **[How to Edit Rules](How-to-Edit-Rules)**
 - **[How to Rename Rules](How-to-Rename-Rules)**
-- **[How to Rename Categories](How-to-Rename-Categories)**
-- **[How to Create Rules](How-to-Create-Rules)**
 - **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories)**
+- **[How to Rename Categories](How-to-Rename-Categories)**
 
 #### Editing Rules
 - **[Creating your Fork (One time setup)](Creating-your-Fork-(One-time-setup))**
