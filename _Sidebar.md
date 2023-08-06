@@ -32,4 +32,7 @@
 #### GitHub Actions
 - **[Check Images](GitHub-Action---Check-Images)**
 
+#### Misc.
+- **[Handling spam PRs](Handling-spam-Pull-Requests)**
+
 #### [Appendix](Appendix)
