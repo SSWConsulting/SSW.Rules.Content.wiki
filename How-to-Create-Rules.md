@@ -18,6 +18,9 @@ Follow these steps to create a new rule:
     - `URI` URI of the rule
       - [Use dashes in your URLs](https://www.ssw.com.au/rules/use-dashes-in-urls)
       - [Make them short and readable](https://ssw.com.au/rules/create-friendly-short-urls) (ditch the "do-you" and keep only the important keywords)
+      -  We avoid product names in URLs since they might change over the years (e.g. from Skype to Teams).   
+         That is why we have `ssw.com.au/rules/video-background` instead of `ssw.com.au/rules/teams-background`   
+         **Note:** It is fine to have product names in titles for SEO, since titles are easy to update
     - `Body` The content of the rule
     - `Authors` Used in the acknowledgment section
     - `Related` (Optional) List of related rules (note: individual rules only, not rule categories)
