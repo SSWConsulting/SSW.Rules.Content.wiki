@@ -29,6 +29,8 @@ Follow these steps to create a new rule:
       - **TODO: Add formatting for dates**
     - `Archived Reason` (Optional) Used only for an archived rule
 
+   If you want to add images you first need to save your changes as a draft (see next step below). And then follow the instructions given on [How to Add an Image](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/How-to-Add-an-Image)
+
 4. Click 'Save' to save your changes to the rule as a draft.
 Note: To delete these changes use the 'Delete unpublished changes' button next to 'Save'.
 
