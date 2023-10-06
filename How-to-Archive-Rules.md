@@ -14,3 +14,5 @@ By archiving them, any existing links to these rules still work.
 3. Save the updated rule
   ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/archived.jpg)  
   **Figure: An example of an archived rule**
+
+4. Remove the archived rule from its category
