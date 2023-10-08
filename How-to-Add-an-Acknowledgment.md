@@ -1,10 +1,10 @@
 You can add Acknowledgements to rules pages by modifying the frontmatter in the markdown file.
 
-The following structure is used:  
+The following structure is used:
 ```
 authors:
 - title: <Authours Name> (Required)
-  url: <Hyperlink when clicked> (Optional)
+  url: <Hyperlink when clicked> (Optional) # Please avoid using nicknames in the link when linking to the SSW.People profile
   img: <Profile Image to show> (Optional)
 ```  
 
