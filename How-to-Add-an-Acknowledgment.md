@@ -4,9 +4,11 @@ The following structure is used:
 ```
 authors:
 - title: <Authours Name> (Required)
-  url: <Hyperlink when clicked> (Optional) # Please avoid using nicknames in the link when linking to the SSW.People profile
+  url: <Hyperlink when clicked> (Optional) 
   img: <Profile Image to show> (Optional)
 ```  
+
+**Note:** Please avoid using nicknames in the link when linking to SSW.People profiles - they may cause 404s.
 
 This allows the following formats:
 
