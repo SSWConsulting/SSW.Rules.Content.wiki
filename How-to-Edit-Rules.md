@@ -1,3 +1,11 @@
+## Before you begin - establish the why
+Before you start editing a rule, the first question to ask yourself is, why? 
+
+The rules exist to document solutions to recurring problems, if it's happened more than once, then it's probably worth making a rule.
+
+Generally, every rule should document the reasons for adopting a specific solution, but not necessarily how to get there.
+
+## Editing on GitHub
 Editing on GitHub is sooo much better than sending an email in the format of change x to y. It's fast, allows us to look at previous changes and gives you credits on your GitHub stats!
 
 Better again is using the newly added Netlify CMS interface to edit rules without the hassle of worrying about branches, forks and pull requests. All of this is done automatically behind the scenes, and you still get all the benefits to your stats!
