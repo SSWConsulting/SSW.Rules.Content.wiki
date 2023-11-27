@@ -21,7 +21,7 @@ Follow these steps to create a new rule:
       -  We avoid product names in URLs since they might change over the years (e.g. from Skype to Teams).   
          That is why we have `ssw.com.au/rules/video-background` instead of `ssw.com.au/rules/teams-background`   
          **Note:** It is fine to have product names in titles for SEO, since titles are easy to update
-    - `Body` The content of the rule. Consider using the [SSW Rules Writer GPT](https://chat.openai.com/g/g-cOvrRzEnU-ssw-rules-writer) for your 1st draft
+    - `Body` The content of the rule. Consider using the [SSW Rules Writer GPT](https://chat.openai.com/g/g-cOvrRzEnU-ssw-rules-writer) for your 1st draft (if you have GPT Plus)
     - `Authors` Used in the acknowledgment section
     - `Related` (Optional) List of related rules (note: individual rules only, not rule categories)
     - `Redirects` (Optional) You can add old URI's here so if someone navigates to the old URL, it will redirect them to the new one 
@@ -59,7 +59,8 @@ Creating a new rule is a big change on multiple files, and so you need to make t
 3. Name your file `{{rule-uri}}/rule.md` (e.g, 'do-you-encourage-experimentation/rule.md')  
    **Important:** The folder name **must** be the exactly same as the uri
 4. Edit the file by clicking the pencil symbol.
-5. Copy the content of the [rule template](https://raw.githubusercontent.com/SSWConsulting/SSW.Rules.Content/main/template/rule.md) to this file  
+5. Consider using the [SSW Rules Writer GPT](https://chat.openai.com/g/g-cOvrRzEnU-ssw-rules-writer) for your 1st draft (if you have GPT Plus)
+5. If you didn't use the GPT, copy the content of the [rule template](https://raw.githubusercontent.com/SSWConsulting/SSW.Rules.Content/main/template/rule.md) to this file  
   **Tip:** Read [Do you use {{ }} for replaceable text?](https://ssw.com.au/rules/how-to-indicate-replaceable-text)
 6. Edit the frontmatter:
     - `type:` Value must be set to 'rule'
