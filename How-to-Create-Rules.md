@@ -21,7 +21,7 @@ Follow these steps to create a new rule:
       -  We avoid product names in URLs since they might change over the years (e.g. from Skype to Teams).   
          That is why we have `ssw.com.au/rules/video-background` instead of `ssw.com.au/rules/teams-background`   
          **Note:** It is fine to have product names in titles for SEO, since titles are easy to update
-    - `Body` The content of the rule
+    - `Body` The content of the rule. Consider using the [SSW Rules Writer GPT](https://chat.openai.com/g/g-cOvrRzEnU-ssw-rules-writer) for your 1st draft
     - `Authors` Used in the acknowledgment section
     - `Related` (Optional) List of related rules (note: individual rules only, not rule categories)
     - `Redirects` (Optional) You can add old URI's here so if someone navigates to the old URL, it will redirect them to the new one 
