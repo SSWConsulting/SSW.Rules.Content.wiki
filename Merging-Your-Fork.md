@@ -1,5 +1,7 @@
 In order for your (brilliant) rule changes to come to fruition, you need to merge (i.e. pull) your fork into the base SSW.Rules.Content repository.
 
+More info: [Do you enable pull requests to ensure code is reviewed?](https://www.ssw.com.au/rules/enable-pull-requests-to-ensure-code-is-reviewed/)
+
 E.g. a user Sophie Belle would need to merge _SSWSophieBelle_/SSW.Rules.Content -> SSWConsulting/SSW.Rules.Content.
 
 Follow these steps:
