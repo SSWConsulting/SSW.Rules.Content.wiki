@@ -1,4 +1,4 @@
-In order for your (brilliant) rule changes to come to fruition, you need to merge (i.e. pull) your fork with the base SSW.Rules.Content repository.
+In order for your (brilliant) rule changes to come to fruition, you need to merge (i.e. pull) your fork into base SSW.Rules.Content repository.
 
 E.g. a user Sophie Belle would need to merge _SSWSophieBelle_/SSW.Rules.Content -> SSWConsulting/SSW.Rules.Content.
 
