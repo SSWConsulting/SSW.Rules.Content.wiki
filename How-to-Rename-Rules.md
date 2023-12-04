@@ -1,6 +1,5 @@
 ## Renaming SSW Rules and their URLs
 
-
 <img width="1172" alt="Video: How to rename a rule" src="https://user-images.githubusercontent.com/12601228/162842658-f31d604c-5bb9-4f80-a5a1-d431a9ba41c8.png">
 
 **[Video: How to rename an SSW Rule?](https://youtu.be/EuV8EVeR9OU )** 
@@ -9,28 +8,20 @@
 
 1. Change the `title:` field in the frontmatter
 
-### Step 2: Update the URI
-
-When you change a rule's URI, there are 4 important steps: 
+### Step 2: Update the URI + Add the redirect from old URI
 
 1. Change the `uri:` field in the frontmatter
-2. Add the old URI to the redirects list in the rule
-3. Rename the rule's folder to be the same as the new URI 
-4. Find the URI in the rule's category and update it
+2. Add the old URI to the `redirects` list in the rule
 
-For example, this rule was changed from 
+For example, this rule was changed from:
 
 Path: `rules/accommodation---do-you-know-the-best-online-accommodation-websites/rule.md`
 ```yml
 ---
 type: rule
-archivedreason: 
 title: Accommodation - Do you know the best online accommodation websites?
 guid: 8d59feea-03b4-4cfc-b26e-77b2655293d9
 uri: accommodation---do-you-know-the-best-online-accommodation-websites
-created: 2015-04-28T05:06:33.0000000Z
-authors: []
-related: []
 redirects: []
 ---
 ```
@@ -41,19 +32,17 @@ Path: `rules/the-best-accommodation-websites/rule.md`
 ```yml
 ---
 type: rule
-archivedreason: 
 title: Accommodation - Do you know the best online accommodation websites?
 guid: 8d59feea-03b4-4cfc-b26e-77b2655293d9
 uri: the-best-accommodation-websites
-created: 2015-04-28T05:06:33.0000000Z
-authors: []
-related: []
 redirects: 
  - accommodation---do-you-know-the-best-online-accommodation-websites
 ---
 ```
 
 ### Step 3: Rename the folder in GitHub
+
+Rename the rule's folder to be the same as the new URI 
 
 1. Open the rule in GitHub
 2. Click the 'Edit' button
