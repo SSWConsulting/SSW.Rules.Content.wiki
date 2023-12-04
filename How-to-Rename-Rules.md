@@ -11,7 +11,7 @@
 ### Step 2: Update the URI + Add the redirect from old URI
 
 1. Change the `uri:` field in the frontmatter
-2. Add the old URI to the `redirects` list in the rule
+2. Add the old URI to the `redirects:` list in the rule
 
 For example, this rule was changed from:
 
