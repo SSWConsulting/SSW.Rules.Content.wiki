@@ -8,7 +8,7 @@ authors:
   img: <Profile Image to show> (Optional)
 ```  
 
-**Note:** Please avoid using nicknames in the link when linking to SSW.People profiles - they may cause 404s.
+**❗️ Warning:** Please **do not use nicknames** in links to SSW.People profiles - they may cause 404s.
 
 This allows the following formats:
 
