@@ -31,6 +31,7 @@
 
 #### GitHub Actions
 - **[Check Images](GitHub-Action---Check-Images)**
+- **[Check For Duplicate Image Names](GitHub-Action---Check-For-Duplicate-Image-Names)**
 
 #### Misc.
 - **[Handling spam PRs](Handling-spam-Pull-Requests)**
