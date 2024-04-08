@@ -60,9 +60,9 @@ Creating a new rule is a big change on multiple files, and so you need to make t
    **Important:** The folder name **must** be the exactly same as the uri
 4. Edit the file by clicking the pencil symbol.
 5. Consider using the [SSW Rules Writer GPT](https://chat.openai.com/g/g-cOvrRzEnU-ssw-rules-writer) for your 1st draft (if you have GPT Plus)
-5. If you didn't use the GPT, copy the content of the [rule template](https://raw.githubusercontent.com/SSWConsulting/SSW.Rules.Content/main/template/rule.md) to this file  
+6. If you didn't use the GPT, copy the content of the [rule template](https://raw.githubusercontent.com/SSWConsulting/SSW.Rules.Content/main/template/rule.md) to this file  
   **Tip:** Read [Do you use {{ }} for replaceable text?](https://ssw.com.au/rules/how-to-indicate-replaceable-text)
-6. Edit the frontmatter:
+7. Edit the frontmatter:
     - `type:` Value must be set to 'rule'
     - `archivedreason:` Must be deleted or be left empty, used only for an archived rule
     - `title:` The title of the rule as it will appear on the rule page. You should use a question here. E.g. "Do you know how to do this?"
@@ -102,7 +102,7 @@ redirects:
 ```
 **Figure: Example or Rule frontmatter**
 
-7. Add the text of your rule in [markdown](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown). Use the tag `<!--endintro-->` to mark where the short blurb (displayed on the category page when 'Show Blurb' is selected) ends and the body begins. The blurb should summarize the problem that the rule is solving and entice the reader to read more.
+8. Add the text of your rule in [markdown](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown). Use the tag `<!--endintro-->` to mark where the short blurb (displayed on the category page when 'Show Blurb' is selected) ends and the body begins. The blurb should summarize the problem that the rule is solving and entice the reader to read more.
 
 For example:
 
@@ -117,7 +117,7 @@ Markdown with the rest of the content (not shown in the blurb).
 
 **Note:** We usually have text only in these summaries, so avoid including videos and images within the intro.
 
-8. Merge your changes, see **[Merging Your Fork](Merging-Your-Fork)**
+9. Merge your changes, see **[Merging Your Fork](Merging-Your-Fork)**
 
 ## Automated creation
 **TODO: Describe the process**
