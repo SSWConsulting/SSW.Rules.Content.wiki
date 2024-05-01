@@ -18,9 +18,10 @@ Follow these steps to create a new rule:
     - `URI` URI of the rule (the unique part of the URL)
       - [Use dashes in your URLs](https://www.ssw.com.au/rules/use-dashes-in-urls)
       - [Make them short and readable](https://ssw.com.au/rules/create-friendly-short-urls) (ditch the "do-you" and keep only the important keywords)
-      -  We avoid product names in URLs since they might change over the years (e.g. from Skype to Teams).   
-         That is why we have `/video-background` instead of `/teams-background`   
-         **Note:** It is fine to have product names in titles for SEO, since titles are easy to update
+      - Make sure they are all lowercase
+      - We avoid product names in URLs since they might change over the years (e.g. from Skype to Teams).   
+        That is why we have `/video-background` instead of `/teams-background`   
+        **Note:** It is fine to have product names in titles for SEO, since titles are easy to update
     - `Body` The content of the rule. Consider using the [SSW Rules Writer GPT](https://chat.openai.com/g/g-cOvrRzEnU-ssw-rules-writer) for your 1st draft (if you have GPT Plus)
     - `Authors` Used in the acknowledgment section
     - `Related` (Optional) List of related rules (note: individual rules only, not rule categories)
@@ -57,7 +58,7 @@ Creating a new rule is a big change on multiple files, and so you need to make t
 1. Go to your forked repository: {{User}}/SSW.Rules.Content. If you don't have a fork of the SSW.Rules.Content repository, see the instructions in **[Editing with Forks](Editing-with-Forks)**
 2. Go to the `rules` folder, and click `Add file | Create new file`
 3. Name your file `{{rule-uri}}/rule.md` (e.g, 'do-you-encourage-experimentation/rule.md')  
-   **Important:** The folder name **must** be the exactly same as the uri
+   **Important:** The folder name **must** be the exactly same as the URI (including casing, so keep it **all** lowercase for consistency)
 4. Edit the file by clicking the pencil symbol.
 5. Consider using the [SSW Rules Writer GPT](https://chat.openai.com/g/g-cOvrRzEnU-ssw-rules-writer) for your 1st draft (if you have GPT Plus)
 6. If you didn't use the GPT, copy the content of the [rule template](https://raw.githubusercontent.com/SSWConsulting/SSW.Rules.Content/main/template/rule.md) to this file  
