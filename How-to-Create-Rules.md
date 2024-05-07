@@ -66,6 +66,7 @@ Creating a new rule is a big change on multiple files, and so you need to make t
   **Tip:** Read [Do you use {{ }} for replaceable text?](https://ssw.com.au/rules/how-to-indicate-replaceable-text)
 7. Edit the frontmatter:
     - `type:` Value must be set to 'rule'
+    - `seoDescription`: A brief summary of rule's content. It appears below the title in search engine results and should be both concise and include relevant keywords
     - `archivedreason:` Must be deleted or be left empty, used only for an archived rule
     - `title:` The title of the rule as it will appear on the rule page. You should use a question here. E.g. "Do you know how to do this?"
     - `guid:` Unique identifier of the rule in CosmosDb
@@ -85,6 +86,7 @@ See this frontmatter example:
 ```
 ---
 type: rule
+seoDescription: Discover insider tips for saving on hotel bookings! Compare prices on lastminute.com.au and stayz.com.au, but don't book yet. Learn how calling hotels directly can unlock exclusive deals and maximize your savings. Get the best accommodation deals for your trip. Start saving today!
 archivedreason: 
 title: Accommodation - Do you know the best online accommodation websites?
 guid: 8d59feea-03b4-4cfc-b26e-77b2655293d9
