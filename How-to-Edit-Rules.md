@@ -56,7 +56,10 @@ See [How-to-Add-an-Acknowledgment](https://github.com/SSWConsulting/SSW.Rules.Co
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSInReview.png)
 **Figure: Set the status to 'In review'**
 
-8. Check the status of your changes in the [Workflow tab](https://www.ssw.com.au/rules/admin/#/workflow) of Netlify CMS. You can see all changes that are drafted and in review.
+8. Navigate to [**SSW.Rules.Content | Pull Requests**](https://github.com/SSWConsulting/SSW.Rules.Content/pulls) and open your pull request. Add a title and fill out the description fields.
+(As per [Do you know how to write a good pull request?](https://www.ssw.com.au/rules/write-a-good-pull-request/))
+
+9. Check the status of your changes in the [Workflow tab](https://www.ssw.com.au/rules/admin/#/workflow) of Netlify CMS. You can see all changes that are drafted and in review.
 
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSWorkflow.png)
 **Figure: See all your edited rules**
