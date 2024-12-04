@@ -1,3 +1,5 @@
+TODO: Jack P - Change from NetlifyCMS to TinaCMS 🦙
+
 ## Before you begin - establish the why
 Before you start editing a rule, the first question to ask yourself is, why? 
 
