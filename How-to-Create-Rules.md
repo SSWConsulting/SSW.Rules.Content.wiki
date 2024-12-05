@@ -74,6 +74,7 @@ Creating a new rule is a big change on multiple files, and so you need to make t
     - `uri:` URI of the rule
       - [Use dashes in your URLs](https://www.ssw.com.au/rules/use-dashes-in-urls)
       - [Make them short and readable](https://www.ssw.com.au/rules/create-friendly-short-urls) (ditch the "do-you" and keep only the important keywords)
+      - Make sure same as the folder name you created above
     - `created:` Creation date of the rule
       - **TODO: Add formatting for dates**
     - `authors:` Used in the acknowledgment section
