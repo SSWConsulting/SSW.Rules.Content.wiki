@@ -66,7 +66,7 @@ See [How-to-Add-an-Acknowledgment](https://github.com/SSWConsulting/SSW.Rules.Co
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSWorkflow.png)
 **Figure: See all your edited rules**
 
-## How to Edit Rules: Using Forks
+## How to Edit Rules: Using GitHub Forks
 
 We use forks to edit rules because they don't require write permissions to the SSW.Rules.Content repository, which many people don't have!
 
