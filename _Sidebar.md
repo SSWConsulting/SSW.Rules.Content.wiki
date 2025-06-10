@@ -32,6 +32,16 @@
 #### GitHub Actions
 - **[Check Images](GitHub-Action---Check-Images)**
 - **[Check For Duplicate Image Names](GitHub-Action---Check-For-Duplicate-Image-Names)**
+- **[Check Extension Case](GitHub-Action---Check-Extension-Case)**
+- **[Check Folder Name](GitHub-Action---Check-Folder-Name)**
+- **[Manage Stale PRs](GitHub-Action---Manage-Stale-PRs)**
+- **[T‐shirt Size the PR](GitHub-Action---T‐shirt-Size-the-PR)**
+- **[Trigger Rules Build](GitHub-Action---Trigger-Rules-Build)**
+- **[Validate Frontmatter](GitHub-Action---Validate-Frontmatter)**
+- **[Validate Frontmatter in All Rules](GitHub-Action---Validate-Frontmatter-in-All-Rules)**
+- **[Validate Markdown](GitHub-Action---Validate-Markdown)**
+
+
 
 #### Misc.
 - **[Handling spam PRs](Handling-spam-Pull-Requests)**
