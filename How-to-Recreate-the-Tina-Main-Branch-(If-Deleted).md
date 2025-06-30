@@ -37,4 +37,10 @@ If the tina/main branch has been deleted, follow these steps to create a new one
      ```bash
      mv rules public/uploads/
      ```
+7. **Generate `rule-to-categories.json` and `category-uri-title-map.json`**  
+   - These files are needed for Tina to correctly map rules to categories and resolve category titles.  
+   - Run the following script to generate them:  
+     ```bash
+     python scripts/tina-migration/build-rule-category-map.py
+     ```
 
