@@ -30,3 +30,11 @@ If the tina/main branch has been deleted, follow these steps to create a new one
      python scripts/tina-migration/convert-rule-md-to-mdx.py
      ```  
    - This converts all rule files from `.md` format to `.mdx`.
+
+6. **Move the `/rules` Folder to `/public/uploads`**  
+   - This ensures the static content is available for Tina to access properly.  
+   - You can move the folder using the following command:  
+     ```bash
+     mv rules public/uploads/
+     ```
+
