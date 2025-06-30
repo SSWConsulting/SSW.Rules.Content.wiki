@@ -41,7 +41,8 @@
 - **[Validate Frontmatter in All Rules](GitHub-Action---Validate-Frontmatter-in-All-Rules)**
 - **[Validate Markdown](GitHub-Action---Validate-Markdown)**
 
-
+#### Tina Migration
+- **[How to Recreate the tina main Branch](How-to-Recreate-the-tina-main-Branch-(If-Deleted))**
 
 #### Misc.
 - **[Handling spam PRs](Handling-spam-Pull-Requests)**
