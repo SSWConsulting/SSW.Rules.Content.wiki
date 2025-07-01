@@ -1,23 +1,24 @@
 If the tina/main branch has been deleted, follow these steps to create a new one and set it up properly:
 
-1. **Create a New Branch from `main`**  
-   - Start by creating a new branch based on the `main` branch.  
-   - You can name it `tina/content` or use another appropriate name.
-
-2. **Download the Migration Scripts**  
-   - The migration scripts are available via this Gist:  
-     👉 [Migration Scripts](https://gist.github.com/Aibono1225/c9d91aab714e873066db5f6c958b359d)
-   - Download all 4 Python files and place them in the following directory:
-     ```
-     scripts/tina-migration/
-     ```
-   - If the `scripts` folder does not exist, create it first:
+1. **Create a New Branch from `tina/migration-dev-content`**  
+   - Start by checking out the migration branch:
      ```bash
-     mkdir -p scripts/tina-migration
+     git fetch origin
+     git switch -c tina/content origin/tina/migration-dev-content
      ```
+   - This branch contains all the necessary migration scripts and project structure.
 
-   > These scripts help automate updating frontmatter and converting files for Tina CMS.  
-   > They were previously in a separate branch but are now available externally to simplify setup.
+2. **Add Your Markdown Content**  
+   - Copy your `.md` content files (rules and categories) into the appropriate folders:
+
+     | Type | Destination Folder |
+     |------|--------------------|
+     | Top-level categories | `categories/` |
+     | Sub-categories       | `categories/` (as subfolders or files) |
+     | Rule files           | `rules/`      |
+
+   > 💡 Place your original Markdown files directly into the root-level `categories/` or `rules/` folders.  
+   > Do **not** convert or rename anything yet — the scripts will handle this for you.
 
 
 3. **Update Top Categories Frontmatter**  
