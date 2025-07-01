@@ -4,11 +4,21 @@ If the tina/main branch has been deleted, follow these steps to create a new one
    - Start by creating a new branch based on the `main` branch.  
    - You can name it `tina/content` or use another appropriate name.
 
-2. **Copy the Migration Scripts**  
-   - Switch to the `tina/migration-dev-content` branch.  
-   - Locate the folder: `scripts/tina-migration`.  
-   - Copy this entire folder.  
-   - Switch back to your newly created branch and paste the folder into the same `scripts/` directory.
+2. **Download the Migration Scripts**  
+   - The migration scripts are available via this Gist:  
+     👉 [Migration Scripts](https://gist.github.com/Aibono1225/c9d91aab714e873066db5f6c958b359d)
+   - Download all 4 Python files and place them in the following directory:
+     ```
+     scripts/tina-migration/
+     ```
+   - If the `scripts` folder does not exist, create it first:
+     ```bash
+     mkdir -p scripts/tina-migration
+     ```
+
+   > These scripts help automate updating frontmatter and converting files for Tina CMS.  
+   > They were previously in a separate branch but are now available externally to simplify setup.
+
 
 3. **Update Top Categories Frontmatter**  
    - In the terminal, run the following script:  
