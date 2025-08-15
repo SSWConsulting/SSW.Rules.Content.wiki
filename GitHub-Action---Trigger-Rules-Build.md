@@ -12,3 +12,5 @@ This GitHub Action remotely **triggers a build and deploy workflow** (`build-dep
 2. Finds the latest `release/*` branch
 3. Generates a GitHub App token
 4. Triggers the build/deploy workflow in SSW.Rules
+
+For additional troubleshooting, see [SSW.Rules Pipeline Troubleshooting Guide](https://github.com/SSWConsulting/SSW.Rules/wiki/SSW.Rules-Pipeline-Troubleshooting-Guide)
