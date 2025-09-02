@@ -43,7 +43,8 @@
 
 #### Tina Migration
 - **[How to Recreate the Tina Main Branch](How-to-Recreate-the-tina-main-Branch-(If-Deleted))**
-- **[How to Create Rules (Tina)](TODO:-How-to-Create-Rules-(Tina))**
+- **[How to Create Rules (Tina)](How-to-Create-Rules-(Tina))**
+- **[How to Edit Rules (Tina)](How-to-Edit-Rules-(Tina))**
 
 #### Misc.
 - **[Handling spam PRs](Handling-spam-Pull-Requests)**
