@@ -27,7 +27,7 @@ Using the TinaCMS interface to edit rules is easy! Simply follow these steps:
 
 3. You might need to log in to TinaCMS with your GitHub account at this point
 
-<img width="2457" height="795" alt="image" src="https://github.com/user-attachments/assets/56b49bfe-72dd-4152-892b-b20aa03e33a5" />
+<img alt="image" src="https://github.com/user-attachments/assets/56b49bfe-72dd-4152-892b-b20aa03e33a5" />
 
 **Figure: TinaCloud Login with GitHub page**
 
@@ -35,7 +35,7 @@ Using the TinaCMS interface to edit rules is easy! Simply follow these steps:
 
 **Note:** The actual content of the rule is in the Body field.
 
-<img width="2835" height="722" alt="image" src="https://github.com/user-attachments/assets/61d80527-d97d-4750-a623-d7ec8529071d" />
+<img alt="image" src="https://github.com/user-attachments/assets/61d80527-d97d-4750-a623-d7ec8529071d" />
 
 **Figure: TinaCMS interface for a rule**
 
@@ -45,7 +45,7 @@ See [How-to-Add-an-Acknowledgment](https://github.com/SSWConsulting/SSW.Rules.Co
 
 6. Click 'Save' to save your changes to the rule. You might be asked to create a branch for your changes for approval before they are added to SSW Rules.
 
-<img width="2848" height="1357" alt="image" src="https://github.com/user-attachments/assets/8a137797-939f-402e-b6cc-a4a32d4ad9ff" />
+<img alt="image" src="https://github.com/user-attachments/assets/8a137797-939f-402e-b6cc-a4a32d4ad9ff" />
 
 **Figure: Create branch and save**
 
