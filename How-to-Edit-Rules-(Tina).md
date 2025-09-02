@@ -45,7 +45,7 @@ See [How-to-Add-an-Acknowledgment](https://github.com/SSWConsulting/SSW.Rules.Co
 
 6. Click 'Save' to save your changes to the rule. You might be asked to create a branch for your changes for approval before they are added to SSW Rules.
 
-<img width="2848" height="563" alt="image" src="https://github.com/user-attachments/assets/6ef92f11-f9c4-4d32-ab93-21403521fc58" />
+<img width="2848" height="1357" alt="image" src="https://github.com/user-attachments/assets/8a137797-939f-402e-b6cc-a4a32d4ad9ff" />
 
 **Figure: Create branch and save**
 
