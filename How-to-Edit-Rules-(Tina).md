@@ -21,7 +21,7 @@ Using the TinaCMS interface to edit rules is easy! Simply follow these steps:
 1. Navigate to the rule you want to edit on [SSW Rules](https://www.ssw.com.au/rules/).
 2. Click the pencil icon to open the TinaCMS editor.
 
-<img width="2459" height="275" alt="image" src="https://github.com/user-attachments/assets/b83983c7-cc3f-486a-af31-44d56d8d3ae2" />
+<img alt="image" src="https://github.com/user-attachments/assets/b83983c7-cc3f-486a-af31-44d56d8d3ae2" />
 
 **Figure: Click to edit**
 
