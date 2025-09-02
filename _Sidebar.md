@@ -46,6 +46,7 @@
 - **[How to Create Rules (Tina)](How-to-Create-Rules-(Tina))**
 - **[How to Edit Rules (Tina)](How-to-Edit-Rules-(Tina))**
 - **[How to Add an Image (Tina)](How-to-Add-an-Image-(Tina))**
+- **[How to Add and Edit Categories and Top Categories (Tina)](How-to-Add-and-Edit-Categories-and-Top-Categories-(Tina))**
 
 #### Misc.
 - **[Handling spam PRs](Handling-spam-Pull-Requests)**
