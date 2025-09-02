@@ -47,6 +47,7 @@
 - **[How to Edit Rules (Tina)](How-to-Edit-Rules-(Tina))**
 - **[How to Add an Image (Tina)](How-to-Add-an-Image-(Tina))**
 - **[How to Add and Edit Categories and Top Categories (Tina)](How-to-Add-and-Edit-Categories-and-Top-Categories-(Tina))**
+- **[Local Image Proxy Middleware](Local-Image-Proxy-Middleware)**
 
 #### Misc.
 - **[Handling spam PRs](Handling-spam-Pull-Requests)**
