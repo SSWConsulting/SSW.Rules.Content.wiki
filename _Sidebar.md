@@ -48,6 +48,7 @@
 - **[How to Add an Image (Tina)](How-to-Add-an-Image-(Tina))**
 - **[How to Add and Edit Categories and Top Categories (Tina)](How-to-Add-and-Edit-Categories-and-Top-Categories-(Tina))**
 - **[Local Image Proxy Middleware](Local-Image-Proxy-Middleware)**
+- **[How to Fix Build Failures (pnpm lock issues)](How-to-Fix-Build-Failures-(pnpm‐lock-issues))**
 
 #### Misc.
 - **[Handling spam PRs](Handling-spam-Pull-Requests)**
