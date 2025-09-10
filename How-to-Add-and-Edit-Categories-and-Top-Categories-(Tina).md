@@ -23,7 +23,7 @@
     - `type:` value must be set to 'category'
     - `title:` the title of the category, this will be display on the home page and the category page
     - `index:` A markdown list of URIs of the rules composing the category
-    - `uri:` same as the name of the file without the .md extension
+    - `uri:` same as the name of the file without the .mdx extension
       - [Use dashes in your URLs](https://www.ssw.com.au/rules/use-dashes-in-urls)
       - [Make short and readable URLs](https://www.ssw.com.au/rules/create-friendly-short-urls)
     - `guid:` a unique guid used to identify the category in the Cosmos DB
@@ -99,12 +99,12 @@ If you think SSW.Rules need a whole new category for one or more rule, follow th
 2. Decide on which Top Category your Category should belong to.
 3. Open the `categories/{top-category name}` (e.g. categories/Communication) folder.
 4. Click `Add file | Create new file`
-5. Name your file `{category name}.md` (e.g. 'rules-to-better-communication.md').
-6. In the your `{category name}.md` file, you need to add the following fields in the frontmatter
+5. Name your file `{category name}.mdx` (e.g. 'rules-to-better-communication.mdx').
+6. In the your `{category name}.mdx` file, you need to add the following fields in the frontmatter
     - `type:` value must be set to 'category'
     - `title:` the title of the category, this will be display on the home page and the category page
     - `index:` A markdown list of URIs of the rules composing the category
-    - `uri:` same as the name of the file without the .md extension
+    - `uri:` same as the name of the file without the .mdx extension
       - [Use dashes in your URLs](https://www.ssw.com.au/rules/use-dashes-in-urls)
       - [Make short and readable URLs](https://www.ssw.com.au/rules/create-friendly-short-urls)
     - `guid:` a unique guid used to identify the category in the Cosmos DB
@@ -112,7 +112,7 @@ If you think SSW.Rules need a whole new category for one or more rule, follow th
     - `experts:` An optional redirect to the SSW People page with a certain tag, e.g. https://www.ssw.com.au/people/?skill={{skill}}
     - `consulting:` An optional redirect to a consulting page, e.g. https://www.ssw.com.au/consulting/{{consulting-page}}
 7. You can also add a summary for the category after the frontmatter.
-8. **Important:** In the index.md file of the top category, add your category URI to the list of categories under `index:`
+8. **Important:** In the index.mdx file of the top category, add your category URI to the list of categories under `index:`
 
 Frontmatter and summary example:
 
@@ -138,7 +138,7 @@ This is a summary for the category
 ### Edit a category 
 If you need to edit a category, follow these steps:
 1. Go to your forked repository.
-2. Find the category you want to edit under `categories | {your category's top-category} | {your category}.md`
+2. Find the category you want to edit under `categories | {your category's top-category} | {your category}.mdx`
 2. Click on the pencil button.
 3. Make the changes you want.
 4. Merge your changes, see **[Merging Your Fork](Merging-Your-Fork)**
@@ -160,8 +160,9 @@ If you think rules could have a new top-category, follow these steps:
 1. Go to your forked repository
 2. Open the `categories` folder
 2. Click `Add file | Create new file`
-3. Name your file `{top-category name}/index.md` (e.g, 'software-development/index.md')
-4. Edit the `index.md file`, and add the following fields in the frontmatter
+3. Name your file `{top-category name}/index.mdx` (e.g, 'software-development/index.mdx')
+4. Edit the `index.mdx file`, and add the following fields in the frontmatter
+    - `_template:` value must be set to `top-category`
     - `type:` value must be set to `top-category`
     - `title:` the title of the top-category, this will be display on the home page (e.g Software Development)
     - `uri:` the URI for the new category (e.g. software-development)
@@ -171,23 +172,19 @@ If you think rules could have a new top-category, follow these steps:
 
 ```markdown
 ---
+_template: top_category
 type: top-category
-title: Software Development
-uri: software-development
+title: Client Engagement
+uri: client-engagement
 index:
-- rules-to-better-net-projects
-- rules-to-better-architecture-and-code-review
-- rules-to-better-azure
-- rules-to-better-devops
-- rules-to-better-mvc
-- rules-to-better-bots
-- rules-to-better-clean-architecture
-- rules-to-better-bug-management-and-feedback
-- rules-to-better-user-acceptance-tests-uat-for-bug-management
-- rules-to-better-crm-for-developers
-- rules-to-better-power-platform
-- rules-to-better-sharepoint-for-developers
-- rules-to-better-code-commenting
+  - category: categories/client-engagement/rules-to-better-specification-reviews.mdx
+  - category: categories/client-engagement/rules-to-better-proposals.mdx
+  - category: categories/client-engagement/rules-to-better-sales.mdx
+  - category: categories/client-engagement/rules-to-better-account-management.mdx
+  - category: categories/client-engagement/rules-to-better-software-consultants-dealing-with-clients.mdx
+  - category: categories/client-engagement/rules-to-better-software-consultants-working-in-a-team.mdx
+  - category: categories/client-engagement/rules-to-better-software-consultants-happy-clients.mdx
+  - category: categories/client-engagement/rules-to-better-tenders.mdx
 ---
 ```
 **Figure: Frontmatter example for a top-category**
@@ -198,7 +195,7 @@ To edit a top-category, follow these steps:
 
 1. Go to your forked repository
 2. Open the folder `categories | {top-category name}`
-3. Open the `index.md` file
+3. Open the `index.mdx` file
 4. Click on the pencil to edit
 5. Make the changes you want
 6. Merge your changes, see **[Merging Your Fork](Merging-Your-Fork)**
