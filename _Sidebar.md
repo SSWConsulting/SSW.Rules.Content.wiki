@@ -42,12 +42,13 @@
 - **[Validate Markdown](GitHub-Action---Validate-Markdown)**
 
 #### Tina Migration
-- **[How to Recreate the Tina Main Branch](How-to-Recreate-the-tina-main-Branch-(If-Deleted))**
-- **[How to Create Rules (Tina)](How-to-Create-Rules-(Tina))**
-- **[How to Edit Rules (Tina)](How-to-Edit-Rules-(Tina))**
-- **[How to Add an Image (Tina)](How-to-Add-an-Image-(Tina))**
-- **[How to Add and Edit Categories and Top Categories (Tina)](How-to-Add-and-Edit-Categories-and-Top-Categories-(Tina))**
+- **[How to Create Rules](How-to-Create-Rules-(Tina))**
+- **[How to Edit Rules](How-to-Edit-Rules-(Tina))**
+- **[How to Rename Rules](How-to-Rename-Rules-(Tina))**
+- **[How to Add an Image](How-to-Add-an-Image-(Tina))**
+- **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories-(Tina))**
 - **[Local Image Proxy Middleware](Local-Image-Proxy-Middleware)**
+- **[How to Recreate the Tina Main Branch](How-to-Recreate-the-tina-main-Branch-(If-Deleted))**
 - **[How to Fix Build Failures (pnpm lock issues)](How-to-Fix-Build-Failures-(pnpm‐lock-issues))**
 
 #### Misc.
