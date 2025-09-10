@@ -5,7 +5,8 @@
 1. Go to [SSW Rules](https://www.ssw.com.au/rules/)
 2. Click the 'New Rule' button.
 
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NewRuleButton.jpg)
+<img alt="image" src="https://github.com/user-attachments/assets/94075d77-2d97-4d4d-9f9c-ee0d93f34e91" />
+
 **Figure: New Rule button.**
 
 3. Open the Category collection, you will see a list of top_categories
@@ -20,9 +21,8 @@
 
 
 6. Fill out the form with these fields:
-    - `type:` value must be set to 'category'
     - `title:` the title of the category, this will be display on the home page and the category page
-    - `index:` A markdown list of URIs of the rules composing the category
+    - `rules (index):` A list of URIs of the rules composing the category
     - `uri:` same as the name of the file without the .mdx extension
       - [Use dashes in your URLs](https://www.ssw.com.au/rules/use-dashes-in-urls)
       - [Make short and readable URLs](https://www.ssw.com.au/rules/create-friendly-short-urls)
@@ -30,6 +30,7 @@
       - You can use [guidgen.com/](https://www.guidgen.com/) to get a guid
     - `experts:` An optional redirect to the SSW People page with a certain tag, e.g. https://www.ssw.com.au/people/?skill={{skill}}
     - `consulting:` An optional redirect to a consulting page, e.g. https://www.ssw.com.au/consulting/{{consulting-page}}
+    - `redirects:` You can add old URI's here so if someone navigates to the old URL, it will redirect them to the new one
 
 7. Click Save when you’re done
 
