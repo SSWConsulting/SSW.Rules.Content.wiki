@@ -90,7 +90,5 @@ If you haven't touched your Fork in a while, it might be quite far behind the SS
 **Figure: Message indicating out of date fork.**
 
 
-**Figure: A rule using markdown**
-
 ### Next Step
 See **[How to Rename Rules](How-to-Rename-Rules)**
