@@ -71,7 +71,7 @@ Now you have your forked repository, follow these steps:
 
 3. Click on the pencil button to edit the file.
 
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/EditRule.png)
+<img alt="image" src="https://github.com/user-attachments/assets/6017969a-8d8e-464a-b872-86fd83307a92" />
 **Figure: Click edit a rule**
 
 4. Once you are happy with your changes, scroll to the bottom of the page to the commit box. Add a useful commit message and description, and make sure you are committing directly to the main branch of your forked repository.
