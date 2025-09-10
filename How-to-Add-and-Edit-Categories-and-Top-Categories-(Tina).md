@@ -119,16 +119,16 @@ Frontmatter and summary example:
 
 ```markdown
 ---
+_template: category
 type: category
 title: Rules to Better Communication
 guid: 471816bf-f0df-4835-bf4d-66a90f6f1adc
 uri: rules-to-better-communication
-experts: https://www.ssw.com.au/people/?skill=Scrum
-consulting: https://www.ssw.com.au/consulting/scrum
 index:
-- the-best-chat-tools-for-your-employees
-- options-for-remote-meetings
-- always-call-first-before-emailing
+  - rule: public/uploads/rules/follow-up-effectively/rule.mdx
+  - rule: public/uploads/rules/keep-tasks-handy-for-calls/rule.mdx
+  - rule: public/uploads/rules/tool-for-facilitating-real-time-collaboration/rule.mdx
+  - rule: public/uploads/rules/collaborate-across-timezones/rule.mdx
 ---
 This is a summary for the category
 ```
