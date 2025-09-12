@@ -2,7 +2,36 @@
 
 ## Using TinaCMS
 
-**TODO**
+1. Go to [SSW Rules](https://www.ssw.com.au/rules/)
+2. Click the 'New Rule' button.
+
+<img alt="image" src="https://github.com/user-attachments/assets/94075d77-2d97-4d4d-9f9c-ee0d93f34e91" />
+
+**Figure: New Rule button.**
+
+3. Open the Rules collection and select Add File
+
+<img alt="image" src="https://github.com/user-attachments/assets/0fa8d5a7-a807-42ae-b35c-0b3de9e55b15" />
+
+
+4. Fill out the form, then click Save to apply your changes
+
+**Note:** In the body’s rich-text editor, you can click Embed to add specific items (Introduction, Email, Image, YouTube, etc.)
+<img alt="image" src="https://github.com/user-attachments/assets/a568343a-e589-4f80-811e-083029acdb9b" />
+
+
+5. Link the rule to at least one category: Open the Categories collection | edit the relevant category file | click Add under Rules | click Rule is not selected to choose the rule
+
+<img alt="image" src="https://github.com/user-attachments/assets/b8d5db43-8a57-4420-8666-fa8b45e011cf" />
+
+**Figure:** Add a new rule to the *Rules* index list
+
+6. In the pop-up window, select your newly created rule
+
+<img alt="image" src="https://github.com/user-attachments/assets/e653ce28-c3a8-4d50-90bf-b668653bdb52" />
+
+**Figure:** Use the search to quickly find the rule you want to add
+
 
 
 ## Manual creation in GitHub
