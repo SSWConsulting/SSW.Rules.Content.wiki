@@ -24,22 +24,28 @@ If the tina/main branch has been deleted, follow these steps to create a new one
    > 💡 Place your original Markdown files directly into the root-level `categories/` or `rules/` folders.  
    > Do **not** convert or rename anything yet — the scripts will handle this for you.
 
+3. **Update Main Category Frontmatter**  
+   - In the terminal, run the following script:  
+     ```bash
+     python scripts/tina-migration/modify-main-category-frontmatter.py
+     ```  
+   - This script updates the frontmatter of the main category file (top categories order on the home page).
 
-3. **Update Top Categories Frontmatter**  
+4. **Update Top Categories Frontmatter**  
    - In the terminal, run the following script:  
      ```bash
      python scripts/tina-migration/modify-top-categories-frontmatter.py
      ```  
    - This script updates the frontmatter for all top-level category files.
 
-4. **Update Sub-Categories Frontmatter**  
+5. **Update Sub-Categories Frontmatter**  
    - Run the following script:  
      ```bash
      python scripts/tina-migration/modify-sub-categories-frontmatter.py
      ```  
    - This updates the frontmatter for all sub-category files.
 
-5. **Convert Rule Files to MDX**  
+6. **Convert Rule Files to MDX**  
    - Run the following script:  
      ```bash
      python scripts/tina-migration/convert-rule-md-to-mdx.py
@@ -47,17 +53,17 @@ If the tina/main branch has been deleted, follow these steps to create a new one
    - This converts all rule files from `.md` format to `.mdx`.
 
 
-6. **Fix `<br>` Tags in Rule Tables**  
+7. **Fix `<br>` Tags in Rule Tables**  
 Some rule tables have `<br>` or `<br />` tags, which break MDX rendering in Tina. TinaCMS doesn’t support multiline table cells yet (see [Tina Docs](https://tina.io/docs/reference/types/rich-text#line-breaks)). Therefore, as per the discussion in [1839](https://github.com/SSWConsulting/SSW.Rules/issues/1839) and [#1856](https://github.com/SSWConsulting/SSW.Rules/issues/1856), we’re currently just replacing those line break tags with semicolons (`;`) manually.
 
 
-7. **Move the `/rules` Folder to `/public/uploads`**  
+8. **Move the `/rules` Folder to `/public/uploads`**  
    - This ensures the static content is available for Tina to access properly.  
    - You can move the folder using the following command:  
      ```bash
      mv rules public/uploads/
      ```
-8. **Generate `rule-to-categories.json` and `category-uri-title-map.json`**  
+9. **Generate `rule-to-categories.json` and `category-uri-title-map.json`**  
    - These files are needed for Tina to correctly map rules to categories and resolve category titles.  
    - Run the following script to generate them:  
      ```bash
