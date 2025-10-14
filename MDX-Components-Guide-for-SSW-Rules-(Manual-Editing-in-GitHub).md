@@ -1,5 +1,3 @@
-# SSW Rules - MDX Components (for manual GitHub edits)
-
 ## Component index
 
 - [introEmbed](#introembed)
@@ -23,9 +21,9 @@ Use this for the **first section** of a rule - the short paragraph at the top th
 ```mdx
 <introEmbed
   body={<>
-    SSW Rules are **technical documentation** that help teams build better software.
+    The best way to get up and running with ChatGPT is by using a cheat sheet. Check out our [ChatGPT Cheat Sheet](/chatgpt-cheat-sheet).
 
-    This is an **example rule + Markdown cheatsheet** to show how to format a rule.
+    In ChatGPT prompt engineering, various elements play a critical role in shaping the user's prompt and obtaining the desired output. These elements are role, result, intent, context, and constraint.
   </>}
 />
 ```
@@ -108,7 +106,7 @@ Use this to add a **caption or label** under an image or box.
 ```mdx
 <figureEmbed figureEmbed={{
   preset: "goodExample",
-  figure: "Figure: Good example",
+  figure: "Figure: Good example - A GPT directory on the SSW intranet home page",
   shouldDisplay: true
 }}/>
 ```
