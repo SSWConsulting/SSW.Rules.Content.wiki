@@ -4,7 +4,7 @@
 - [asideEmbed](#asideembed)
 - [imageEmbed](#imageembed)
 - [figureEmbed](#figureembed)
-- [youtubeEmbd](#youtubeembed)
+- [youtubeEmbed](#youtubeembed)
 - [emailEmbed](#emailembed)
 
 > **Note:** Headings, lists, tables and code blocks are still written in normal Markdown.
@@ -13,7 +13,7 @@
 
 ---
 
-## `<introEmbed />`
+## introEmbed
 
 Use this for the **first section** of a rule - the short paragraph at the top that introduces the topic.
 
@@ -34,7 +34,7 @@ Use this for the **first section** of a rule - the short paragraph at the top th
 
 ---
 
-## `<asideEmbed />`
+## asideEmbed
 
 Use this to show a **box** for tips, notes, or examples.
 
@@ -71,7 +71,7 @@ Use this to show a **box** for tips, notes, or examples.
 
 ---
 
-## `<imageEmbed />`
+## imageEmbed
 
 Use this to add **images with captions** and control the size.
 
@@ -98,7 +98,7 @@ Use this to add **images with captions** and control the size.
 
 ---
 
-## `<figureEmbed />`
+## figureEmbed
 
 Use this to add a **caption or label** under an image or box.
 
@@ -123,7 +123,7 @@ Use this to add a **caption or label** under an image or box.
 
 ---
 
-## `<youtubeEmbed />`
+## youtubeEmbed
 
 Use this to embed a **Youtube video**.
 
@@ -141,7 +141,7 @@ Use this to embed a **Youtube video**.
 
 ---
 
-## `<emailEmbed />`
+## emailEmbed
 
 Use this when you want to show a **formatted example email template**.
 
