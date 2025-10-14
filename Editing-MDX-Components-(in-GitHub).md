@@ -1,5 +1,5 @@
 > **Note:** We encourage using TinaCMS to make content changes so you can take advantage of live preview and branch/PR management.  
-> See the wiki [how to edit rules in TinaCMS](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/How-to-Edit-Rules-(Tina)).  
+> See the wiki [how to edit rules in TinaCMS](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/How-to-Edit-Rules-(Tina)#how-to-edit-rules-using-tinacms).  
 >  
 > If you notice any issues when editing in TinaCMS, feel free to YakShaver it 🐂
 
