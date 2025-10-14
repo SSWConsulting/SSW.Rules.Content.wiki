@@ -50,6 +50,7 @@
 - **[Local Image Proxy Middleware](Local-Image-Proxy-Middleware)**
 - **[How to Recreate the Tina Main Branch](How-to-Recreate-the-tina-main-Branch-(If-Deleted))**
 - **[How to Fix Build Failures (pnpm lock issues)](How-to-Fix-Build-Failures-(pnpm‐lock-issues))**
+- **[Editing MDX Components (in GitHub)](Editing-MDX-Components-(in-GitHub))**
 
 #### Misc.
 - **[Handling spam PRs](Handling-spam-Pull-Requests)**
