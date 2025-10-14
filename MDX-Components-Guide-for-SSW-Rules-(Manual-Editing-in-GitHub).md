@@ -1,0 +1,163 @@
+# SSW Rules - MDX Components (for manual GitHub edits)
+
+## Component index
+
+- [introEmbed](#introembed)
+- [asideEmbed](#asideembed)
+- [imageEmbed](#imageembed)
+- [figureEmbed](#figureembed)
+- [youtubeEmbd](#youtubeembed)
+- [emailEmbed](#emailembed)
+
+> **Note:** Headings, lists, tables and code blocks are still written in normal Markdown.
+
+💡 *Tip:* The content inside `body={<></>}` supports Markdown - you can make text **bold**, _italic_, add lists, or links.
+
+---
+
+## `<introEmbed />`
+
+Use this for the **first section** of a rule - the short paragraph at the top that introduces the topic.
+
+**Example:**
+```mdx
+<introEmbed
+  body={<>
+    SSW Rules are **technical documentation** that help teams build better software.
+
+    This is an **example rule + Markdown cheatsheet** to show how to format a rule.
+  </>}
+/>
+```
+
+**Screenshot**  
+<img alt="image" src="https://github.com/user-attachments/assets/a76b8505-45d6-47f4-96e4-c173a6aa0b2b" />
+Figure: The content of <introEmbed /> appears as the 'Show blurb' on the category page
+
+---
+
+## `<asideEmbed />`
+
+Use this to show a **box** for tips, notes, or examples.
+
+**Available box types (variant):**
+- `greybox` - general information
+- `highlight` - yellow highlight box
+- `info` - informational tip with icon
+- `todo` - red "todo" box
+- `china` - box with a China flag icon
+- `codeauditor` - used for CodeAuditor promotion
+
+**Example:**
+```mdx
+<asideEmbed
+  variant="info"
+  body={<>
+    Do **not** use Heading 1 (`<h1>`) in the content. The page title already uses it.
+  </>}
+  figureEmbed={{ preset: "default", figure: "Info box", shouldDisplay: false }}
+/>
+```
+
+**Screenshot**  
+<img alt="image" src="https://github.com/user-attachments/assets/4ec23399-638f-40d5-994c-05150ad0fe96" />
+
+
+💡 *Tip:* Change `variant="info"` to `highlight`, `todo`, etc. to change the box type.
+
+---
+
+## `<imageEmbed />`
+
+Use this to add **images with captions** and control the size.
+
+**Options:**
+- `size` can be `small`, `medium`, or `large`
+- `showBorder` can be `true` or `false`
+
+**Example:**
+```mdx
+<imageEmbed
+  alt="Team working together"
+  size="large"
+  showBorder={false}
+  figureEmbed={{ preset: "default", figure: "Figure: Example caption", shouldDisplay: true }}
+  src="/uploads/rules/rule/example.jpg"
+/>
+```
+
+**Screenshot**  
+<img alt="image" src="https://github.com/user-attachments/assets/96a361fc-ddf3-4245-b03e-50eac898f5e4" />
+
+
+💡 *Tip:* When using an internal image, the path should follow this format: /uploads/rules/{rule-folder}/{image-name}
+
+---
+
+## `<figureEmbed />`
+
+Use this to add a **caption or label** under an image or box.
+
+**Caption styles:**
+- `default` - normal caption  
+- `badExample` - ❌ bad example  
+- `okExample` - 😐 okay example  
+- `goodExample` - ✅ good example  
+
+**Example:**
+```mdx
+<figureEmbed figureEmbed={{
+  preset: "goodExample",
+  figure: "Figure: Good example",
+  shouldDisplay: true
+}}/>
+```
+
+**Screenshot**  
+<img alt="image" src="https://github.com/user-attachments/assets/a2162554-62a0-4499-b622-a1349533a03b" />
+
+
+---
+
+## `<youtubeEmbed />`
+
+Use this to embed a **Youtube video**.
+
+**Example:**
+```mdx
+<youtubeEmbed
+  url="https://www.youtube.com/embed/0ugMkda9IBw"
+  description={"Video: Top 5 Reasons Why ASP.NET MVC is Great (3 min)"}
+/>
+```
+
+**Screenshot**  
+<img alt="image" src="https://github.com/user-attachments/assets/6b9b80a4-4558-4120-ad1d-9f43f5562827" />
+
+
+---
+
+## `<emailEmbed />`
+
+Use this when you want to show a **formatted example email template**.
+
+**Example:**
+```mdx
+<emailEmbed
+  from="Adam Cogan"
+  to="XXX"
+  cc="YYY"
+  bcc="ZZZ"
+  subject="{{EMAIL SUBJECT}}"
+  body={<>
+    ## Hi XXX,
+
+    This is an example email body that shows how to format emails in rules.
+  </>}
+  figureEmbed={{ preset: "goodExample", figure: "Good example - Nice email template", shouldDisplay: true }}
+/>
+```
+
+**Screenshot**  
+<img alt="image" src="https://github.com/user-attachments/assets/53bccffa-d744-433a-baa0-64ff47cf4e29" />
+
