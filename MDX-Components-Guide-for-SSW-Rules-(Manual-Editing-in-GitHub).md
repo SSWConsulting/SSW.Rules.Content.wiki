@@ -30,7 +30,7 @@ Use this for the **first section** of a rule - the short paragraph at the top th
 
 **Screenshot**  
 <img alt="image" src="https://github.com/user-attachments/assets/a76b8505-45d6-47f4-96e4-c173a6aa0b2b" />
-Figure: The content of <introEmbed /> appears as the 'Show blurb' on the category page
+**Figure: The content of <introEmbed /> appears as the 'Show blurb' on the category page**
 
 ---
 
@@ -49,19 +49,25 @@ Use this to show a **box** for tips, notes, or examples.
 **Example:**
 ```mdx
 <asideEmbed
-  variant="info"
+  variant="greybox"
   body={<>
-    Do **not** use Heading 1 (`<h1>`) in the content. The page title already uses it.
+    Hi Bob,
+
+    Cleaning my inbox...
+    Checked and this task was already done a few months ago
   </>}
-  figureEmbed={{ preset: "default", figure: "Info box", shouldDisplay: false }}
+  figureEmbed={{
+    preset: "goodExample",
+    figure: "Good example - Informing a task was already done",
+    shouldDisplay: true
+  }}
 />
 ```
 
 **Screenshot**  
-<img alt="image" src="https://github.com/user-attachments/assets/4ec23399-638f-40d5-994c-05150ad0fe96" />
+<img alt="image" src="https://github.com/user-attachments/assets/ee838617-e422-4732-8f47-b8a806ba117c" />
 
-
-💡 *Tip:* Change `variant="info"` to `highlight`, `todo`, etc. to change the box type.
+💡 *Tip:* Change `variant="greybox"` to `highlight`, `info`, etc. to change the box type.
 
 ---
 
@@ -125,7 +131,7 @@ Use this to embed a **Youtube video**.
 ```mdx
 <youtubeEmbed
   url="https://www.youtube.com/embed/0ugMkda9IBw"
-  description={"Video: Top 5 Reasons Why ASP.NET MVC is Great (3 min)"}
+  description={"Video: This Will Make You Better than 99% ChatGPT Users (6 min)"}
 />
 ```
 
