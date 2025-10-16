@@ -51,6 +51,8 @@ Use this to show a **box** for tips, notes, or examples.
 - `todo` - red "todo" box
 - `china` - box with a China flag icon
 - `codeauditor` - used for CodeAuditor promotion
+- `warning` - use with caution
+- `tips` - helpful hint or best practice
 
 **Example:**
 ```mdx
