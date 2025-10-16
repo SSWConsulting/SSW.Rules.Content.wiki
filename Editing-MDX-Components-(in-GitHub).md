@@ -36,7 +36,7 @@ Use this for the **first section** of a rule - the short paragraph at the top th
 
 **Screenshot**  
 <img alt="image" src="https://github.com/user-attachments/assets/a76b8505-45d6-47f4-96e4-c173a6aa0b2b" />
-**Figure: The content of <introEmbed /> appears as the 'Show blurb' on the category page**
+**Figure: The content of `<introEmbed />` appears as the 'Show blurb' on the category page**
 
 ---
 
