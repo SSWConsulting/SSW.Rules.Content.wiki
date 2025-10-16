@@ -15,7 +15,7 @@
 
 > **Note:** Headings, lists, tables and code blocks are still written in normal Markdown.
 
-💡 *Tip:* The content inside `body={<></>}` supports Markdown - you can make text **bold**, _italic_, add lists, or links.
+💡 **Tip:** The content inside `body={<></>}` supports Markdown - you can make text **bold**, _italic_, add lists, or links.
 
 ---
 
@@ -100,7 +100,7 @@ Use this to add **images with captions** and control the size.
 <img alt="image" src="https://github.com/user-attachments/assets/96a361fc-ddf3-4245-b03e-50eac898f5e4" />
 
 
-💡 *Tip:* When using an internal image, the path should follow this format: /uploads/rules/{rule-folder}/{image-name}
+💡 **Tip:** When using an internal image, the path should follow this format: /uploads/rules/{rule-folder}/{image-name}
 
 ---
 
@@ -170,4 +170,3 @@ Use this when you want to show a **formatted example email template**.
 
 **Screenshot**  
 <img alt="image" src="https://github.com/user-attachments/assets/53bccffa-d744-433a-baa0-64ff47cf4e29" />
-
