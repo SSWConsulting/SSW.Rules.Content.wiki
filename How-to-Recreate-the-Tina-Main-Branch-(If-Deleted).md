@@ -69,4 +69,16 @@ Some rule tables have `<br>` or `<br />` tags, which break MDX rendering in Tina
      ```bash
      python scripts/tina-migration/build-rule-category-map.py
      ```
+10. **Migrate Rule History**  
+   - Run the following script:  
+     ```bash
+     python scripts/tina-migration/migrate-history.py
+     ```  
+   - This migrates the history data stored in `history.json` into each rule's frontmatter
+11. **Update Related Rules**  
+   - Run the following script:  
+     ```bash
+     python scripts/tina-migration/fix-related-slugs.py
+     ```  
+   - This updates the related rule paths in each rule's frontmatter
 
