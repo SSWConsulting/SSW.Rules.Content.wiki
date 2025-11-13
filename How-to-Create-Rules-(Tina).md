@@ -41,10 +41,9 @@
 
 7. Click "Save" again. Your changes will be committed automatically to your branch and your pull request
 
-8. Go to [Rules.Content](https://github.com/SSWConsulting/SSW.Rules.Content) | Select Pull requests | Find the pull request that Tina created for you
+8. Navigate to [**SSW.Rules.Content | Pull Requests**](https://github.com/SSWConsulting/SSW.Rules.Content/pulls) and open your pull request. Add a title and fill out the description fields
+(As per [Do you know how to write a good pull request?](https://www.ssw.com.au/rules/write-a-good-pull-request/))
 
-<img alt="image" src="https://github.com/user-attachments/assets/f6215aa4-6f78-4412-ae3a-1dec2e496f43" />
-
-9. The pull request will be in Draft state. Review the changes and update the description. Once everything looks good, scroll down and click Ready for review to submit your PR for approval 😉
+9. Once everything looks good, scroll down and click "Ready for review" 😉
 
 <img alt="image" src="https://github.com/user-attachments/assets/921e858f-9d3d-41f7-aeb3-d4447c812835" />
