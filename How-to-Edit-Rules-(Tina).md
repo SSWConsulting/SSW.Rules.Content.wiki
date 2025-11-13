@@ -18,20 +18,14 @@ Better again is using the newly added Netlify CMS interface to edit rules withou
 
 Using the TinaCMS interface to edit rules is easy! Simply follow these steps:
 
-1. Navigate to the rule you want to edit on [SSW Rules](https://www.ssw.com.au/rules/).
+1. Navigate to the rule you want to edit on [SSW Rules Beta](https://www.ssw.com.au/rules-beta/).
 2. Click the pencil icon to open the TinaCMS editor.
 
-<img alt="image" src="https://github.com/user-attachments/assets/b83983c7-cc3f-486a-af31-44d56d8d3ae2" />
+<img alt="image" src="https://github.com/user-attachments/assets/12416c39-00bf-41ea-9c95-b69b349d8b98" />
 
 **Figure: Click to edit**
 
-3. You might need to log in to TinaCMS with your GitHub account at this point
-
-<img alt="image" src="https://github.com/user-attachments/assets/56b49bfe-72dd-4152-892b-b20aa03e33a5" />
-
-**Figure: TinaCloud Login with GitHub page**
-
-4. Use the editor in the left column to edit the details of the rule. You can preview your changes in the right column as you make them.
+3. Use the editor in the left column to edit the details of the rule. You can preview your changes in the right column as you make them.
 
 **Note:** The actual content of the rule is in the Body field.
 
@@ -43,52 +37,16 @@ Using the TinaCMS interface to edit rules is easy! Simply follow these steps:
 
 See [How-to-Add-an-Acknowledgment](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/How-to-Add-an-Acknowledgment).
 
-6. Click 'Save' to save your changes to the rule. You might be asked to create a branch for your changes for approval before they are added to SSW Rules.
+6. Click 'Save' to save your changes to the rule. You will be asked to create a branch for your changes for approval before they are added to SSW Rules.
 
 <img alt="image" src="https://github.com/user-attachments/assets/8a137797-939f-402e-b6cc-a4a32d4ad9ff" />
 
 **Figure: Create branch and save**
 
-7. Navigate to [**SSW.Rules.Content | Pull Requests**](https://github.com/SSWConsulting/SSW.Rules.Content/pulls) and open your pull request. Add a title and fill out the description fields.
+7. Navigate to [**SSW.Rules.Content | Pull Requests**](https://github.com/SSWConsulting/SSW.Rules.Content/pulls) and open your pull request. Add a title and fill out the description fields
 (As per [Do you know how to write a good pull request?](https://www.ssw.com.au/rules/write-a-good-pull-request/))
 
+8. Once everything looks good, scroll down and click "Ready for review"
 
-## How to Edit Rules: Using GitHub Forks
+<img alt="image" src="https://github.com/user-attachments/assets/921e858f-9d3d-41f7-aeb3-d4447c812835" />
 
-We use forks to edit rules because they don't require write permissions to the SSW.Rules.Content repository, which many people don't have!
-
-To get started, do you have a fork of the SSW.Rules.Content repository? If not, follow the steps in this wiki page: **[Creating your Fork (One time setup)](Creating-your-Fork-(One-time-setup))**
-
-Now you have your forked repository, follow these steps:
-
-1. Go to your forked repository: {User}/SSW.Rules.Content.
-2. Navigate to a file you want to change. You can use the `Go to file` button to search for a rule.
-
-**Note:** Alternatively, use the 'Edit in GitHub' button on a rule or category in the SSW Rules website to open it in GitHub.
-
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/GoToFile.png)
-**Figure: Search for your file by clicking Go to file**
-
-3. Click on the pencil button to edit the file.
-
-<img alt="image" src="https://github.com/user-attachments/assets/6017969a-8d8e-464a-b872-86fd83307a92" />
-
-**Figure: Click edit a rule**
-
-4. Once you are happy with your changes, scroll to the bottom of the page to the commit box. Add a useful commit message and description, and make sure you are committing directly to the main branch of your forked repository.
-
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/CommitChanges.png)
-**Figure: Commit your changes**
-
-5. Merge your changes, by following **[Merging Your Fork](Merging-Your-Fork)**
-
-## Updating your Fork
-
-If you haven't touched your Fork in a while, it might be quite far behind the SSW.Rules.Content repository. You can tell if it is behind by looking at the message on your fork, as shown below. Follow the steps here to update your fork: **[Updating your fork](Updating-your-fork)**
-
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/OutOfDateFork.png)
-**Figure: Message indicating out of date fork.**
-
-
-### Next Step
-See **[How to Rename Rules](How-to-Rename-Rules)**
