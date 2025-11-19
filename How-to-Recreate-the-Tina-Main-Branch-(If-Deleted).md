@@ -45,7 +45,14 @@ If the tina/main branch has been deleted, follow these steps to create a new one
      ```  
    - This updates the frontmatter for all sub-category files.
 
-6. **Convert Rule Files to MDX**  
+6. **Move the `/rules` Folder to `/public/uploads`**  
+   - This ensures that the static content is accessible to Tina  
+   - The script below will preserve all git history after the move
+     ```bash
+     bash ./scripts/tina-migration/rename-md-to-mdx.sh
+     ```
+
+7. **Convert Rule Files to MDX**  
    - Run the following script:  
      ```bash
      python scripts/tina-migration/convert-rule-md-to-mdx.py
@@ -53,16 +60,10 @@ If the tina/main branch has been deleted, follow these steps to create a new one
    - This converts all rule files from `.md` format to `.mdx`.
 
 
-7. **Fix `<br>` Tags in Rule Tables**  
+8. **Fix `<br>` Tags in Rule Tables**  
 Some rule tables have `<br>` or `<br />` tags, which break MDX rendering in Tina. TinaCMS doesn’t support multiline table cells yet (see [Tina Docs](https://tina.io/docs/reference/types/rich-text#line-breaks)). Therefore, as per the discussion in [1839](https://github.com/SSWConsulting/SSW.Rules/issues/1839) and [#1856](https://github.com/SSWConsulting/SSW.Rules/issues/1856), we’re currently just replacing those line break tags with semicolons (`;`) manually.
 
 
-8. **Move the `/rules` Folder to `/public/uploads`**  
-   - This ensures the static content is available for Tina to access properly.  
-   - You can move the folder using the following command:  
-     ```bash
-     mv rules public/uploads/
-     ```
 9. **Generate `rule-to-categories.json` and `category-uri-title-map.json`**  
    - These files are needed for Tina to correctly map rules to categories and resolve category titles.  
    - Run the following script to generate them:  
