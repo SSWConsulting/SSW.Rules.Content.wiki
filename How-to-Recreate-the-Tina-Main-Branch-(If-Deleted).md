@@ -24,33 +24,35 @@ If the tina/main branch has been deleted, follow these steps to create a new one
    > 💡 Place your original Markdown files directly into the root-level `categories/` or `rules/` folders.  
    > Do **not** convert or rename anything yet — the scripts will handle this for you.
 
-3. **Update Main Category Frontmatter**  
+3. **Rename Markdown (.md) files to MDX (.mdx)**  
+   - The script below will rename all category and rule files from `.md` to `.mdx`
+   - It will also move the `/rules` folder to `/public/uploads`, which ensures that the static content is accessible to Tina
+   - All Git history will be preserved after the renaming
+     ```bash
+     bash ./scripts/tina-migration/rename-md-to-mdx.sh
+     ```
+
+4. **Update Main Category Frontmatter**  
    - In the terminal, run the following script:  
      ```bash
      python scripts/tina-migration/modify-main-category-frontmatter.py
      ```  
    - This script updates the frontmatter of the main category file (top categories order on the home page).
 
-4. **Update Top Categories Frontmatter**  
+5. **Update Top Categories Frontmatter**  
    - In the terminal, run the following script:  
      ```bash
      python scripts/tina-migration/modify-top-categories-frontmatter.py
      ```  
    - This script updates the frontmatter for all top-level category files.
 
-5. **Update Sub-Categories Frontmatter**  
+6. **Update Sub-Categories Frontmatter**  
    - Run the following script:  
      ```bash
      python scripts/tina-migration/modify-sub-categories-frontmatter.py
      ```  
    - This updates the frontmatter for all sub-category files.
 
-6. **Move the `/rules` Folder to `/public/uploads`**  
-   - This ensures that the static content is accessible to Tina  
-   - The script below will preserve all git history after the move
-     ```bash
-     bash ./scripts/tina-migration/rename-md-to-mdx.sh
-     ```
 
 7. **Convert Rule Files to MDX**  
    - Run the following script:  
