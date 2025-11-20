@@ -14,12 +14,11 @@
 <img alt="image" src="https://github.com/user-attachments/assets/0fa8d5a7-a807-42ae-b35c-0b3de9e55b15" />
 
 
-4. Fill out the form
+4. Fill out the Title and URI fields
 
-**Note:** You will need to create/save the rule first, and then assign it to a category
+<img alt="image" src="https://github.com/user-attachments/assets/547c8bf6-fca2-4d5a-b3b2-34a8558082b8" />
 
-**Note:** In the body’s rich-text editor, you can click Embed to add specific items (Introduction, Email, Image, YouTube, etc.)
-<img alt="image" src="https://github.com/user-attachments/assets/a568343a-e589-4f80-811e-083029acdb9b" />
+
 
 5. Click Save. You will then be guided to create a new branch for your changes
 
@@ -29,21 +28,16 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/f0a68f0f-d80e-46a6-a4f2-80949d9ac700" />
 
-7. Once it is finished, don’t forget to link the new rule to at least one category: Open the Rule collection | Find the rule you just created | Click to Edit | Find the Categories field | Click Add | Click Unselected Category | Choose the category you want to assign
+7. Once the process is finished, edit the rest of your rule. Go to the Rules collection and find your new rule at the top of the list. Open it to edit, and make sure to link it to at least one category.
 
-<img alt="image" src="https://github.com/user-attachments/assets/0c9d85d1-8801-4b64-9e68-7566fc0d4fe9" />
+**Note:** In the body’s rich-text editor, you can click Embed to add specific items (Introduction, Email, Image, YouTube, etc.)
+<img alt="image" src="https://github.com/user-attachments/assets/a568343a-e589-4f80-811e-083029acdb9b" />
 
-**Figure: Your newly created rule should appear at the top of the list**
+8. Click "Save" again. Your changes will be committed automatically to your branch and your pull request
 
-<img alt="image" src="https://github.com/user-attachments/assets/1e3b33fa-4238-43e7-8f7d-3e65e944d971" />
-
-**Figure: Use the search to quickly find the category you want to add**
-
-7. Click "Save" again. Your changes will be committed automatically to your branch and your pull request
-
-8. Navigate to [**SSW.Rules.Content | Pull Requests**](https://github.com/SSWConsulting/SSW.Rules.Content/pulls) and open your pull request. Add a title and fill out the description fields
+9. Navigate to [**SSW.Rules.Content | Pull Requests**](https://github.com/SSWConsulting/SSW.Rules.Content/pulls) and open your pull request. Add a title and fill out the description fields
 (As per [Do you know how to write a good pull request?](https://www.ssw.com.au/rules/write-a-good-pull-request/))
 
-9. Once everything looks good, scroll down and click "Ready for review" 😉
+10. Once everything looks good, scroll down and click "Ready for review" 😉
 
 <img alt="image" src="https://github.com/user-attachments/assets/921e858f-9d3d-41f7-aeb3-d4447c812835" />
