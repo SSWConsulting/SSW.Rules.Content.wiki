@@ -2,9 +2,8 @@ If the tina/main branch has been deleted, follow these steps to create a new one
 
 
 1. **Create a New Branch from `main`**  
-2. **Move the "global" and "megamenu" folders from the "tina" folder to the root directory.**  
    > Do **not** convert or rename anything yet — the scripts will handle this for you.
-
+2. **Move the "global" and "megamenu" folders from the "tina" folder to the root directory.**  
 3. **Rename Markdown (.md) files to MDX (.mdx)**  
    - The script below will rename all category and rule files from `.md` to `.mdx`
    - It will also move the `/rules` folder to `/public/uploads`, which ensures that the static content is accessible to Tina
