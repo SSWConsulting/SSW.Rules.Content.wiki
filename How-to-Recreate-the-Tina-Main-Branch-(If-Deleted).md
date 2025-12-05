@@ -1,27 +1,8 @@
-> ⚠️ **TODO:**  
-> Update this wiki **after completing the Tina migration**, since everything in `tina/migration-dev-content` will eventually be merged into the `main` branch.
-
-
 If the tina/main branch has been deleted, follow these steps to create a new one and set it up properly:
 
-1. **Create a New Branch from `tina/migration-dev-content`**  
-   - Start by checking out the migration branch:
-     ```bash
-     git fetch origin
-     git switch -c tina/content origin/tina/migration-dev-content
-     ```
-   - This branch contains all the necessary migration scripts and project structure.
 
-2. **Add Your Markdown Content**  
-   - Copy your `.md` content files (rules and categories) into the appropriate folders:
-
-     | Type | Destination Folder |
-     |------|--------------------|
-     | Top-level categories | `categories/` |
-     | Sub-categories       | `categories/` (as subfolders or files) |
-     | Rule files           | `rules/`      |
-
-   > 💡 Place your original Markdown files directly into the root-level `categories/` or `rules/` folders.  
+1. **Create a New Branch from `main`**  
+2. **Move the "global" and "megamenu" folders from the "tina" folder to the root directory.**  
    > Do **not** convert or rename anything yet — the scripts will handle this for you.
 
 3. **Rename Markdown (.md) files to MDX (.mdx)**  
@@ -31,6 +12,7 @@ If the tina/main branch has been deleted, follow these steps to create a new one
      ```bash
      bash ./scripts/tina-migration/rename-md-to-mdx.sh
      ```
+   > **⚠️ Commit your changes at this step to make sure Git records the rename history correctly**
 
 4. **Update Main Category Frontmatter**  
    - In the terminal, run the following script:  
