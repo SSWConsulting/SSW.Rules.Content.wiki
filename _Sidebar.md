@@ -48,7 +48,7 @@
 - **[How to Add an Image](How-to-Add-an-Image-(Tina))**
 - **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories-(Tina))**
 - **[Local Image Proxy Middleware](Local-Image-Proxy-Middleware)**
-- **[How to Recreate the Tina Main Branch](How-to-Recreate-the-tina-main-Branch-(If-Deleted))**
+- **[How to Run Tina Migration Scripts](How-to-Run-Tina-Migration-Scripts)**
 - **[How to Fix Build Failures (pnpm lock issues)](How-to-Fix-Build-Failures-(pnpm‐lock-issues))**
 - **[Editing MDX Components (in GitHub)](Editing-MDX-Components-(in-GitHub))**
 
