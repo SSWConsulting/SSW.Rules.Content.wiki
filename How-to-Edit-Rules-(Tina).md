@@ -27,6 +27,8 @@ Using the TinaCMS interface to edit rules is easy! Simply follow these steps:
 
 3. Use the editor in the left column to edit the details of the rule. You can preview your changes in the right column as you make them.
 
+**Important:** You may need to switch to the `tina-migration-main-content` branch
+
 **Note:** The actual content of the rule is in the Body field.
 
 <img alt="image" src="https://github.com/user-attachments/assets/61d80527-d97d-4750-a623-d7ec8529071d" />
