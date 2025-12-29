@@ -18,7 +18,8 @@ Better again is using the newly added Netlify CMS interface to edit rules withou
 
 Using the TinaCMS interface to edit rules is easy! Simply follow these steps:
 
-1. Navigate to the rule you want to edit on [SSW Rules Beta](https://www.ssw.com.au/rules-beta/).
+1. **🔐 You'll need permissions first 🔐** - Send an email to SysAdmins requesting Contributor access to the SSW.Rules project in Tina.io using Outlook | New Email | Content Chooser | All Staff Single Use Email Templates | Induction Part 2 - SSW Rules Tina Access
+2. After access is granted, navigate to the rule you want to edit on [SSW Rules Beta](https://www.ssw.com.au/rules-beta/).
 2. Click the pencil icon to open the TinaCMS editor.
 
 <img alt="image" src="https://github.com/user-attachments/assets/12416c39-00bf-41ea-9c95-b69b349d8b98" />
