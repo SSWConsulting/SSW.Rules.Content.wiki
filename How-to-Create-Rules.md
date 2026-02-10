@@ -12,12 +12,14 @@ Follow these steps to create a new rule:
 2. And click on the button "Create a new Rule" on the top right corner
 
 <img width="3045" height="1748" alt="image" src="https://github.com/user-attachments/assets/d20c6a55-6219-4df0-9cc7-acdfc9b433ae" />
+
 **Figure: New Rule button.**
 
 3. Enter your TinaCMS credential if your are not connected.
 4. You arrive in the Tina Admin panel where all the rules are listed. Click on the "Add file" button on the top right corner.
 
 <img width="3048" height="1745" alt="image" src="https://github.com/user-attachments/assets/4bad196a-ca0c-4e35-b07e-3ed9df4ebe29" />
+
 **Figure: Add file button.**
 
 5. Fill the required fields
