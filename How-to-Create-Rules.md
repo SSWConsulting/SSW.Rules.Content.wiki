@@ -1,21 +1,28 @@
 **Tip:** use the [Rules to Better Technical Documentation](https://www.ssw.com.au/rules/rules-to-better-technical-documentation) to help you create consistent and high quality rule content
 
-## Using Netlify CMS
+## Using TinaCMS
 
-Creating a new rule is easy with Netlify CMS. However, it is important to categorize the rule once this is completed, and this is done **solely** via GitHub editing. See [How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories) for more details.
+Creating a new rule is easy with TinaCMS.
+Everything can be done using the Tina admin panel (see instruction bellow).
+We strongly recommand to NOT update rules directly via GitHub repository, or only for debugging.
 
 Follow these steps to create a new rule:
 
 1. Go to [SSW Rules](https://www.ssw.com.au/rules/)
-2. Click on the 'New Rule' button.
+2. And click on the button "Create a new Rule" on the top right corner
 
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NewRuleButton.jpg)
+<img width="3045" height="1748" alt="image" src="https://github.com/user-attachments/assets/d20c6a55-6219-4df0-9cc7-acdfc9b433ae" />
 **Figure: New Rule button.**
 
-3. Fill in the fields in Netlify CMS.
+3. Enter your TinaCMS credential if your are not connected.
+4. You arrive in the Tina Admin panel where all the rules are listed. Click on the "Add file" button on the top right corner.
+
+<img width="3048" height="1745" alt="image" src="https://github.com/user-attachments/assets/4bad196a-ca0c-4e35-b07e-3ed9df4ebe29" />
+**Figure: Add file button.**
+
+5. Fill the required fields
     - `Title` The title of the rule as it will appear on the rule page. You should use a question here. E.g. "Do you know how to do this?"   
 **Note:** Make your rule title generic enough. Keep in mind we don’t want to change the rule name if we change our mind about the content. For example, if we were to change [the placeholder rule](https://ssw.com.au/rules/how-to-indicate-replaceable-text) from using [ ] to {{ }}, then I would not want the rule name to change.
-    - `SEO Description` A brief summary of rule's content. It appears below the title in search engine results and should be both concise and include relevant keywords.
     - `URI` URI of the rule (the unique part of the URL)
       - [Use dashes in your URLs](https://www.ssw.com.au/rules/use-dashes-in-urls)
       - [Make them short and readable](https://ssw.com.au/rules/create-friendly-short-urls) (ditch the "do-you" and keep only the important keywords)
@@ -23,15 +30,10 @@ Follow these steps to create a new rule:
       - We avoid product names in URLs since they might change over the years (e.g. from Skype to Teams).   
         That is why we have `/video-background` instead of `/teams-background`   
         **Note:** It is fine to have product names in titles for SEO, since titles are easy to update
-    - `Body` The content of the rule. Consider using the [SSW Rules Writer GPT](https://chat.openai.com/g/g-cOvrRzEnU-ssw-rules-writer) for your 1st draft (if you have GPT Plus)
-    - `Authors` Used in the acknowledgment section
-    - `Related` (Optional) List of related rules (note: individual rules only, not rule categories)
-    - `Redirects` (Optional) You can add old URI's here so if someone navigates to the old URL, it will redirect them to the new one 
-    - `Date Created` Creation date of the rule
-      - **TODO: Add formatting for dates**
-    - `Archived Reason` (Optional) Used only for an archived rule
+    - The `filename` will be automatically generated.
 
-   If you want to add images you first need to save your changes as a draft (see next step below). This will create a folder for your rule. Once saved, follow the instructions given on [How to Add an Image](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/How-to-Add-an-Image).
+// TODO - continue updating the documentation
+
 
 4. Click 'Save' to save your changes to the rule as a draft.
 Note: To delete these changes use the 'Delete unpublished changes' button next to 'Save'.
