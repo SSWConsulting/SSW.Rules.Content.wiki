@@ -11,14 +11,14 @@ Follow these steps to create a new rule:
 1. Go to [SSW Rules](https://www.ssw.com.au/rules/)
 2. And click on the button "Create a new Rule" on the top right corner
 
-<img width="3045" height="1748" alt="image" src="https://github.com/user-attachments/assets/d20c6a55-6219-4df0-9cc7-acdfc9b433ae" />
+<img alt="image" src="https://github.com/user-attachments/assets/d20c6a55-6219-4df0-9cc7-acdfc9b433ae" />
 
 **Figure: New Rule button.**
 
 3. Enter your TinaCMS credential if your are not connected.
 4. You arrive in the Tina Admin panel where all the rules are listed. Click on the "Add file" button on the top right corner.
 
-<img width="3048" height="1745" alt="image" src="https://github.com/user-attachments/assets/4bad196a-ca0c-4e35-b07e-3ed9df4ebe29" />
+<img alt="image" src="https://github.com/user-attachments/assets/4bad196a-ca0c-4e35-b07e-3ed9df4ebe29" />
 
 **Figure: Add file button.**
 
@@ -34,27 +34,25 @@ Follow these steps to create a new rule:
         **Note:** It is fine to have product names in titles for SEO, since titles are easy to update
     - The `filename` will be automatically generated.
 
-// TODO - continue updating the documentation
+
+6. Click Save. You will then be guided to create a new branch for your changes
+<img alt="image" src="https://github.com/user-attachments/assets/f0a68f0f-d80e-46a6-a4f2-80949d9ac700" />
+
+7. Once the process is finished, edit the rest of your rule. Go to the Rules collection and find your new rule at the top of the list. Open it to edit, and make sure to link it to at least one category.
+
+**Note:** In the body’s rich-text editor, you can click Embed to add specific items (Introduction, Email, Image, YouTube, etc.)
+<img alt="image" src="https://github.com/user-attachments/assets/a568343a-e589-4f80-811e-083029acdb9b" />
+
+8. Click "Save" again. Your changes will be committed automatically to your branch and your pull request
+
+9. Navigate to [**SSW.Rules.Content | Pull Requests**](https://github.com/SSWConsulting/SSW.Rules.Content/pulls) and open your pull request. Add a title and fill out the description fields
+(As per [Do you know how to write a good pull request?](https://www.ssw.com.au/rules/write-a-good-pull-request/))
+
+10. Once everything looks good, scroll down and click "Ready for review" 😉
+
+<img alt="image" src="https://github.com/user-attachments/assets/921e858f-9d3d-41f7-aeb3-d4447c812835" />
 
 
-4. Click 'Save' to save your changes to the rule as a draft.
-Note: To delete these changes use the 'Delete unpublished changes' button next to 'Save'.
-
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSDraftChanges.png)
-**Figure: Changes saved as a draft.**
-
-5. When you are ready to publish your changes, setting the status to 'In review' submits your changes for approval before they are added to SSW Rules.
-Note: If you don't want to publish just yet, your changes will be waiting for you as a draft. Simply open the editor again when you're ready to continue editing.
-
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSInReview.png)
-**Figure: Set the status to 'In review'**
-
-6. Check the status of your changes in the [Workflow tab](https://www.ssw.com.au/rules/admin/#/workflow) of Netlify CMS. You can see all changes that are drafted and in review.
-
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSWorkflow.png)
-**Figure: See all your edited rules**
-
-7. Categorise your rule. See **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories)**
 
 ## Manual creation in GitHub
 
