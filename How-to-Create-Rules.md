@@ -59,8 +59,8 @@ Follow these steps to create a new rule:
 Creating a new rule is a big change on multiple files, and so you need to make the changes on a forked repository, and merge them back into the base SSW.Rules.Content repository. Follow these steps:
 
 1. Go to your forked repository: {{User}}/SSW.Rules.Content. If you don't have a fork of the SSW.Rules.Content repository, see the instructions in **[Editing with Forks](Editing-with-Forks)**
-2. Go to the `rules` folder, and click `Add file | Create new file`
-3. Name your file `{{rule-uri}}/rule.md` (e.g, 'do-you-encourage-experimentation/rule.md')  
+2. Go to the `public/rules` folder, and click `Add file | Create new file`
+3. Name your file `{{rule-uri}}/rule.mdx` (e.g, 'do-you-encourage-experimentation/rule.mdx')  
    **Important:** The folder name **must** be the exactly same as the URI (including casing, so [keep it **all** lowercase](https://www.ssw.com.au/rules/lowercase-urls/) for consistency)
 4. Edit the file by clicking the pencil symbol.
 5. Consider using the [SSW Rules Writer GPT](https://chat.openai.com/g/g-cOvrRzEnU-ssw-rules-writer) for your 1st draft (if you have GPT Plus)
