@@ -42,7 +42,6 @@
 - **[Validate Markdown](GitHub-Action---Validate-Markdown)**
 
 #### Tina Migration
-- **[How to Create Rules](How-to-Create-Rules-(Tina))**
 - **[How to Edit Rules](How-to-Edit-Rules-(Tina))**
 - **[How to Rename Rules](How-to-Rename-Rules-(Tina))**
 - **[How to Add an Image](How-to-Add-an-Image-(Tina))**
