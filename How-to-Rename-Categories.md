@@ -61,7 +61,7 @@ index:
 The category file’s frontmatter includes an index list of the rules in that category. Open each rule listed there and update its category reference.
 For each rule file:
 1. Click the edit pencil
-2. In the frontmatter, find the categories: section
+2. In the frontmatter, find the `categories` section
 3. Replace the old category path with the new category path
 
 
