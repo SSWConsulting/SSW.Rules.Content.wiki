@@ -15,7 +15,7 @@
 
 For example, this rule was changed from:
 
-Path: `rules/accommodation---do-you-know-the-best-online-accommodation-websites/rule.md`
+Path: `public/uploads/rules/accommodation---do-you-know-the-best-online-accommodation-websites/rule.md`
 ```yml
 ---
 type: rule
@@ -28,7 +28,7 @@ redirects: []
 
 To:
 
-Path: `rules/the-best-accommodation-websites/rule.md`
+Path: `public/uploads/rules/the-best-accommodation-websites/rule.md`
 ```yml
 ---
 type: rule
@@ -63,7 +63,7 @@ Rename the rule's folder to be the same as the new URI
 **Figure: Pressing 'backspace' will move the editor field to the folder**
 
 7. Press '/' on your keyboard to navigate back to the file name
-8. Ensure the file name is the same as before (usually 'rule.md'
+8. Ensure the file name is the same as before (usually 'rule.mdx'
 
 ![Changed folder name](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/renameFolder4.jpg)
 **Figure: Press '/' and make sure the file name is correct**
