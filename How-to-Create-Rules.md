@@ -133,7 +133,28 @@ Markdown with the rest of the content (not shown in the blurb).
 
 **Note:** We usually have text only in these summaries, so avoid including videos and images within the intro.
 
-9. Merge your changes, see **[Merging Your Fork](Merging-Your-Fork)**
+9. Add the new rule to the category index
+
+After you add a category to your `rule.mdx`, you also need to add the rule to the category file’s index list. The category page uses this list to know which rules belong to it.
+
+
+Follow these steps:
+
+1. Open the category file referenced in your rule (the path listed under `categories:`), for example:  
+   `categories/company-operations/rules-to-better-travel.mdx`
+
+2. In the frontmatter of the category file, find the `index:` section.
+
+3. Add your new rule to the list using its full rule path:
+
+```md
+index:
+  - rule: public/uploads/rules/existing-rule/rule.mdx
+  - rule: public/uploads/rules/{{rule-uri}}/rule.mdx
+```
+
+10. Merge your changes, see **[Merging Your Fork](Merging-Your-Fork)**
+
 
 ### Next Step
 See **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories)**
