@@ -15,7 +15,7 @@
 
 For example, this rule was changed from:
 
-Path: `public/uploads/rules/accommodation---do-you-know-the-best-online-accommodation-websites/rule.md`
+Path: `public/uploads/rules/accommodation---do-you-know-the-best-online-accommodation-websites/rule.mdx`
 ```yml
 ---
 type: rule
@@ -28,7 +28,7 @@ redirects: []
 
 To:
 
-Path: `public/uploads/rules/the-best-accommodation-websites/rule.md`
+Path: `public/uploads/rules/the-best-accommodation-websites/rule.mdx`
 ```yml
 ---
 type: rule
