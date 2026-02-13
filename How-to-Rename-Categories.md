@@ -4,7 +4,8 @@ Let's say we want to rename the category "Rules to Better ChatGPT Prompt Enginee
 
 ### Step 1: Update the frontmatter fields
 1. Open the category in GitHub and click the 'Edit' button
-    ![Edit button in GitHub](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/0723ccff-90ff-40ad-997a-3af08761aedb)
+    <img alt="image" src="https://github.com/user-attachments/assets/a6c6e09e-3c50-4e5f-9010-e1b11b15efe9" />
+
     **Figure: Open the Editor in GitHub**
 
 2. Change the `title:` field in the frontmatter
@@ -37,23 +38,37 @@ index:
 
 ### Step 2: Rename the file in GitHub
 1. Click and change the file name at the top of the editor
-![Folder name editor](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/34189871-3d29-49c7-a2fe-665bbd889f8f)
+
+<img alt="image" src="https://github.com/user-attachments/assets/e80d1b57-7fab-441c-8438-2d0d8a76a613" />
+
 **Figure: Pressing 'backspace' will move the editor field to the folder**  
 
     For example, change from path:  
-    `categories/artificial-intelligence/rules-to-better-chatgpt-prompt-engineering.md`  
+    `categories/artificial-intelligence/rules-to-better-chatgpt-prompt-engineering.mdx`  
     
     To:  
-    `categories/artificial-intelligence/rules-to-better-chatgpt-prompting.md`
+    `categories/artificial-intelligence/rules-to-better-chatgpt-prompting.mdx`
 
 2. Once done, commit your changes as a normal PR
-![Pressing 'Commit changes...' to save the changes](https://github.com/SSWConsulting/SSW.Rules.Content/assets/25432120/7807e25e-85fa-49ba-84ae-b1b7401711e3)
+
+<img alt="image" src="https://github.com/user-attachments/assets/5b778cc0-6259-469c-888a-0168657adba3" />
+
 **Figure: Pressing 'Commit changes...' to save the changes**
 
-### Step 3: Find and update category path in the top category file
+
+### Step 3: Find and update category path in the rule files
+
+The category file’s frontmatter includes an index list of the rules in that category. Open each rule listed there and update its category reference.
+For each rule file:
+1. Click the edit pencil
+2. In the frontmatter, find the categories: section
+3. Replace the old category path with the new category path
+
+
+### Step 4: Find and update category path in the top category file
 
 To find the top category (E.g. Artificial Intelligence) the rule is in, then follow these steps:
 
-1. Navigate to the `index.md` file within the categories folder
+1. Navigate to the `index.mdx` file within the categories folder
 2. Click the edit pencil
 3. Find the old URI in the `index` and change it to the new one
