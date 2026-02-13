@@ -64,7 +64,7 @@ Creating a new rule is a big change on multiple files, and so you need to make t
    **Important:** The folder name **must** be the exactly same as the URI (including casing, so [keep it **all** lowercase](https://www.ssw.com.au/rules/lowercase-urls/) for consistency)
 4. Edit the file by clicking the pencil symbol.
 5. Consider using the [SSW Rules Writer GPT](https://chat.openai.com/g/g-cOvrRzEnU-ssw-rules-writer) for your 1st draft (if you have GPT Plus)
-6. If you didn't use the GPT, copy the content of the [rule template](https://raw.githubusercontent.com/SSWConsulting/SSW.Rules.Content/main/template/rule.md) to this file  
+6. If you didn't use the GPT, copy the content of the [rule template](https://raw.githubusercontent.com/SSWConsulting/SSW.Rules.Content/main/template/rule.mdx) to this file  
   **Tip:** Read [Do you use {{ }} for replaceable text?](https://ssw.com.au/rules/how-to-indicate-replaceable-text)
 7. Edit the frontmatter:
     - `type:` Value must be set to 'rule'
@@ -83,40 +83,49 @@ Creating a new rule is a big change on multiple files, and so you need to make t
       - See [How to Add an Acknowledgment](How-to-Add-an-Acknowledgment)
     - `related:` List of related rules (note: individual rules only, not rule categories)
     - `redirects:` You can add old URI's here so if someone navigates to the old URL, it will redirect them to the new one 
+    - `categories:` List of categories for this rule (full path required)
+    - `sidebarVideo:` Promoting Shorts
 
 See this frontmatter example:
 
 ```
 ---
-type: rule
-seoDescription: Discover insider tips for saving on hotel bookings! Compare prices on lastminute.com.au and stayz.com.au, but don't book yet. Learn how calling hotels directly can unlock exclusive deals and maximize your savings. Get the best accommodation deals for your trip. Start saving today!
-archivedreason: 
-title: Accommodation - Do you know the best online accommodation websites?
+archivedreason: null
+authors:
+- title: Adam Cogan
+  url: https://ssw.com.au/people/adam-cogan
+created: 2015-04-28 05:09:19+00:00
+createdBy: Joanna Feely
+createdByEmail: JoannaFeely@ssw.com.au
 guid: 8d59feea-03b4-4cfc-b26e-77b2655293d9
-uri: the-best-online-accommodation-websites
-created: 2015-04-28T05:06:33.0000000Z
-authors: []
-related:
-- do-you-create-an-online-itinerary
-- do-you-check-if-your-qantas-flight-is-eligible-for-a-"bid-now"-upgrade
-- do-you-know-how-to-get-the-most-out-of-your-credit-card
-- do-you-check-your-boarding-pass
-- do-you-take-advantage-of-business-rewards-programs
+isArchived: false
 redirects:
-- accommodation-do-you-know-the-best-accommodation-websites
-
+- accommodation-do-you-know-the-best-online-accommodation-websites
+related:
+- rule: public/uploads/rules/do-you-create-an-online-itinerary/rule.mdx
+- rule: public/uploads/rules/use-qantas-bid-now-upgrades/rule.mdx
+- rule: public/uploads/rules/do-you-know-how-to-get-the-most-out-of-your-credit-card/rule.mdx
+- rule: public/uploads/rules/do-you-check-your-boarding-pass/rule.mdx
+- rule: public/uploads/rules/do-you-take-advantage-of-business-rewards-programs/rule.mdx
+seoDescription: Compare hotel prices using online platforms like lastminute.com.au
+  and stayz.com.au, then book directly with the hotel to potentially save hundreds.
+title: Accommodation - Do you know the best online accommodation websites?
+categories:
+  - category: categories/company-operations/rules-to-better-travel.mdx
+type: rule
+uri: do-you-know-the-best-online-accommodation-websites
 ---
 ```
 **Figure: Example or Rule frontmatter**
 
-8. Add the text of your rule in [markdown](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown). Use the tag `<!--endintro-->` to mark where the short blurb (displayed on the category page when 'Show Blurb' is selected) ends and the body begins. The blurb should summarize the problem that the rule is solving and entice the reader to read more.
+8. Add the text of your rule in [markdown](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown). Use the tag `<endIntro />` to mark where the short blurb (displayed on the category page when 'Show Blurb' is selected) ends and the body begins. The blurb should summarize the problem that the rule is solving and entice the reader to read more.
 
 For example:
 
 ```
 Markdown for the blurb. Outline the problem that the rule is solving.
 
-<!--endintro-->
+<endIntro />
 
 Markdown with the rest of the content (not shown in the blurb).
 ```
@@ -125,9 +134,6 @@ Markdown with the rest of the content (not shown in the blurb).
 **Note:** We usually have text only in these summaries, so avoid including videos and images within the intro.
 
 9. Merge your changes, see **[Merging Your Fork](Merging-Your-Fork)**
-
-## Automated creation
-**TODO: Describe the process**
 
 ### Next Step
 See **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories)**
