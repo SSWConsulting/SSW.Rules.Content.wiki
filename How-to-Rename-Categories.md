@@ -56,7 +56,7 @@ index:
 **Figure: Pressing 'Commit changes...' to save the changes**
 
 
-### Step 3: Find and update category path in the rule files
+### Step 3: Update rule files that reference this category
 
 The category file’s frontmatter includes an index list of the rules in that category. Open each rule listed there and update its category reference.
 For each rule file:
