@@ -42,9 +42,7 @@
 - **[Validate Markdown](GitHub-Action---Validate-Markdown)**
 
 #### Tina Migration
-- **[How to Edit Rules](How-to-Edit-Rules-(Tina))**
 - **[How to Rename Rules](How-to-Rename-Rules-(Tina))**
-- **[How to Add an Image](How-to-Add-an-Image-(Tina))**
 - **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories-(Tina))**
 - **[Local Image Proxy Middleware](Local-Image-Proxy-Middleware)**
 - **[How to Run Tina Migration Scripts](How-to-Run-Tina-Migration-Scripts)**
