@@ -1,5 +1,3 @@
-TODO: Jack P - Change from NetlifyCMS to TinaCMS 🦙
-
 ## Before you begin - establish the why
 Before you start editing a rule, the first question to ask yourself is, why? 
 
@@ -10,61 +8,51 @@ Generally, every rule should document the reasons for adopting a specific soluti
 ## Editing a rule
 Making the changes is sooo much better than sending an email in the format of change x to y. It's fast, allows us to look at previous changes and gives you credits on your GitHub stats!
 
-Better again is using the newly added Netlify CMS interface to edit rules without the hassle of worrying about branches, forks and pull requests. All of this is done automatically behind the scenes, and you still get all the benefits to your stats!
+Better again is using the newly added TinaCMS interface to edit rules without the hassle of worrying about branches, forks and pull requests. All of this is done automatically behind the scenes, and you still get all the benefits to your stats!
 
 ![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/GoodGitHubStats.png)
 
 **Figure: Some good GitHub stats :smile:**
 
-## How to Edit Rules: Using Netlify CMS
+## How to Edit Rules: Using TinaCMS
 
-Using the Netlify CMS interface to edit rules is easy! Simply follow these steps:
+Using the TinaCMS interface to edit rules is easy! Simply follow these steps:
 
-1. Navigate to the rule you want to edit on [SSW Rules](https://www.ssw.com.au/rules/).
-2. Click the pencil icon to open the Netlify CMS editor.
+1. **🔐 You'll need permissions first 🔐** - Send an email to SysAdmins requesting Contributor access to the SSW.Rules project in Tina.io using Outlook | New Email | Content Chooser | All Staff Single Use Email Templates | Induction Part 2 - SSW Rules Tina Access
+2. After access is granted, navigate to the rule you want to edit on [SSW Rules](https://www.ssw.com.au/rules/).
+2. Click the pencil icon to open the TinaCMS editor.
 
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSEditButton.png)
+<img alt="image" src="https://github.com/user-attachments/assets/12416c39-00bf-41ea-9c95-b69b349d8b98" />
+
 **Figure: Click to edit**
 
-3. You might need to log in to netlifycms with your GitHub account at this point
+3. Use the editor in the left column to edit the details of the rule. You can preview your changes in the right column as you make them.
 
-![](https://user-images.githubusercontent.com/5680199/208130179-43404196-31c7-4db9-91fe-d736deeed3ba.png)
-
-**Figure: Netlify Login with GitHub page**
-
-4. Use the editor in the left column to edit the details of the rule (ideally in Markdown, rather than rich text, as this minimises unwanted artifacts from the CMS). You can preview your changes in the right column as you make them.
+**Important:** You may need to switch to the `tina-migration-main-content` branch
 
 **Note:** The actual content of the rule is in the Body field.
 
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSEditor.png)
+<img alt="image" src="https://github.com/user-attachments/assets/61d80527-d97d-4750-a623-d7ec8529071d" />
 
-**Figure: Netlify CMS interface for a rule**
+**Figure: TinaCMS interface for a rule**
 
 5. **Tip**: If you have substantially improved a rule, feel free to add yourself to the acknowledgements section.
 
 See [How-to-Add-an-Acknowledgment](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/How-to-Add-an-Acknowledgment).
 
-6. Click 'Save' to save your changes to the rule as a draft.
+6. Click 'Save' to save your changes to the rule. You will be asked to create a branch for your changes for approval before they are added to SSW Rules.
 
-**Note:** To delete these changes use the 'Delete unpublished changes' button next to 'Save'.
+<img alt="image" src="https://github.com/user-attachments/assets/8a137797-939f-402e-b6cc-a4a32d4ad9ff" />
 
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSDraftChanges.png)
-**Figure: Changes saved as a draft.**
+**Figure: Create branch and save**
 
-7. When you are ready to publish your changes, setting the status to 'In review' submits your changes for approval before they are added to SSW Rules.
-
-**Note:** If you don't want to publish just yet, your changes will be waiting for you as a draft. Simply open the editor again when you're ready to continue editing.
-
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSInReview.png)
-**Figure: Set the status to 'In review'**
-
-8. Navigate to [**SSW.Rules.Content | Pull Requests**](https://github.com/SSWConsulting/SSW.Rules.Content/pulls) and open your pull request. Add a title and fill out the description fields.
+7. Navigate to [**SSW.Rules.Content | Pull Requests**](https://github.com/SSWConsulting/SSW.Rules.Content/pulls) and open your pull request. Add a title and fill out the description fields
 (As per [Do you know how to write a good pull request?](https://www.ssw.com.au/rules/write-a-good-pull-request/))
 
-9. Check the status of your changes in the [Workflow tab](https://www.ssw.com.au/rules/admin/#/workflow) of Netlify CMS. You can see all changes that are drafted and in review.
+8. Once everything looks good, scroll down and click "Ready for review"
 
-![](https://github.com/SSWConsulting/SSW.Rules.Content/blob/main/_docs/images/NetlifyCMSWorkflow.png)
-**Figure: See all your edited rules**
+<img alt="image" src="https://github.com/user-attachments/assets/921e858f-9d3d-41f7-aeb3-d4447c812835" />
+
 
 ## How to Edit Rules: Using GitHub Forks
 
