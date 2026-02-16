@@ -6,10 +6,8 @@
 
 ## Component index
 
-- [introEmbed](#introembed)
-- [asideEmbed](#asideembed)
+- [boxEmbed](#boxembed)
 - [imageEmbed](#imageembed)
-- [figureEmbed](#figureembed)
 - [youtubeEmbed](#youtubeembed)
 - [emailEmbed](#emailembed)
 
@@ -19,28 +17,7 @@
 
 ---
 
-## introEmbed
-
-Use this for the **first section** of a rule - the short paragraph at the top that introduces the topic.
-
-**Example:**
-```mdx
-<introEmbed
-  body={<>
-    The best way to get up and running with ChatGPT is by using a cheat sheet. Check out our [ChatGPT Cheat Sheet](/chatgpt-cheat-sheet).
-
-    In ChatGPT prompt engineering, various elements play a critical role in shaping the user's prompt and obtaining the desired output. These elements are role, result, intent, context, and constraint.
-  </>}
-/>
-```
-
-**Screenshot**  
-<img alt="image" src="https://github.com/user-attachments/assets/a76b8505-45d6-47f4-96e4-c173a6aa0b2b" />
-**Figure: The content of `<introEmbed />` appears as the 'Show blurb' on the category page**
-
----
-
-## asideEmbed
+## boxEmbed
 
 Use this to show a **box** for tips, notes, or examples.
 
@@ -56,26 +33,23 @@ Use this to show a **box** for tips, notes, or examples.
 
 **Example:**
 ```mdx
-<asideEmbed
-  variant="greybox"
+<boxEmbed
+  style="greybox"
   body={<>
     Hi Bob,
 
     Cleaning my inbox...
     Checked and this task was already done a few months ago
   </>}
-  figureEmbed={{
-    preset: "goodExample",
-    figure: "Good example - Informing a task was already done",
-    shouldDisplay: true
-  }}
+  figurePrefix="good"
+  figure="Informing a task was already done"
 />
 ```
 
 **Screenshot**  
 <img alt="image" src="https://github.com/user-attachments/assets/ee838617-e422-4732-8f47-b8a806ba117c" />
 
-💡 *Tip:* Change `variant="greybox"` to `highlight`, `info`, etc. to change the box type.
+💡 *Tip:* Change `style="greybox"` to `highlight`, `info`, etc. to change the box type.
 
 ---
 
@@ -93,7 +67,8 @@ Use this to add **images with captions** and control the size.
   alt="Team working together"
   size="large"
   showBorder={false}
-  figureEmbed={{ preset: "default", figure: "Figure: Example caption", shouldDisplay: true }}
+  figurePrefix="none"
+  figure="Example caption"
   src="/uploads/rules/rule/example.jpg"
 />
 ```
@@ -103,31 +78,6 @@ Use this to add **images with captions** and control the size.
 
 
 💡 **Tip:** When using an internal image, the path should follow this format: /uploads/rules/{rule-folder}/{image-name}
-
----
-
-## figureEmbed
-
-Use this to add a **caption or label** under an image or box.
-
-**Caption styles:**
-- `default` - normal caption  
-- `badExample` - ❌ bad example  
-- `okExample` - 😐 okay example  
-- `goodExample` - ✅ good example  
-
-**Example:**
-```mdx
-<figureEmbed figureEmbed={{
-  preset: "goodExample",
-  figure: "Figure: Good example - A GPT directory on the SSW intranet home page",
-  shouldDisplay: true
-}}/>
-```
-
-**Screenshot**  
-<img alt="image" src="https://github.com/user-attachments/assets/a2162554-62a0-4499-b622-a1349533a03b" />
-
 
 ---
 
@@ -166,7 +116,8 @@ Use this when you want to show a **formatted example email template**.
 
     This is an example email body that shows how to format emails in rules.
   </>}
-  figureEmbed={{ preset: "goodExample", figure: "Good example - Nice email template", shouldDisplay: true }}
+  figurePrefix="good"
+  figure="Nice email template"
 />
 ```
 
