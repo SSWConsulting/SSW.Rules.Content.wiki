@@ -1,3 +1,6 @@
+__**TODO: Update this page once the [author dropdown](https://github.com/SSWConsulting/SSW.Rules/issues/2249) is implemented**__
+
+
 You can add Acknowledgements to rules pages by modifying the frontmatter in the markdown file.
 
 The following structure is used:
@@ -5,7 +8,6 @@ The following structure is used:
 authors:
 - title: <Authours Name> (Required)
   url: <Hyperlink when clicked> (Optional) 
-  img: <Profile Image to show> (Optional)
 ```  
 
 **❗️ Warning:** Please **do not use nicknames** in links to SSW.People profiles - they may cause 404s.
@@ -22,18 +24,12 @@ This allows the following formats:
 - title: Adam Cogan
   url: https://ssw.com.au/people/adam-cogan
 ```
-2. Linking to a URL and using a custom profile image
-```
-- title: Adam Cogan
-  url: https://ssw.com.au/people/adam-cogan
-  img: https://github.com/SSWConsulting/SSW.People.Profiles/raw/main/Adam-Cogan/Images/Adam-Cogan-Sketch.jpg
-```
-3. Linking to your GitHub Profile (This will also grab your profile image)
+2. Linking to your GitHub Profile (This will also grab your profile image)
 ```
 - title: Adam Cogan
   url: https://github.com/adamcogan
 ```
-4. No link and just the name of the Author (This will display a generic placeholder image)
+3. No link and just the name of the Author (This will display a generic placeholder image)
 ```
 - title: Adam Cogan
 ```
@@ -60,4 +56,4 @@ related: []
 
 ---
 ```  
-**Figure: Example of 4 different Acknowledgement formats**
+**Figure: Example of 3 different Acknowledgement formats**
