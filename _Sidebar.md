@@ -14,6 +14,7 @@
 - **[Merging Your Fork](Merging-Your-Fork)**
 - **[Updating your fork](Updating-your-fork)**
 - **[Using Markdown](Using-Markdown)**
+- **[Editing MDX Components (in GitHub)](Editing-MDX-Components-(in-GitHub))**
 
 #### Creating Rules
 - **[How to Add an Image](How-to-Add-an-Image)**
@@ -25,9 +26,6 @@
 
 #### Orphaned
 - **[How to fix an orphaned rule](How-to-fix-an-orphaned-rule)**
-
-#### Netlify CMS
-- **[How to fix API error on save](Netlify-CMS-🐛----Failed-to-save)**
 
 #### GitHub Actions
 - **[Check Images](GitHub-Action---Check-Images)**
@@ -42,11 +40,9 @@
 - **[Validate Markdown](GitHub-Action---Validate-Markdown)**
 
 #### Tina Migration
-- **[How to Add and Edit Categories and Top Categories](How-to-Add-and-Edit-Categories-and-Top-Categories-(Tina))**
 - **[Local Image Proxy Middleware](Local-Image-Proxy-Middleware)**
 - **[How to Run Tina Migration Scripts](How-to-Run-Tina-Migration-Scripts)**
 - **[How to Fix Build Failures (pnpm lock issues)](How-to-Fix-Build-Failures-(pnpm‐lock-issues))**
-- **[Editing MDX Components (in GitHub)](Editing-MDX-Components-(in-GitHub))**
 
 #### Misc.
 - **[Handling spam PRs](Handling-spam-Pull-Requests)**
