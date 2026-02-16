@@ -118,7 +118,7 @@ uri: do-you-know-the-best-online-accommodation-websites
 ```
 **Figure: Example or Rule frontmatter**
 
-8. Add the text of your rule in [markdown](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown). Use the tag `<endIntro />` to mark where the short blurb (displayed on the category page when 'Show Blurb' is selected) ends and the body begins. The blurb should summarize the problem that the rule is solving and entice the reader to read more.
+8. Add the text of your rule in [markdown](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Using-Markdown). You can also include [MDX components](https://github.com/SSWConsulting/SSW.Rules.Content/wiki/Editing-MDX-Components-(in-GitHub)) (e.g. `<emailEmbed/>`, `<youTubeEmbed />`, etc.).  Use the tag `<endIntro />` to mark where the short blurb (displayed on the category page when 'Show Blurb' is selected) ends and the body begins. The blurb should summarize the problem that the rule is solving and entice the reader to read more.
 
 For example:
 
