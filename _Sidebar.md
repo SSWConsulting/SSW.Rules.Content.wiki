@@ -36,11 +36,6 @@
 - **[Validate Frontmatter](GitHub-Action---Validate-Frontmatter)**
 - **[Validate Frontmatter in All Rules](GitHub-Action---Validate-Frontmatter-in-All-Rules)**
 
-#### Tina Migration
-- **[Local Image Proxy Middleware](Local-Image-Proxy-Middleware)**
-- **[How to Run Tina Migration Scripts](How-to-Run-Tina-Migration-Scripts)**
-- **[How to Fix Build Failures (pnpm lock issues)](How-to-Fix-Build-Failures-(pnpm‐lock-issues))**
-
 #### Misc.
 - **[Handling spam PRs](Handling-spam-Pull-Requests)**
 
