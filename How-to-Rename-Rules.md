@@ -88,3 +88,30 @@ To find all the categories that this rule is in, follow these steps:
 5. Click the edit pencil
 6. Find the old URI in the `index` and change it to the new one
 7. If there is more than one category in the breadcrumb like [this](https://www.ssw.com.au/rules/8-steps-to-scrum) in step 2, repeat steps 2 - 6 for each category
+8. Search the repository for the old URI and update every other match, such as other rules' `related:` entries and image paths (`/uploads/rules/<old-uri>/...`). When you're done, the only match left is the `redirects:` entry from Step 2:
+
+   ```bash
+   git grep -n "<old-uri>"
+   ```
+
+### Step 5: Deploy SSW.Rules so the redirect starts working
+
+Merging your pull request does not deploy the whole site. The new URL shows up soon after merge, but the redirect from the old URL only starts working after the next production deploy of [SSW.Rules](https://github.com/SSWConsulting/SSW.Rules). Until then, the old URL keeps showing the old version of the rule.
+
+Production deploys run automatically every day at 06:00 UTC (4pm AEST, 5pm AEDT). If the old URL needs to redirect sooner, run the deploy yourself (needs write access to SSW.Rules):
+
+1. Open [Actions | Scheduled Production Deploy](https://github.com/SSWConsulting/SSW.Rules/actions/workflows/scheduled-production-deploy.yml) in SSW.Rules
+2. Click **Run workflow** | **Run workflow**
+
+   Or, from a terminal:
+
+   ```bash
+   gh workflow run scheduled-production-deploy.yml -R SSWConsulting/SSW.Rules
+   ```
+
+3. Wait for the **Deploy Application to Azure Web App (Container)** run it starts to finish (about 40 minutes)
+4. Open the old URL and check that it redirects to the new one
+
+If you can't run the deploy, say so in your pull request so the reviewer knows the old URL won't redirect until the next daily deploy.
+
+[SSW.Rules#2722](https://github.com/SSWConsulting/SSW.Rules/issues/2722) tracks removing the need for this step.
